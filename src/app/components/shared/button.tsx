@@ -1,0 +1,111 @@
+import React from 'react'
+import { LeftArrow, RightArrow, Add, Bin, Cart, Cart2 } from '@/app/assets/icons';
+
+interface ButtonProps {
+    text: string;
+    onClick?: React.MouseEventHandler<HTMLDivElement>;
+    className?: string;
+}
+
+export const button = ({ text, onClick, className }: ButtonProps) => {
+  return (
+    <div className={`w-[22%] text-center bg-primaryBlue p-[10px] rounded-[10px] text-primaryWhite ${className}`} onClick={onClick}>
+        <button>{text}</button>
+    </div>
+  )
+}
+
+export const TransparentRightArrowButton = () => {
+  return (
+       <div>
+      <div className='flex gap-5 p-3 justify-center'>Next page <span className='p-1'><RightArrow/></span> </div>
+    </div>
+  )
+}
+
+
+
+export const TransparentLeftArrowButton = () => {
+  return (
+    <div className='border-2 w-[120px] h-[48px] bg-transparent border-deepWhite text-[#333333] rounded-2xl  '>
+      <div className='py-3 px-3 justify-center gap-2 flex'><span className='pt-1'>< LeftArrow /></span> Back</div>
+    </div>
+  )
+}
+export const TransparentButton = () => {
+  return (
+    <div className='border w-[70px] h-[48px] bg-transparent border-[#333333] text-[#333333] rounded-2xl  '>
+      <div className='py-3 px-4 '>View</div>
+    </div>
+  )
+}
+export const CartButton = () => {
+  return (
+    <div className='border-2 w-[149px] h-[48px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-4 py-3 px-1  justify-center'>Add to Cart <span className=''><Cart2/></span> </div>
+    </div>
+  )
+}
+
+export const BlueAdd = () => {
+  return (
+    <div className='border w-[20px] h-[20px] text-white bg-primaryBlue '>
+      <div className='flex justify-center text-center '> + </div>
+    </div>
+  )
+}
+export const Blueremove = () => {
+  return (
+    <div className='border w-[20px] h-[20px] text-white bg-primaryBlue opacity-25 '>
+      <div className=' flex justify-center text-center '> - </div>
+    </div>
+  )
+}
+
+export const BlueButton = () => {
+  return (
+    <div className='border-2 w-[149px] h-[48px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-5 p-3 justify-center'>Next page <span className='p-1'><RightArrow/></span> </div>
+    </div>
+  )
+}
+
+export const BlueButton4 = () => {
+  return (
+    <div className='border w-[280px] h-[45px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-4 py-3 justify-center'>Checkout (N7,000)  </div>
+    </div>
+  )
+}
+
+export const BlueButton3 = () => {
+  return (
+    <div className='border w-[600px] h-[45px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-4 py-3 justify-center'>Add Textbooks to Cart <span className=''><Cart2/></span> </div>
+    </div>
+  )
+}
+export const RemoveButton = () => {
+  return (
+    <div className=' w-[] h-[] bg-transparent  text-deepWhite   '>
+      <div className='py-3  flex  '><span><Bin/></span>Remove</div>
+    </div>
+  )
+}
+
+export const TransparentButton4 = () => {
+  return (
+    <div className='border w-[600px] h-[45px] bg-transparent border-primaryBlue text-[#333333] rounded-2xl  '>
+      <div className='py-3  flex justify-center '>Preview Textbook</div>
+    </div>
+  )
+}
+export const BlueButton2 = () => {
+  return (
+    <div className='border-2 w-[149px] h-[48px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-4 py-3 px-1  justify-center'>Add to Cart <span className=''><Cart2/></span> </div>
+    </div>
+  )
+}
+export default button
+

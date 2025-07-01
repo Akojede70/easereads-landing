@@ -1,0 +1,41 @@
+import Link from 'next/link';
+import React from 'react';
+import { TransparentRightArrowButton, TransparentLeftArrowButton, TransparentButton, CartButton } from './shared/button';
+
+interface MarketCardProps {
+  imageSrc: any;
+  title: string;
+  name: string;
+  description: string;
+  price: string;
+}
+
+const MarketCard: React.FC<MarketCardProps> = ({ imageSrc, name, price, title, description, }) => {
+  return (
+    <div className=' '>
+    <div className='w-[300px] h-[430px] border border-[#E5E5E5E5] bg-white rounded-2xl '>
+         <div className='p-3 flex justify-center'>     
+               <img src={imageSrc} alt="market-image" />
+               {/* {imageSrc} */}
+         </div>
+         <div className='p-3 py-5'>
+         <div className='flex justify-between'>
+            <p className='text-[#FF9F23] border-[#E5E5E5E5] border rounded-2xl font-semibold px-2 py-1'>{name}</p>
+             <p className='text-deepWhite font-semibold'>{price}</p>
+         </div>
+         <div>
+             <p className='font-bold text-[#333333] py-2'>{title}</p>
+              <p className='font-normal text-sm font-sans pb-5 text-[#333333]'>{description}</p>
+         </div>
+         {/* buttons */}
+         <div className='flex justify-between pb-10 '>
+            <TransparentButton />
+            <CartButton />
+         </div>
+         </div>
+    </div>
+    </div>
+  )
+}
+
+export default MarketCard

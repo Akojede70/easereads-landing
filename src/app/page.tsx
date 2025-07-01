@@ -1,0 +1,424 @@
+"use client"; 
+import React from 'react'
+import { BlogCard, Layout, PromoCard, ShopCard, VideoCard } from './components';
+import { Book, RightArrow, Video, Whatsapp, Correction, Time, QuestionMark, PhysicsBook, VideoIcon, Passport, Stars, } from './assets/icons';
+import { Blog,  } from '@/app/assets/images';
+import {YoungLady, Practice, AnalyticsImage, ConversationImage, VideoImage, OnlineImage, BookImage, Readers, Shelf } from './assets/images';
+import { ServiceCard, LearningCard } from './components';
+import { Shared } from './components';
+import { ReviewCard } from './components/coursecard';
+
+import FAQAccordion from './components/accordion';
+
+
+const  {Button} = Shared
+const page = () => {
+  return (
+    <Layout>
+              <div>
+                {/* first appearance */}
+              <section className="w-full relative h-screen flex  overflow-hidden">
+                <div className="absolute w-[39%] h-full bg-gradient-to-r from-black via-black/10 via-black/100 to-transparent z-10"></div>
+                <div className="w-full h-full flex">
+                  <div className="w-[20%] h-full"></div>
+                  <div className="w-[80%] h-full border-amber-300">
+                    <img src={YoungLady.src} alt="lady" className="w-[1520] h-[911px]" />
+                  </div>
+                </div>
+  
+                <div className='absolute mt-[8%] ml-[6%] z-10'>
+                     <div className='w-[60%]'>
+                          <h2 className='text-5xl font-bold text-primaryWhite'>Ace Your Exams with <span className='text-[#FF9F23]'>EaseReads</span></h2>
+                     </div>
+                          <div> 
+                           <div className='w-[38%] mt-[7%]'>
+                          <p className='text-[17px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
+                           </div>
+                          </div>
+                          <div className='mt-[9%] w-full flex gap-[30px]'>
+                          <Button text="start Reading" />
+                          <button className=' w-[22%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
+                          </div>
+                                 <div className='mt-[20%] w-[190%] bg-primaryBlue rounded-[30px] text-primaryWhite flex justify-around align-center  p-[20px]'>
+                            <div className='w-[28%] flex gap-[20px] border-r-2'>
+                          <p className='text-2xl font-bold'> 30 + </p>
+                          <div className='w-[30%]'>
+                            <p >   Tutorial <span className='pl-[2px]'> Videos</span> </p>
+                          </div>
+                          
+                            <Video  />
+                            </div>
+                           <div className='w-[28%] flex gap-[20px] border-r-2'>
+                          <p className='text-2xl font-bold'> 12 + </p>
+                          <div className='w-[30%]'>
+                            <p >   Textbooks <span className='pl-[2px]'> Available</span> </p>
+                          </div>
+                          
+                            <Book  />
+                            </div>
+                            <div>
+
+                            <div className='w-[90%]'> <span className='text-xl font-bold'> Unlimited </span> Exam Practice </div>
+                            </div>
+                          </div>
+                                      </div>
+
+                              
+                            </section>
+          
+          {/* service overview */}
+                            <div className=''>
+                              <h2 className='text-[30px] font-bold ml-[100px] pt-[70px]'> Service Overview </h2>
+                              <div className='flex items-center justify-center gap-[10px]'>
+                          <ServiceCard 
+                          imageSrc={Readers.src}
+                          title="IJMB"
+                          description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+                          />
+                            <ServiceCard 
+                          imageSrc={Readers.src}
+                          title="ICAN"
+                          description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+                          />
+                            <ServiceCard 
+                          imageSrc={Readers.src}
+                          title="JUPEB"
+                          description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+                          />
+                            <ServiceCard 
+                          imageSrc={Readers.src}
+                          title="JAMB"
+                          description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+                          />
+                            </div>
+                            </div>
+
+                              {/*  About US */}
+                             <section>
+                              <div className='bg-[#DEE8F0] py-[100px]'>
+                          <h2 className='text-[30px] font-bold mb-[20px] ml-[7%]'> About Us </h2>
+
+                          <div className='flex pl-[7%] gap-[20%] '>
+
+                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+
+                            <p>Welcome to Easereads, where learning meets innovation! At our core, we're driven by a commitment to revolutionize your academic journey. Explore a wealth of resources, from textbooks to engaging videos and Easereads AI for instant clarity </p>
+                            <p> Our User-friendly study planner and flexible exam options cater to your unique needs, ensuring a personalized approach to your academic goals. we are not just a platform; we are dynamic space designed to empower students.</p>
+                            <p>Every feature, from Easereads AI to customizable exams, is crafted to make learning accessible, interactive, and enjoyable. Join us in this transformative experience</p>
+                            <p> At Easereads, we believe in a future where education is limitless, and success is with in reach. Welcome to a platform that is redefining the way you learn and prepare for exams</p>
+                            <Button text="Learn More" />
+                          </div>
+                          <div>
+                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                          </div>
+                          </div>
+                          </div>
+                          </section>
+  
+                             {/*  student excel */}
+                          <section className='mt-[80px]'>
+                            <div className='text-center mb-[60px]'>
+                              <p className='text-3xl font-bold py-[20px]'> we help the students excel </p>
+                                <p className='text-[18px]'> we offer a smart learning platform that bring together. </p>
+
+                            </div>
+                            
+                           <div className='py[30px] flex items-center justify-center mb-[50px]'>
+                            <LearningCard 
+                            title1={'Textbooks to Help'}
+                            title2={'You Gain Insights'}
+                            description={"Get access to a curated library of textbooks across subjects and levels. Our materials are organized, concise, and easy to understand- making complex concepts approachable for every learner."}
+                            bigIcon={BookImage.src}
+                            />
+                            <LearningCard 
+                            title1={'Explanatory Videos'}
+                            title2={'on Each Topic'}
+                            description={"Learn visually with high-quality, topic-specific videos, Each lesson is designed to break down core ideas into digestible formats, helping you retain knowledge faster and more effectively."}
+                            bigIcon={VideoImage.src}
+                            />
+                            <LearningCard 
+                            title1={'Past Questions'}
+                            title2={'and Answers'}
+                            description={"Practice smarter with a growing collection of real exam past questions. Explore detailed solutions and pattern that give you a clearer understanding of what to expect and how to prepare confidently"}
+                            bigIcon={ConversationImage.src}
+                            />
+                           </div>
+                           <div className='flex items-center justify-center'>
+                            <LearningCard 
+                            title1={'Live Exam Practice'}
+                            title2={'Software'}
+                            description={"Simulate the real exam experience with our interactive exam platform. Track time, receive instant feedback, and monitor your scores to build the confidence you need before the big day."}
+                            bigIcon={OnlineImage.src}
+                            />
+                            <LearningCard 
+                            title1={'Weak & Strength Section'}
+                            title2={'Identification'}
+                            description={"Stop guessing amd start growing. Our analytics engine identifies your strong points and topics that need more attention, allowing you to focus your study time where it matters the most."}
+                            bigIcon={AnalyticsImage.src}
+                            />
+                           </div>
+                          </section>
+                            
+                            {/* promo section */}
+                          <section>
+                          <div className="my-[150px] flex items-center justify-center h-[500px] bg-white">
+  <div className="relative w-full h-full bg-gradient-to-r from-[#106EBE] to-[#FF9F23] text-white text-center overflow-hidden">
+    <div className="absolute top-0 left-0 w-1/2 h-full bg-[#FF9F23] transform -skew-x-15 origin-bottom-left"></div>
+    <div className="absolute top-0 right-0 w-[70%] h-full bg-[#106EBE] transform skew-x-15 origin-bottom-right"></div>
+    <div className="relative z-10 flex flex-col items-center justify-center h-full px-6">
+      <h2 className="text-4xl font-bold mb-2">JUPEB PROMO OFFER</h2>
+      <p className="text-[18px]">Get undefined percent Discount offer to Purchase Jupeb</p>
+      <p className="text-[18px] mb-[30px]"> Textbooks for <span className='font-bold'>Mathematics, Chemistry, Government  </span></p>
+      <p className="text-md mb-4 font-bold">Promo end on the <span className='text-[#FF9F23]'> 14th of April, 2025</span></p>
+      <button className="bg-[#FF9F23] mt-[20px] text-white font-semibold py-2 px-6 rounded-[10px] hover:bg-yellow-600 transition duration-300">
+        Get Offer Now
+      </button>
+    </div>
+  </div>
+</div>
+                          </section>
+
+                          {/* The Promo card joining whats app community */}
+                             <section>
+                          <PromoCard 
+                          text1={'Join Our Whatsapp community for free'}
+                          text2={'Get help with Jupeb-related questions and study resources provided by easereads.'}
+                          text3={'Connect with students from different schools for collaborative learning'}
+                          text4 ={'Find motivation and support during your Jupeb exam preparation Journey'}
+                          text5={'Stay informed about Jupeb exam important announcements'}
+                          />
+                             </section>
+
+                           <section className='bg-lightBlue'>
+                            {/* market and video */}
+                              <div>
+                                <div className='w-[72.8%] pt-[70px] font-bold ml-[14%] flex justify-between'>
+                                <p className='text-[20px]'> Market Place</p>
+                                 <p className='text-primaryBlue'> See More</p>
+                                </div>
+                           
+                               <p className='ml-[14%] py-[20px]'> Order Study Material</p>
+                            <div className='flex  items-center justify-center gap-[20px]'>
+                               <ShopCard 
+                                book={<PhysicsBook/>}
+                                courseType={"JUPEB"}
+                                courseText={"Physics"}
+                                price={"N 1500"}
+                                description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              />
+
+                               <ShopCard 
+                                book={<PhysicsBook/>}
+                                courseType={"JUPEB"}
+                                courseText={"Physics"}
+                                price={"N 1500"}
+                                description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              />
+
+                               <ShopCard 
+                                book={<PhysicsBook/>}
+                                courseType={"JUPEB"}
+                                courseText={"Physics"}
+                                price={"N 1500"}
+                                description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              />
+
+                               <ShopCard 
+                                book={<PhysicsBook/>}
+                                courseType={"JUPEB"}
+                                courseText={"Physics"}
+                                price={"N 1500"}
+                                description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              />
+                            </div>
+                               
+
+                          </div>
+
+                            <div>
+                             <div className='pt-[130px] pl-[14.5%]'>
+                              <div className='w-[84%] flex justify-between'>
+                                 <p className='text-3xl font-bold'> Recommended Videos for you</p>
+                                                               <p className='text-primaryBlue font-bold'> See More</p>
+                              </div>
+                              
+                              <p className='w-[53%] pt-[1%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
+                             </div>
+                               <div className=' pt-[20px] pb-[80px] flex items-center justify-center gap-[10px]'>
+                              
+                              <VideoCard 
+                              videoImage={<VideoIcon/>}
+                              courseType={"JUPEB"}
+                              courseSubject={"English"}
+                              description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              />
+                              <VideoCard 
+                              videoImage={<VideoIcon/>}
+                              courseType={"JUPEB"}
+                              courseSubject={"English"}
+                              description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              />
+                              <VideoCard 
+                              videoImage={<VideoIcon/>}
+                              courseType={"JUPEB"}
+                              courseSubject={"English"}
+                              description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              /><VideoCard 
+                              videoImage={<VideoIcon/>}
+                              courseType={"JUPEB"}
+                              courseSubject={"English"}
+                              description={"Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, quia."}
+                              />
+                              </div>
+                            </div>
+                           </section>
+
+
+
+                          {/* practice Exams Questions */}
+                           <div className='bg-primaryWhite py-[100px] mt-[60px]'>
+                          <div className='flex pl-[7%] gap-[20%]'>
+                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                           <h2 className='text-[30px] font-bold mb-[20px]'> Practice Exams Questions</h2>
+                           <div className='w-[90%]'>
+                             <p>Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing previously asked questions and new question on any topic or Subject of your choice </p>
+                           </div>
+
+                           <div className='flex gap-[50px]'>
+                            <div className='flex gap-[10px]'> <Time /> <p className='pt-[8px]'> 5,000+ Exams Questions </p>  </div>
+                             <div className='flex gap-[10px]'>  <Correction/> <p className='pt-[8px]'> After Exam Correction </p> </div>
+                            </div>
+                            <div className='flex gap-[10px]'>  <QuestionMark/> <p className='pt-[8px]'> Lifetime access </p> </div>
+
+                            
+                            <div >
+                              <Button text="Practice Exams" />
+                            </div>
+                            
+
+                          </div>
+                          <div>
+                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                          </div>
+                          </div>
+                          </div>
+
+
+                            {/* review */}
+                           <section className='bg-lightBlue'>
+                            <p className='pl-[14%] pt-[8%] text-3xl font-bold'> User reviews and Success stories </p> 
+                            <div className='flex gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
+
+                              <ReviewCard
+                              passportImage={<Passport/>}
+                              name={"Dorcas Adebisi"}
+                              courseType={'JUPEB'}
+                              description='EaseReads helped me pass JUPEB on my first try. The textbooks are gold!'
+                              star={<Stars/>}
+                              />
+
+                              <ReviewCard
+                              passportImage={<Passport/>}
+                              name={"John D"}
+                              courseType={'ICAN'}
+                              description='ICAN exams felt easier with the practice tools and videos provided by easereads to ace the exams'
+                              star={<Stars/>}
+                              />
+
+                              <ReviewCard
+                              passportImage={<Passport/>}
+                              name={"Sarah Adebayo"}
+                              courseType={'IJMB'}
+                              description='Flexible and Comprehensive! The site flexibility to take exams on any subject, or topic is a game-changer'
+                              star={<Stars/>}
+                              />
+
+                              <ReviewCard
+                              passportImage={<Passport/>}
+                              name={"Samuel Ochigo"}
+                              courseType={'JUPEB'}
+                              description='Easereads helped me pass JUPEB with ease The textbooks and WhatsApp group were lifesavers'
+                              star={<Stars/>}
+                              />
+
+                                                          </div>      
+                           </section>
+                              {/* updated Easereads */}
+                           <section >
+                          
+<div
+  className="w-full h-[650px] relative"
+  style={{
+    backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+    backgroundRepeat: 'no-repeat'
+  }}
+>
+<div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
+  <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
+  <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
+
+  <div className='flex gap-[20px]'>
+   <input
+        className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
+        placeholder='Email Address'
+        />
+        <Button text="Join Us" />
+</div>
+        <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
+</div>
+</div>
+                           </section>
+
+                           <section className='bg-[#f5f5f5]'>
+                            <div className='w-[76%] pt-[70px] font-bold ml-[12%] flex justify-between'>
+                                <p className='text-[25px] font-bold'> Blog and News </p>
+                                 <p className='text-primaryBlue'> See More</p>
+                                </div>
+                                <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
+                                 
+                                  <BlogCard
+        imageSrc={Blog.src}
+        title="How to Answer Objection Rightly"
+        date="April 12th 2025"
+        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
+      />
+
+      <BlogCard
+        imageSrc={Blog.src}
+        title="Mastering Negotiation Skills"
+        date="May 5th 2025"
+        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+      />
+       <BlogCard
+        imageSrc={Blog.src}
+        title="Mastering Negotiation Skills"
+        date="May 5th 2025"
+        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+      />
+       <BlogCard
+        imageSrc={Blog.src}
+        title="Mastering Negotiation Skills"
+        date="May 5th 2025"
+        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+      />
+                                </div>
+                            
+                           </section>
+
+                           <section className='mb-[100px]'>
+                            <p className='text-center text-[25px] font-bold mt-[100px]'> Frequently Asked Questions </p>
+
+                            <div>
+                              <FAQAccordion />
+                            </div>
+                           </section>
+                          </div>
+                         
+    </Layout>
+   
+  )
+}
+
+export default page
