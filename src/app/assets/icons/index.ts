@@ -37,4 +37,5 @@ export {default as Cancel} from './cancel';
 export {default as List} from './list';
 export {default as Tick} from './tick';
 export {default as Remove} from './remove';
+export {default as MarkIcon} from './mark';
 

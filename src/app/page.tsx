@@ -161,33 +161,38 @@ const page = () => {
                             
                             {/* promo section */}
                           <section>
-                          <div className="my-[150px] flex items-center justify-center h-[500px] bg-white">
-  <div className="relative w-full h-full bg-gradient-to-r from-[#106EBE] to-[#FF9F23] text-white text-center overflow-hidden">
-    <div className="absolute top-0 left-0 w-1/2 h-full bg-[#FF9F23] transform -skew-x-15 origin-bottom-left"></div>
-    <div className="absolute top-0 right-0 w-[70%] h-full bg-[#106EBE] transform skew-x-15 origin-bottom-right"></div>
-    <div className="relative z-10 flex flex-col items-center justify-center h-full px-6">
-      <h2 className="text-4xl font-bold mb-2">JUPEB PROMO OFFER</h2>
-      <p className="text-[18px]">Get undefined percent Discount offer to Purchase Jupeb</p>
-      <p className="text-[18px] mb-[30px]"> Textbooks for <span className='font-bold'>Mathematics, Chemistry, Government  </span></p>
-      <p className="text-md mb-4 font-bold">Promo end on the <span className='text-[#FF9F23]'> 14th of April, 2025</span></p>
-      <button className="bg-[#FF9F23] mt-[20px] text-white font-semibold py-2 px-6 rounded-[10px] hover:bg-yellow-600 transition duration-300">
-        Get Offer Now
-      </button>
-    </div>
-  </div>
-</div>
+                         <PromoCard 
+                          text1={'JUPEB PROMO OFFER'}
+                          text2={'Get undefined percent Discount offer to Purchase Jupeb'}
+                          text3={'Textbooks for'}
+                          text4 ={'Mathematics, Chemistry, Government '}
+                          text5={'Promo end on the'}
+                          text6={'14th of April, 2025'}
+                          text7={'Get Offer Now'}
+                          />
+
                           </section>
 
-                          {/* The Promo card joining whats app community */}
-                             <section>
-                          <PromoCard 
-                          text1={'Join Our Whatsapp community for free'}
-                          text2={'Get help with Jupeb-related questions and study resources provided by easereads.'}
-                          text3={'Connect with students from different schools for collaborative learning'}
-                          text4 ={'Find motivation and support during your Jupeb exam preparation Journey'}
-                          text5={'Stay informed about Jupeb exam important announcements'}
-                          />
-                             </section>
+                              <section>
+                             <div className='bg-primaryWhite py-[100px] mt-[60px]'>
+                                                          <div className='flex pl-[7%] gap-[20%]'>
+                                                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                                                           <h2 className='text-[30px] font-bold mb-[20px]'> Join Our Whatsapp community for free </h2>
+                                                            <p>Get help with Jupeb-related questions and study resources provided by easereads. </p>
+                                                            <p> Connect with students from different schools for collaborative learning </p>
+                                                            <p> Find motivation and support during your Jupeb exam preparation Journey</p>
+                                                            <p> Stay informed about Jupeb exam important announcements </p>
+                                                            <div className='flex gap-[40px]'>
+                                                              <Button text="Click to join" />
+                                                            <Whatsapp />
+                                                            </div>
+                                                          </div>
+                                                          <div>
+                                                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                                                          </div>
+                                                          </div>
+                                                          </div>
+                                </section>
 
                            <section className='bg-lightBlue'>
                             {/* market and video */}
@@ -346,29 +351,29 @@ const page = () => {
                               {/* updated Easereads */}
                            <section >
                           
-<div
-  className="w-full h-[650px] relative"
-  style={{
-    backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
-    backgroundSize: 'cover',
-    backgroundPosition: 'center',
-    backgroundRepeat: 'no-repeat'
-  }}
->
-<div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
-  <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
-  <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
+                              <div
+                                className="w-full h-[650px] relative"
+                                style={{
+                                  backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
+                                  backgroundSize: 'cover',
+                                  backgroundPosition: 'center',
+                                  backgroundRepeat: 'no-repeat'
+                                }}
+                              >
+                              <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
+                                <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
+                                <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
 
-  <div className='flex gap-[20px]'>
-   <input
-        className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
-        placeholder='Email Address'
-        />
-        <Button text="Join Us" />
-</div>
-        <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
-</div>
-</div>
+                                <div className='flex gap-[20px]'>
+                                <input
+                                      className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
+                                      placeholder='Email Address'
+                                      />
+                                      <Button text="Join Us" />
+                              </div>
+                                      <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
+                              </div>
+                              </div>
                            </section>
 
                            <section className='bg-[#f5f5f5]'>
@@ -379,30 +384,30 @@ const page = () => {
                                 <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                  
                                   <BlogCard
-        imageSrc={Blog.src}
-        title="How to Answer Objection Rightly"
-        date="April 12th 2025"
-        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
-      />
+                                  imageSrc={Blog.src}
+                                  title="How to Answer Objection Rightly"
+                                  date="April 12th 2025"
+                                  description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
+                                />
 
-      <BlogCard
-        imageSrc={Blog.src}
-        title="Mastering Negotiation Skills"
-        date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
-      />
-       <BlogCard
-        imageSrc={Blog.src}
-        title="Mastering Negotiation Skills"
-        date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
-      />
-       <BlogCard
-        imageSrc={Blog.src}
-        title="Mastering Negotiation Skills"
-        date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
-      />
+                                <BlogCard
+                                  imageSrc={Blog.src}
+                                  title="Mastering Negotiation Skills"
+                                  date="May 5th 2025"
+                                  description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                />
+                                <BlogCard
+                                  imageSrc={Blog.src}
+                                  title="Mastering Negotiation Skills"
+                                  date="May 5th 2025"
+                                  description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                />
+                                <BlogCard
+                                  imageSrc={Blog.src}
+                                  title="Mastering Negotiation Skills"
+                                  date="May 5th 2025"
+                                  description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                />
                                 </div>
                             
                            </section>

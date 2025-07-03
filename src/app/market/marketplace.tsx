@@ -21,10 +21,7 @@ const marketplace = () => {
          <div>
         <input  className='w-[900px] h-[50px] border-2 rounded-2xl py-5 bg-white placeholder:pl-10' placeholder={'Search for Subjects material'}/>
     </div>
-        {/* <div className='absolute'>
-        <InputFieldIcon  />
-        <div className='relative bottom-11 flex justify-end '><Search /></div>
-        </div> */}
+        
       </div>
    {/* picture cards */}
    <div className='flex gap-2 justify-between '>
