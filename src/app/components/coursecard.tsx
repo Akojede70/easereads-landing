@@ -1,6 +1,7 @@
 // components/BlogCard.tsx
 import React from 'react';
-import { Download, Passport, ProductIcon, Stars } from '../assets/icons';
+import { Download, MarkIcon, ProductIcon, Stars } from '../assets/icons';
+import Button from './shared/button';
 
 interface BlogCardProps {
   imageSrc: string;
@@ -154,5 +155,116 @@ export const ReviewCard = ({ passportImage, courseType,  description, star, name
                               );
                             };
 
+     interface RecommendedCardProps {
+                              headerText1: string;
+                              headerText2: string;
+                              descriptionText1: string;
+                              descriptionText2: string;
+                              recommendedText?: string;
+                              benefit: string;
+                              text1: string;
+                              text2: string;
+                              text3: string;
+                              text4: string;
+                            }
+
+                            export const RecommendedCard = ({ headerText1, headerText2,  descriptionText1, descriptionText2, recommendedText, benefit, text1, text2, text3, text4 }: RecommendedCardProps ) => {
+                              return (
+                                <div className='relative pl-[30px] mb-[6%] w-[18%] border-4 border-t-[15px] border-primaryBlue rounded-[15px] rounded-t-[5px] rounded-tl-lg'>
+                              <p className="absolute bg-primaryYellow rounded-t-[10px] -top-[8.4%] left-[57%]  px-4 py-1 text-[17px] text-primaryWhite ">
+                                                              {recommendedText}
+                                                            </p>
+                                                         <div className=''>
+                                                          <p className='text-[25px] font-bold pt-[35px]'><span className='text-primaryYellow'> {headerText1} </span> {headerText2} </p>
+                                                          <p className='pt-[20px] text-[18px]'> {descriptionText1} <span className='font-bold'> {descriptionText2} </span> </p>
+                                                          <div className='pt-[30px]'>
+                                                          <Button className='w-[275px]' text='Select'/>
+                                                          </div>
+                            
+                                                          <p className='text-[20px] font-bold my-[25px]'> {benefit} </p>
+                                                          
+                                                          <div className='flex flex-col gap-[10px] mb-[80px]'>
+                                                            <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[84%] text-[19px]'> {text1}</p>
+                                                            </div>
+                            
+                                                              <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[84%] text-[19px]'> {text2} </p>
+                                                            </div>
+                                                            
+                                                            <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[84%] text-[19px]'> {text3} </p>
+                                                            </div>
+                            
+                                                              <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[85%] text-[19px]'> {text4} </p>
+                                                            </div>
+                                                           
+                                                             
+                                                          </div>
+                                                         </div> 
+                                                         </div>
+
+                              );
+                            };
+
+                            interface NonRecommendedCardProps {
+                              headerText1: string;
+                              headerText2: string;
+                              descriptionText1: string;
+                              descriptionText2: string;
+                              benefit: string;
+                              text1: string;
+                              text2: string;
+                              text3: string;
+                              text4: string;
+                            }
+
+                            export const NonRecommendedCard = ({ headerText1, headerText2,  descriptionText1, descriptionText2, benefit, text1, text2, text3, text4 }: NonRecommendedCardProps ) => {
+                              return (
+                                                         <div className='pl-[30px] mb-[6%] w-[18%]  border-gray-300 shadow-md border-t-[15px] border-primaryBlue rounded-[6px] rounded-t-[20px]'>
+                                                          <p className='text-[25px] font-bold pt-[35px]'><span className='text-primaryYellow'> {headerText1} </span> {headerText2} </p>
+                                                          <p className='pt-[20px] text-[18px]'> {descriptionText1} <span className='font-bold'> {descriptionText2} </span> </p>
+                                                          <div className='pt-[30px]'>
+                                                          <Button className='w-[275px]' text='Select'/>
+                                                          </div>
+                            
+                                                          <p className='text-[20px] font-bold my-[25px]'> {benefit} </p>
+                                                          
+                                                          <div className='flex flex-col gap-[10px] mb-[80px]'>
+                                                            <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[84%] text-[19px]'> {text1}</p>
+                                                            </div>
+                            
+                                                              <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[84%] text-[19px]'> {text2} </p>
+                                                            </div>
+                                                            
+                                                            <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[84%] text-[19px]'> {text3} </p>
+                                                            </div>
+                            
+                                                              <div className='flex gap-[10px]'>
+                                                              <MarkIcon/>
+                                                            <p className='w-[85%] text-[19px]'> {text4} </p>
+                                                            </div>
+                                                           
+                                                             
+                                                          </div>
+                                                         </div> 
+                              );
+                            };
+
 
 export default SyallabusCard;
+
+
+
+

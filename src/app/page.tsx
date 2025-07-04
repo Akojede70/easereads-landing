@@ -278,10 +278,9 @@ const page = () => {
                             </div>
                            </section>
 
-
-
                           {/* practice Exams Questions */}
-                           <div className='bg-primaryWhite py-[100px] mt-[60px]'>
+                          <section>
+                           <div className='bg-white py-[100px] mt-[60px]'>
                           <div className='flex pl-[7%] gap-[20%]'>
                           <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
                            <h2 className='text-[30px] font-bold mb-[20px]'> Practice Exams Questions</h2>
@@ -299,14 +298,13 @@ const page = () => {
                             <div >
                               <Button text="Practice Exams" />
                             </div>
-                            
-
                           </div>
                           <div>
                             <img src={Practice.src} alt='practice' height={620} width={620}/>
                           </div>
                           </div>
                           </div>
+                          </section>
 
 
                             {/* review */}
