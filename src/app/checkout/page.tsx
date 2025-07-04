@@ -9,9 +9,9 @@ import { BlueButton4 } from    '../components/shared/button'
 const checkout = () => {
   return (
     <Layout >
-      <div className='space-y-80 bg-[#F5F5F5]'>
-    <div className='flex justify-between gap-20 px-20 py-10  '>
-
+      <div className='md:pace-y-80 space-y-10 bg-[#F5F5F5]'>
+    <div className='md:flex md:justify-between md:gap-20 px-20 py-10  '>
+    <div>
         <div className='py-10 bg-white w-[1400px] h-[110px] rounded-2xl  '>
            <h1 className='border-b py-2 pl-10 border-[#F5F5F5]'>Cart(2)</h1>
            <div className='' >
@@ -44,14 +44,15 @@ const checkout = () => {
           <div className='flex justify-between px-5 pb-10'> Sub Total <span>N7,000 </span></div>
           <div className='px-5 '><BlueButton4  /></div>
         </div>
+        </div>
     </div>
     {/* related product */}
-    <div className='pl-20 mt-20'>
+    <div className='pl-20 mt-20 '>
     <div >
     <p className='pt-10 font-medium text-xl'>Related Product</p>
     {/* cards */}
     <div>
-      <div className='flex gap-2 justify-between px-5   '>
+      <div className='md:flex gap-2 justify-between px-5 '>
       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook.src}

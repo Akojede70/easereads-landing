@@ -5,6 +5,7 @@ interface ButtonProps {
     text: string;
     onClick?: React.MouseEventHandler<HTMLDivElement>;
     className?: string;
+    
 }
 
 export const button = ({ text, onClick, className }: ButtonProps) => {
@@ -17,8 +18,9 @@ export const button = ({ text, onClick, className }: ButtonProps) => {
 
 export const TransparentRightArrowButton = () => {
   return (
-       <div>
+    <div >
       <div className='flex gap-5 p-3 justify-center'>Next page <span className='p-1'><RightArrow/></span> </div>
+      {/* <button  type={type}>{text}</button> */}
     </div>
   )
 }
@@ -34,8 +36,9 @@ export const TransparentLeftArrowButton = () => {
 }
 export const TransparentButton = () => {
   return (
-    <div className='border w-[70px] h-[48px] bg-transparent border-[#333333] text-[#333333] rounded-2xl  '>
+    <div  >
       <div className='py-3 px-4 '>View</div>
+      {/* <button >{text}</button> */}
     </div>
   )
 }
@@ -80,7 +83,7 @@ export const BlueButton4 = () => {
 
 export const BlueButton3 = () => {
   return (
-    <div className='border w-[600px] h-[45px] text-white bg-primaryBlue rounded-2xl'>
+    <div className='border  md:w-[600px] w-[200px] h-[45px] text-white bg-primaryBlue rounded-2xl'>
       <div className='flex gap-4 py-3 justify-center'>Add Textbooks to Cart <span className=''><Cart2/></span> </div>
     </div>
   )
@@ -95,7 +98,7 @@ export const RemoveButton = () => {
 
 export const TransparentButton4 = () => {
   return (
-    <div className='border w-[600px] h-[45px] bg-transparent border-primaryBlue text-[#333333] rounded-2xl  '>
+    <div className='border md:w-[600px] w-[200px] h-[45px] bg-transparent border-primaryBlue text-[#333333] rounded-2xl  '>
       <div className='py-3  flex justify-center '>Preview Textbook</div>
     </div>
   )

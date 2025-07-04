@@ -19,7 +19,7 @@ const marketplace = () => {
         <h1 className='font-semibold text-black'>Market</h1>
         <p className='pb-5'>Order Study Materials</p>
          <div>
-        <input  className='w-[900px] h-[50px] border-2 rounded-2xl py-5 bg-white placeholder:pl-10' placeholder={'Search for Subjects material'}/>
+        <input  className='md:w-[900px]  w-[350px] flex justify-center h-[50px] border-2 rounded-2xl py-5 bg-white placeholder:pl-10' placeholder={'Search for Subjects material'}/>
     </div>
         {/* <div className='absolute'>
         <InputFieldIcon  />
@@ -27,7 +27,8 @@ const marketplace = () => {
         </div> */}
       </div>
    {/* picture cards */}
-   <div className='flex gap-2 justify-between '>
+   <div className=''>
+   <div className='md:flex flex flex-wrap gap-2 justify-between '>
       <div className='py-10'>
          <MarketCard
         imageSrc={PhysicsBook.src}
@@ -70,7 +71,7 @@ const marketplace = () => {
       </div>
       </div>
       {/* video card */}
-      <div  className='flex gap-2 justify-between' >
+      <div  className='md:flex flex flex-wrap gap-2 justify-between' >
          <div className='py-10'>
          <MarketCard
         imageSrc={MarketVideo.src}
@@ -113,7 +114,7 @@ const marketplace = () => {
       </div>
       </div>
        {/* picture cards */}
-   <div className='flex gap-2 justify-between '>
+   <div className='md:flex flex flex-wrap gap-2 justify-between '>
       <div className='py-10'>
          <MarketCard
         imageSrc={PhysicsBook.src}
@@ -156,7 +157,7 @@ const marketplace = () => {
       </div>
       </div>
             {/* video card */}
-      <div  className='flex gap-2 justify-between' >
+      <div  className='md:flex flex flex-wrap gap-2 justify-between' >
          <div className='py-10'>
          <MarketCard
         imageSrc={MarketVideo.src}
@@ -198,14 +199,16 @@ const marketplace = () => {
       />
       </div>
       </div>
-        <div className='gap-x-60 py-20 pl-32 flex justify-center '>
-          <div className=' flex justify-items-center  '>
-              <div className='flex gap-10'>
-              <TransparentButton />
+      </div>
+      
+        <div className='md:gap-x-60 md:py-20 py-10 md:pl-32 flex justify-center '>
+          <div className=' flex md:justify-items-center  '>
+              <div className='flex md:gap-10 gap-5'>
+              <TransparentButton  />
               <CartButton />
               </div>
               </div>
-              <div className='text-[#000000] pt-2  pl-36 '><div className='flex justify-end'>Page 1 of 400</div></div>
+              <div className='text-[#000000] pt-2  md:pl-36 '><div className='flex md:justify-end justify-center'>Page 1 of 400</div></div>
 
              </div>
     </div>

@@ -6,7 +6,7 @@ const All = () => {
   return (
    <div>
 
-    <div className='py-[20px] flex flex-wrap gap-8'>
+    <div className='py-[20px] md:flex flex flex-wrap md:gap-8 gap-10'>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -94,14 +94,15 @@ const All = () => {
     </div>
 
     {/* buttons */}
-    <div className='gap-x-60 py-20 pl-32 flex justify-center '>
-    <div className=' flex justify-items-center  '>
-        <div className='flex gap-10'>
+    <div className='md:gap-x-60 md:py-20 py-10 md:pl-32 flex justify-center '>
+    <div className=' flex md:justify-items-center  '>
+    <div className='flex md:gap-10 gap-5'>
         <TransparentButton />
         <BlueButton />
         </div>
         </div>
-        <div className='text-[#000000] pt-2  pl-36 '><div className='flex justify-end'>Page 1 of 400</div></div>
+        <div className='text-[#000000] pt-2  md:pl-36 '><div className='flex md:justify-end justify-center'>Page 1 of 400</div></div>
+
        
        </div>
     </div>
