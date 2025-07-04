@@ -37,13 +37,13 @@ interface LearningCardProps {
 
 export const LearningCard = ({ bigIcon, title1, title2,  description }: LearningCardProps ) => {
   return (
-    <div className='w-[23%] pb-[30px] flex flex-col gap-[15px] items-center justify-center mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
+    <div className='md:w-[23%] pb-[30px] flex flex-col gap-[15px] md:px-5 items-center md:justify-center mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
       <img src={bigIcon} alt='blog-image'className='pt-[30px]' />
       <div className='text-center font-bold text-xl text-primaryBlue'>
-            <p className='w-[250px]'>{title1}</p>
-        <p className='w-[250px]'>{title2}</p>
+            <p className='md:w-[250px]'>{title1}</p>
+        <p className=''>{title2}</p>
       </div>
-              <p className='w-[380px] text-gray-700'>{description}</p>
+              <p className=' text-gray-700'>{description}</p>
     </div>
   );
 };
@@ -139,12 +139,12 @@ export const ReviewCard = ({ passportImage, courseType,  description, star, name
 
                             export const SyallabusCard = ({ course,  description, }: SyallabusCardProps ) => {
                               return (
-                              <div className='w-[20%] pl-[25px] pt-[30px]  pb-[30px] flex flex-col gap-[15px] mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
+                              <div className='w-[16.7%] pl-[25px] pt-[30px]  pb-[30px] flex flex-col gap-[15px] mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
                                   <div className='font-bold text-xl text-primaryBlue'>
                                         <p className='w-[250px]  text-primaryBlack'>Syllabus for </p>
-                                    <p className='w-[250px]'>{course}</p>
+                                    <p className='w-[230px]'>{course}</p>
                                   </div>
-                                          <p className='w-[340px] text-gray-700'>{description}</p>
+                                          <p className='w-[270px] text-gray-700'>{description}</p>
                                           <div className='flex gap-[10px]'>
                                             <p className='text-primaryBlue'> Download </p>
                                             <Download />

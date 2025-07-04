@@ -23,25 +23,27 @@ const Navbar: React.FC = () => {
   }, [router]);
 
   return (
-                            <nav className="md:w-full h-[70px] bg-primaryWhite flex gap-[30px] md:gap-[62%] shadow-2xl">
+                            <nav className="md:w-full h-[70px] bg-primaryWhite flex gap-[80px] md:gap-[55%] shadow-2xl">
                               <div className="ml-[20px] md:ml-[120px] pt-[15px]">
                                 <h2 className="text-xl md:text-3xl font-bold text-primaryBlue cursor-pointer">
                                   
                                    <Link href="/">Easereads</Link>
                                 </h2>
                               </div>
-                              <div className="flex gap-[0%] md:gap-[10%]">
+                              <div className="flex md:gap-[10%]">
                                 <div className="flex gap-[10px] pt-[20px]">
                                 <Cart />
                                 <p> Cart</p>
                                 </div>
+                                  <div className="flex -space-x-20">
 
-                                <div className="flex w-[200px] gap-[10px] pl-[20px] pt-[20px] cursor-pointer relative" onClick={handleClick}>
-                                  <Menu />
-                                  <p>Menu</p>
-                                  <div className="pt-[5px]">
+                                <div className="flex w-[200px] md:gap-[10px] pl-[20px] pt-[20px] cursor-pointer relative" onClick={handleClick}>
+                                 <div> <Menu /></div>
+                          
+                                 <div className="md:flex hidden"> <p className="flex ">Menu
+                                  <span className="pt-[5px]">
                                     {isOpen ? <FaChevronUp /> : <DownArrow />}
-                                  </div>
+                                  </span></p></div>
 
                                   {/* Dropdown */} 
                                   {isOpen && (
@@ -71,10 +73,10 @@ const Navbar: React.FC = () => {
                         </div>
                                   )}
                                 </div>
-                            <div className="pt-[10px] ml-[20px]">
+                            <div className="pt-[10px] ">
                               <Mode/>
                             </div>
-
+                            </div>
                             </div>
                           </nav>
   );

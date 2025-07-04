@@ -18,39 +18,39 @@ const page = () => {
               <div>
                 {/* first appearance */}
               <section className="w-full relative h-screen flex  overflow-hidden">
-                <div className="absolute w-[39%] h-full bg-gradient-to-r from-black via-black/10 via-black/100 to-transparent z-10"></div>
+                <div className="absolute w-[39%] h-full bg-gradient-to-r from-black  via-black/100 to-transparent z-10"></div>
                 <div className="w-full h-full flex">
                   <div className="w-[20%] h-full"></div>
                   <div className="w-[80%] h-full border-amber-300">
-                    <img src={YoungLady.src} alt="lady" className="w-[1520] h-[911px]" />
+                    <img src={YoungLady.src} alt="lady" className="md:w-[1520] w-[500px] md:h-[911px] h-full" />
                   </div>
                 </div>
   
                 <div className='absolute mt-[8%] ml-[6%] z-10'>
                      <div className='w-[60%]'>
-                          <h2 className='text-5xl font-bold text-primaryWhite'>Ace Your Exams with <span className='text-[#FF9F23]'>EaseReads</span></h2>
+                          <h2 className='md:text-5xl text-3xl md:font-bold font-medium text-primaryWhite'>Ace Your Exams with <span className='text-[#FF9F23]'>EaseReads</span></h2>
                      </div>
                           <div> 
-                           <div className='w-[38%] mt-[7%]'>
-                          <p className='text-[17px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
+                           <div className='md:w-[38%] w-[20%] mt-[7%]'>
+                          <p className='md:text-[17px] text-[12px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
                            </div>
                           </div>
-                          <div className='mt-[9%] w-full flex gap-[30px]'>
-                          <Button text="start Reading" />
-                          <button className=' w-[22%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
+                          <div className='mt-[9%]  md:flex md:gap-[30px]'>
+                          <Button text="start Reading"  />
+                          <button className=' md:w-[22%] p-[10px]  border rounded-[8px] text-primaryWhite'> <span className='flex items-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
                           </div>
-                                 <div className='mt-[20%] w-[190%] bg-primaryBlue rounded-[30px] text-primaryWhite flex justify-around align-center  p-[20px]'>
-                            <div className='w-[28%] flex gap-[20px] border-r-2'>
-                          <p className='text-2xl font-bold'> 30 + </p>
-                          <div className='w-[30%]'>
-                            <p >   Tutorial <span className='pl-[2px]'> Videos</span> </p>
+                                 <div className='mt-[20%] md:w-[190%] w-[80%]  bg-primaryBlue rounded-[30px] text-primaryWhite flex justify-around align-center  p-[20px]'>
+                            <div className='md:w-[28%] flex md:gap-[20px] border-r-2'>
+                          <p className='md:text-2xl md:font-bold'> 30 + </p>
+                          <div className='md:w-[30%] w-[10%]'>
+                            <p >   Tutorial <span className='md:pl-[2px]'> Videos</span> </p>
                           </div>
                           
                             <Video  />
                             </div>
-                           <div className='w-[28%] flex gap-[20px] border-r-2'>
+                           <div className='md:w-[28%] flex md:gap-[20px] border-r-2'>
                           <p className='text-2xl font-bold'> 12 + </p>
-                          <div className='w-[30%]'>
+                          <div className='md:w-[30%]'>
                             <p >   Textbooks <span className='pl-[2px]'> Available</span> </p>
                           </div>
                           
@@ -58,7 +58,7 @@ const page = () => {
                             </div>
                             <div>
 
-                            <div className='w-[90%]'> <span className='text-xl font-bold'> Unlimited </span> Exam Practice </div>
+                            <div className='md:w-[90%]'> <span className='md:text-xl md:font-bold'> Unlimited </span> Exam Practice </div>
                             </div>
                           </div>
                                       </div>
@@ -69,7 +69,7 @@ const page = () => {
           {/* service overview */}
                             <div className=''>
                               <h2 className='text-[30px] font-bold ml-[100px] pt-[70px]'> Service Overview </h2>
-                              <div className='flex items-center justify-center gap-[10px]'>
+                              <div className='md:flex items-center justify-center gap-[10px]'>
                           <ServiceCard 
                           imageSrc={Readers.src}
                           title="IJMB"
@@ -98,9 +98,9 @@ const page = () => {
                               <div className='bg-[#DEE8F0] py-[100px]'>
                           <h2 className='text-[30px] font-bold mb-[20px] ml-[7%]'> About Us </h2>
 
-                          <div className='flex pl-[7%] gap-[20%] '>
+                          <div className='md:flex flex md:flex-row flex-col-reverse pl-[7%] gap-[20%] '>
 
-                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                          <div className='md:w-[37%] flex flex-col gap-[35px] text-[17px] py-5'>
 
                             <p>Welcome to Easereads, where learning meets innovation! At our core, we're driven by a commitment to revolutionize your academic journey. Explore a wealth of resources, from textbooks to engaging videos and Easereads AI for instant clarity </p>
                             <p> Our User-friendly study planner and flexible exam options cater to your unique needs, ensuring a personalized approach to your academic goals. we are not just a platform; we are dynamic space designed to empower students.</p>
@@ -123,7 +123,7 @@ const page = () => {
 
                             </div>
                             
-                           <div className='py[30px] flex items-center justify-center mb-[50px]'>
+                           <div className='py-[30px] md:flex gap-5   items-center justify-center flex-wrap mb-[50px]'>
                             <LearningCard 
                             title1={'Textbooks to Help'}
                             title2={'You Gain Insights'}
@@ -143,7 +143,7 @@ const page = () => {
                             bigIcon={ConversationImage.src}
                             />
                            </div>
-                           <div className='flex items-center justify-center'>
+                           <div className='md:flex items-center md:justify-center'>
                             <LearningCard 
                             title1={'Live Exam Practice'}
                             title2={'Software'}
@@ -161,44 +161,49 @@ const page = () => {
                             
                             {/* promo section */}
                           <section>
-                          <div className="my-[150px] flex items-center justify-center h-[500px] bg-white">
-  <div className="relative w-full h-full bg-gradient-to-r from-[#106EBE] to-[#FF9F23] text-white text-center overflow-hidden">
-    <div className="absolute top-0 left-0 w-1/2 h-full bg-[#FF9F23] transform -skew-x-15 origin-bottom-left"></div>
-    <div className="absolute top-0 right-0 w-[70%] h-full bg-[#106EBE] transform skew-x-15 origin-bottom-right"></div>
-    <div className="relative z-10 flex flex-col items-center justify-center h-full px-6">
-      <h2 className="text-4xl font-bold mb-2">JUPEB PROMO OFFER</h2>
-      <p className="text-[18px]">Get undefined percent Discount offer to Purchase Jupeb</p>
-      <p className="text-[18px] mb-[30px]"> Textbooks for <span className='font-bold'>Mathematics, Chemistry, Government  </span></p>
-      <p className="text-md mb-4 font-bold">Promo end on the <span className='text-[#FF9F23]'> 14th of April, 2025</span></p>
-      <button className="bg-[#FF9F23] mt-[20px] text-white font-semibold py-2 px-6 rounded-[10px] hover:bg-yellow-600 transition duration-300">
-        Get Offer Now
-      </button>
-    </div>
-  </div>
-</div>
+                         <PromoCard 
+                          text1={'JUPEB PROMO OFFER'}
+                          text2={'Get undefined percent Discount offer to Purchase Jupeb'}
+                          text3={'Textbooks for'}
+                          text4 ={'Mathematics, Chemistry, Government '}
+                          text5={'Promo end on the'}
+                          text6={'14th of April, 2025'}
+                          text7={'Get Offer Now'}
+                          />
+
                           </section>
 
-                          {/* The Promo card joining whats app community */}
-                             <section>
-                          <PromoCard 
-                          text1={'Join Our Whatsapp community for free'}
-                          text2={'Get help with Jupeb-related questions and study resources provided by easereads.'}
-                          text3={'Connect with students from different schools for collaborative learning'}
-                          text4 ={'Find motivation and support during your Jupeb exam preparation Journey'}
-                          text5={'Stay informed about Jupeb exam important announcements'}
-                          />
-                             </section>
+                              <section>
+                             <div className='bg-primaryWhite py-[100px] mt-[60px]'>
+                                                          <div className='md:flex flex-col-reverse flex pl-[7%] gap-[20%]'>
+                                                          <div className='md:w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                                                           <h2 className='text-[30px] font-bold mb-[20px]'> Join Our Whatsapp community for free </h2>
+                                                            <p>Get help with Jupeb-related questions and study resources provided by easereads. </p>
+                                                            <p> Connect with students from different schools for collaborative learning </p>
+                                                            <p> Find motivation and support during your Jupeb exam preparation Journey</p>
+                                                            <p> Stay informed about Jupeb exam important announcements </p>
+                                                            <div className='flex gap-[40px]'>
+                                                              <Button text="Click to join" />
+                                                            <Whatsapp />
+                                                            </div>
+                                                          </div>
+                                                          <div>
+                                                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                                                          </div>
+                                                          </div>
+                                                          </div>
+                                </section>
 
                            <section className='bg-lightBlue'>
                             {/* market and video */}
                               <div>
-                                <div className='w-[72.8%] pt-[70px] font-bold ml-[14%] flex justify-between'>
+                                <div className='md:w-[72.8%] pt-[70px] font-bold ml-[14%] flex justify-between'>
                                 <p className='text-[20px]'> Market Place</p>
                                  <p className='text-primaryBlue'> See More</p>
                                 </div>
                            
                                <p className='ml-[14%] py-[20px]'> Order Study Material</p>
-                            <div className='flex  items-center justify-center gap-[20px]'>
+                            <div className='md:flex space-y-5  items-center justify-center gap-[20px]'>
                                <ShopCard 
                                 book={<PhysicsBook/>}
                                 courseType={"JUPEB"}
@@ -237,14 +242,14 @@ const page = () => {
 
                             <div>
                              <div className='pt-[130px] pl-[14.5%]'>
-                              <div className='w-[84%] flex justify-between'>
+                              <div className='md:w-[84%] flex justify-between'>
                                  <p className='text-3xl font-bold'> Recommended Videos for you</p>
                                                                <p className='text-primaryBlue font-bold'> See More</p>
                               </div>
                               
-                              <p className='w-[53%] pt-[1%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
+                              <p className='md:w-[53%] pt-[1%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
                              </div>
-                               <div className=' pt-[20px] pb-[80px] flex items-center justify-center gap-[10px]'>
+                               <div className=' pt-[20px] pb-[80px] md:flex items-center justify-center gap-[10px]'>
                               
                               <VideoCard 
                               videoImage={<VideoIcon/>}
@@ -277,10 +282,10 @@ const page = () => {
 
                           {/* practice Exams Questions */}
                            <div className='bg-primaryWhite py-[100px] mt-[60px]'>
-                          <div className='flex pl-[7%] gap-[20%]'>
-                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                          <div className='md:flex flex flex-col-reverse pl-[7%] gap-[20%]'>
+                          <div className='md:w-[37%] flex flex-col gap-[35px] text-[17px]'>
                            <h2 className='text-[30px] font-bold mb-[20px]'> Practice Exams Questions</h2>
-                           <div className='w-[90%]'>
+                           <div className='md:w-[90%]'>
                              <p>Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing previously asked questions and new question on any topic or Subject of your choice </p>
                            </div>
 
@@ -346,29 +351,29 @@ const page = () => {
                               {/* updated Easereads */}
                            <section >
                           
-<div
-  className="w-full h-[650px] relative"
-  style={{
-    backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
-    backgroundSize: 'cover',
-    backgroundPosition: 'center',
-    backgroundRepeat: 'no-repeat'
-  }}
->
-<div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
-  <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
-  <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
+                              <div
+                                className="w-full h-[650px] relative"
+                                style={{
+                                  backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
+                                  backgroundSize: 'cover',
+                                  backgroundPosition: 'center',
+                                  backgroundRepeat: 'no-repeat'
+                                }}
+                              >
+                              <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
+                                <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
+                                <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
 
-  <div className='flex gap-[20px]'>
-   <input
-        className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
-        placeholder='Email Address'
-        />
-        <Button text="Join Us" />
-</div>
-        <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
-</div>
-</div>
+                                <div className='flex gap-[20px]'>
+                                <input
+                                      className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
+                                      placeholder='Email Address'
+                                      />
+                                      <Button text="Join Us" />
+                              </div>
+                                      <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
+                              </div>
+                              </div>
                            </section>
 
                            <section className='bg-[#f5f5f5]'>
@@ -379,30 +384,30 @@ const page = () => {
                                 <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                  
                                   <BlogCard
-        imageSrc={Blog.src}
-        title="How to Answer Objection Rightly"
-        date="April 12th 2025"
-        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
-      />
+                                  imageSrc={Blog.src}
+                                  title="How to Answer Objection Rightly"
+                                  date="April 12th 2025"
+                                  description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
+                                />
 
-      <BlogCard
-        imageSrc={Blog.src}
-        title="Mastering Negotiation Skills"
-        date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
-      />
-       <BlogCard
-        imageSrc={Blog.src}
-        title="Mastering Negotiation Skills"
-        date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
-      />
-       <BlogCard
-        imageSrc={Blog.src}
-        title="Mastering Negotiation Skills"
-        date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
-      />
+                                <BlogCard
+                                  imageSrc={Blog.src}
+                                  title="Mastering Negotiation Skills"
+                                  date="May 5th 2025"
+                                  description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                />
+                                <BlogCard
+                                  imageSrc={Blog.src}
+                                  title="Mastering Negotiation Skills"
+                                  date="May 5th 2025"
+                                  description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                />
+                                <BlogCard
+                                  imageSrc={Blog.src}
+                                  title="Mastering Negotiation Skills"
+                                  date="May 5th 2025"
+                                  description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                />
                                 </div>
                             
                            </section>

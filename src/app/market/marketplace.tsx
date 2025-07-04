@@ -1,4 +1,4 @@
-import { Layout } from '@/app/components'
+import { Layout, PromoCard } from '@/app/components'
 import React from 'react'
 // import { InputFieldIcon } from '../components/InputField'
 import { Search } from '../assets/icons'
@@ -9,22 +9,19 @@ import { CartButton, TransparentButton, TransparentLeftArrowButton } from '../co
 const marketplace = () => {
   return (
     <div className='pl-20' >
-      <div className=' py-10'> 
+      <div className='pt-10'> 
         <TransparentLeftArrowButton />
       </div>
         <div>
-          {/* imageSrc={Hero}  */}
+          < PromoCard text1='JUPEB PROMO OFFER' text2='Get undefined percent Discount offer to Purchase Jupeb ' text3='Textbooks for ' text4='Mathematics, Chemistry, Government' text5='Promo end on the' text6='14th of April, 2025' text7='Get Offer Now' />
         </div>
-      <div className=' py-10'>
+      <div className=' pb-10'>
         <h1 className='font-semibold text-black'>Market</h1>
         <p className='pb-5'>Order Study Materials</p>
          <div>
         <input  className='md:w-[900px]  w-[350px] flex justify-center h-[50px] border-2 rounded-2xl py-5 bg-white placeholder:pl-10' placeholder={'Search for Subjects material'}/>
     </div>
-        {/* <div className='absolute'>
-        <InputFieldIcon  />
-        <div className='relative bottom-11 flex justify-end '><Search /></div>
-        </div> */}
+        
       </div>
    {/* picture cards */}
    <div className=''>
