@@ -2,13 +2,48 @@ import React from 'react'
 import { BlogCard, Layout } from '../components'
 import { ReviewCard } from '../components/coursecard'
 import { Correction, Passport, QuestionMark, Stars, Time } from '../assets/icons'
-import { Blog, Practice, Shelf } from '../assets/images'
+import { Blog, Practice, Shelf, Typing } from '../assets/images'
 import FAQAccordion from '../components/accordion'
 import Button from '../components/shared/button'
 
 const page = () => {
   return (
     <Layout>
+
+      <section >
+        <section >
+                                                           
+                                                               <div
+                                                                 className="w-full h-[650px] relative"
+                                                                 style={{
+                                                                   backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Typing.src})`,
+                                                                   backgroundSize: 'cover',
+                                                                   backgroundPosition: 'center',
+                                                                   backgroundRepeat: 'no-repeat'
+                                                                 }}
+                                                               >
+                                                               <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
+                                                                 <p className='text-[60px]'> Practice </p>
+                                                                 <p className='text-[70px]'> <span className='text-primaryYellow'> English </span> Exams</p>
+                                                                 <p className='text-[60px] mb-[25px]'> Questions </p>
+                                                                 <p> Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing </p>
+                                                                 <p className='mt-[20px] mb-[35px]'> previously asked questions and new question on any topic or Subject of your choice </p>
+                                                                 <div className='flex items-center justify-center'>
+                                                                 <Button className='w-[360px]' text={'Click to Practice'}/>
+                                                                 </div>
+                                                                </div>
+                                                               </div>
+                                                               <div className='flex justify-center items-center'>
+                                                               <div className='absolute mx-auto flex items-center justify-center top-[76%] bg-primaryWhite rounded-[200px] h-[75px] w-[1000px]'>
+                                                                  <div className='text-primaryBlack flex items-center justify-center gap-[20px]'>
+                                                                <div className='flex gap-[10px]'> <QuestionMark /><p className='pt-[8px]'> 5,000+ Exams Questions</p> </div>
+                                                                <div className='flex gap-[10px]'>  <Correction/> <p className='pt-[8px]'> After Exam Correction </p> </div>
+                                                                <div className='flex gap-[10px]'> <Time /><p className='pt-[8px]'>Lifetime access</p> </div>
+                                                                  </div>
+                                                              </div>
+                                                               </div>
+                                                            </section>
+      </section>
        
                                   <section className='bg-lightBlue'>
                                                              <p className='pl-[11%] pt-[8%] text-3xl font-bold'> User reviews and Success stories </p> 

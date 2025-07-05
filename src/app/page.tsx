@@ -280,7 +280,7 @@ const page = () => {
 
                           {/* practice Exams Questions */}
                           <section>
-                           <div className='bg-white py-[100px] mt-[60px]'>
+                           <div className='bg-white py-[100px]'>
                           <div className='flex pl-[7%] gap-[20%]'>
                           <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
                            <h2 className='text-[30px] font-bold mb-[20px]'> Practice Exams Questions</h2>

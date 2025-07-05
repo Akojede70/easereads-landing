@@ -26,6 +26,7 @@ import Man from "./man.png"
 import Robot from "./roboot.png"
 import People from "./people.png"
 import Schoolgirl from "./schoolgirl.png"
+import Typing from './typing.png'
 export {
     Lady,
     YoungLady,
@@ -54,5 +55,6 @@ export {
     Man,
     Robot,
     People,
-    Schoolgirl
+    Schoolgirl,
+    Typing
 }
