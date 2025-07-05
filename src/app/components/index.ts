@@ -2,14 +2,14 @@ import Footer from "./footer"
 import Navbar from "./navbar"
 import Layout from "./layout"
 import BlogCard from "./blogcard"
-import CourseCard from "./coursecard"
+import CourseCard from "./card"
 import ServiceCard from "./servicecard"
 import Shared from "./shared"
 import Accordion from "./accordion"
 import CartCard from "./cartcard"
 import MarketCard from "./marketcard"
 import PromoCard from "./promocard"
-import { LearningCard, VideoCard, SyallabusCard, ShopCard, RecommendedCard, NonRecommendedCard } from "./coursecard"
+import { LearningCard, VideoCard, SyallabusCard, ShopCard, RecommendedCard, NonRecommendedCard, ProcessCard } from "./card"
 
 export {
     Footer,
@@ -28,5 +28,6 @@ export {
     ShopCard,
     PromoCard,
     RecommendedCard,
-    NonRecommendedCard
+    NonRecommendedCard,
+    ProcessCard
 }

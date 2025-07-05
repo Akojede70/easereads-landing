@@ -1,7 +1,8 @@
 // components/BlogCard.tsx
 import React from 'react';
-import { Download, MarkIcon, ProductIcon, Stars } from '../assets/icons';
+import { Download, MarkIcon, OneIcon, ProductIcon, Stars } from '../assets/icons';
 import Button from './shared/button';
+import { BookImage } from '../assets/images';
 
 interface BlogCardProps {
   imageSrc: string;
@@ -261,6 +262,28 @@ export const ReviewCard = ({ passportImage, courseType,  description, star, name
                                                          </div> 
                               );
                             };
+
+
+interface ProcessCardProps {
+                              headerText: string;
+                              description: string;
+                              icon: any;
+                            }
+
+                            export const ProcessCard = ({ headerText, description, icon }: ProcessCardProps ) => {
+                              return (
+                                            <div className='bg-primaryWhite shadow-md h-[130px] rounded-[10px] w-[600px]'>
+                                              <div className='flex justify-center gap-[30px] pt-[30px]'>
+                                                <img src={icon} alt="book" className='h-[45px]'/>
+                                                <div className='flex flex-col'>
+                                                  <p className='text-[18px] text-primaryBlue'> {headerText}</p>
+                                              <p className='w-[400px]'> {description} </p>
+                                                </div>
+                                              </div>
+                                              </div>
+                              );
+                            };
+
 
 
 export default SyallabusCard;

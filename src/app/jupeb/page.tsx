@@ -2,9 +2,9 @@ import React from 'react'
 import { BlogCard, Layout, LearningCard, MarketCard, NonRecommendedCard, RecommendedCard, ShopCard, SyallabusCard, VideoCard } from '../components'
 import { AnalyticsImage, BookImage, ConversationImage, Group, Live, MarketVideo, OnlineImage, VideoImage, PhysicsBook, Schoolgirl, Practice, Blog, Shelf } from '../assets/images'
 import  Button   from '../components/shared/button'
-import { Correction, Download, MarkIcon, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon, } from '../assets/icons';
+import { Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon,  } from '../assets/icons';
 import FAQAccordion from '../components/accordion';
-import { ReviewCard } from '../components/coursecard';
+import { ReviewCard } from '../components/card';
 // import SyallabusCard from '../components/coursecard';
 
 

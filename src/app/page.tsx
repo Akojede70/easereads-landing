@@ -6,7 +6,7 @@ import { Blog,  } from '@/app/assets/images';
 import {YoungLady, Practice, AnalyticsImage, ConversationImage, VideoImage, OnlineImage, BookImage, Readers, Shelf } from './assets/images';
 import { ServiceCard, LearningCard } from './components';
 import { Shared } from './components';
-import { ReviewCard } from './components/coursecard';
+import { ReviewCard } from './components/card';
 
 import FAQAccordion from './components/accordion';
 
