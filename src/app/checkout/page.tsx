@@ -41,7 +41,7 @@ const checkout = () => {
         <div className='md:w-[480px] md:h-[200px] bg-white rounded-2xl md:pt-10 '>
           <p className='border-b py-2 border-[#F5F5F5] p-5 '>Cart Summary</p>
 
-          <div className='flex justify-between px-5 pb-10'> Sub Total <span>N7,000 </span></div>
+          <div className='flex justify-between px-5 pb-10'> Sub Total <span className='font-black'>N7,000 </span></div>
           <div className='px-5 '><BlueButton4  /></div>
         
         </div>

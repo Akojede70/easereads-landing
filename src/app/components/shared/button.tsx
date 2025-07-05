@@ -10,7 +10,7 @@ interface ButtonProps {
 
 export const button = ({ text, onClick, className }: ButtonProps) => {
   return (
-    <div className={` text-center bg-primaryBlue p-[10px] md:px-[30px] rounded-[10px] text-primaryWhite ${className}`} onClick={onClick}>
+    <div className={` text-center bg-primaryBlue p-[10px] md:px-[2px] md:w-[27%]  w-[160px] rounded-[10px] text-primaryWhite ${className}`} onClick={onClick}>
         <button>{text}</button>
     </div>
   )
