@@ -4,7 +4,7 @@ import React from 'react'
 const bookdesc = () => {
   return (
     <div>
-        <div className='py-5'>
+        <div className='border-t py-5'>
             <p>This Book explores the fundamentals of mechanics, including motion, force, and energy, as well as the physical properties of solids,<br /> liquids, and gases.</p>
         </div>
         <div>

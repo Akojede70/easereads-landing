@@ -14,14 +14,14 @@ const landing = () => {
 
   return (
     <Layout>
-      <div className='pl-[83px] bg-[#f5f5f5] h-full'>
+      <div className='px-10 bg-[#f5f5f5] h-full'>
         <div className='pt-[10px] '>
             <p className='text-2xl font-bold mb-[12px]'> Blog and News</p>
             <p> Check out every News and blog related to our programs</p>
         </div>
 
        <div >
-                    <div className='flex gap-[45px] pl-[10px] pt-[40px]'>
+                    <div className='flex md:gap-[45px] gap-3 md:pl-[10px] pt-[40px]'>
                           <div
                           className={`cursor-pointer pb-[10px] ${
                             activeTab === 'all' ? 'border-b-2 border-[#FF9F23] font-semibold' : ''

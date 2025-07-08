@@ -1,4 +1,4 @@
-import  Button from "./button";
+import  Button, { TransparentButton2 } from "./button";
 import TransparentRightArrowButton from "./button";
 import TransparentLeftArrowButton from "./button";  
 import TransparentButton from "./button";
@@ -13,7 +13,8 @@ const shared = {
     TransparentButton,  
     CartButton,
     TransparentButton4,
-    BlueButton3
+    BlueButton3,
+    TransparentButton2
 }
 
 export default shared

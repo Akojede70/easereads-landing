@@ -4,23 +4,23 @@ import { Add, Remove, } from '../assets/icons';
 
 
 interface CartCardProps {
-    imageSrc: string;
+   ImgSrc: string;
     title: string;
     name: string;
     description: string;
     price: string
   }
 
-const CartCard : React.FC<CartCardProps> = ({ imageSrc, title, name, description,price }) => {
+const CartCard : React.FC<CartCardProps> = ({  ImgSrc, title, name, description,price }) => {
 
   return (
-    <div className='bg-white p-10 '>
-        <div className='md:flex justify-between'>
+    <div className='bg-white p-3 px-10 space-y-3 justify-center   '>
+        <div className='md:flex md:justify-between'>
        <div className='md:flex md:gap-5 gap-2'>
-         <img src={imageSrc} alt='blog-image' className='' />
+        <img src={ImgSrc} alt="" className='w-[40%] h-[120%]' />
               <div className='pt-5'>
-                <p className='flex gap-2'>{name} <span className='rounded-2xl bg-[#FF9F23] text-[#F7F7F7] py-1 px-2.5 mb-2 font-semibold'>{description}</span></p>
-                <p>{title}</p>
+                <p className='flex gap-3 font-bold '>{name} <span className='rounded-2xl bg-[#FF9F23] text-[#F7F7F7]  px-2 mb-2 font-semibold'>{description}</span></p>
+                <p className='font-bold'>{title}</p>
               </div>
          </div>
                 <div>
@@ -28,9 +28,9 @@ const CartCard : React.FC<CartCardProps> = ({ imageSrc, title, name, description
                 </div>
         </div>
         {/*  add or remove buttons */}
-        <div className='flex justify-between'>
+        <div className='flex justify-between p-3 pt-3'>
         <RemoveButton />
-        <div className='flex '> <Blueremove /> <span>1</span> <BlueAdd/></div> 
+        <div className='flex gap-3 md:py-0 py-2 '> <Blueremove /> <span>1</span> <BlueAdd/></div> 
         </div>
     </div>
   )

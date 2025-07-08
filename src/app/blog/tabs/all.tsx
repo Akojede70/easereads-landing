@@ -1,12 +1,12 @@
 import React from 'react';
 import { Blog, People, Robot } from '@/app/assets/images';
 import { BlogCard } from '@/app/components';
-import { BlueButton, TransparentButton } from '@/app/components/shared/button';
+import { BlueButton, TransparentButton, TransparentButton2 } from '@/app/components/shared/button';
 const All = () => {
   return (
    <div>
 
-    <div className='py-[20px] md:flex flex flex-wrap md:gap-8 gap-10'>
+    <div className='py-[20px] md:flex md:pl-2 flex flex-wrap md:flex-wrap lg:flex-nowrap gap-3 lg:gap-3 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -19,13 +19,13 @@ const All = () => {
         imageSrc={ Robot.src}
         title="Mastering Negotiation Skills"
         date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
       />
        <BlogCard
         imageSrc={People.src}
         title="How to Answer Objection Rightly"
         date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
       />
        <BlogCard
         imageSrc={Blog.src}
@@ -35,7 +35,7 @@ const All = () => {
       />
     </div>
 
-      <div className='py-[20px] flex flex-wrap gap-8'>
+      <div className='py-[20px] md:flex md:pl-2 flex flex-wrap md:flex-wrap lg:flex-nowrap gap-4 lg:gap-3'>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -48,13 +48,13 @@ const All = () => {
         imageSrc={ Robot.src}
         title="Mastering Negotiation Skills"
         date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
       />
        <BlogCard
         imageSrc={People.src}
         title="How to Answer Objection Rightly"
         date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
       />
        <BlogCard
         imageSrc={Blog.src}
@@ -64,7 +64,7 @@ const All = () => {
       />
     </div>
 
-     <div className='py-[20px] flex flex-wrap gap-8'>
+     <div className='py-[20px] md:flex md:pl-2 flex flex-wrap lg:flex-nowrap gap-4 lg:gap-3'>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -77,13 +77,13 @@ const All = () => {
         imageSrc={ Robot.src}
         title="Mastering Negotiation Skills"
         date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
       />
        <BlogCard
         imageSrc={People.src}
         title="How to Answer Objection Rightly"
         date="May 5th 2025"
-        description="Learn how to navigate high-stakes conversations with confidence and strategy."
+        description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
       />
        <BlogCard
         imageSrc={Blog.src}
@@ -94,17 +94,16 @@ const All = () => {
     </div>
 
     {/* buttons */}
-    <div className='md:gap-x-60 md:py-20 py-10 md:pl-32 flex justify-center '>
-    <div className=' flex md:justify-items-center  '>
-    <div className='flex md:gap-10 gap-5'>
-        <TransparentButton />
-        <BlueButton />
-        </div>
-        </div>
-        <div className='text-[#000000] pt-2  md:pl-36 '><div className='flex md:justify-end justify-center'>Page 1 of 400</div></div>
-
-       
-       </div>
+    <div className='md:justify-between  md:py-10 py-10 lg:pl-[400px] flex lg:justify-items-end md:justify-items-center '>
+             <div className=' flex md:justify-items-center  '>
+                 <div className='flex md:gap-5 gap-2'>
+                 <TransparentButton2  />
+                 <BlueButton />
+                 </div>
+                 </div>
+                 <div className='text-[#000000] pt-2  lg:pl-96 pl-3 '><div className='flex lg:justify-items-end  '>Page 1 of 400</div></div>
+   
+                </div>
     </div>
   );
 };

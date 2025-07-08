@@ -2,7 +2,7 @@ import React from 'react'
 
 const faq = () => {
   return (
-    <div className='space-y-10 py-10 w-[1070px]'>
+    <div className='space-y-10 border-t py-10 md:w-[96%]'>
         <div className='border rounded-2xl p-5 px-5'>
             <div className='pb-10'>
             <p className='text-deepWhite font-semibold'>Question</p>
