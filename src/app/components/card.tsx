@@ -39,13 +39,13 @@ interface LearningCardProps {
 
 export const LearningCard = ({ bigIcon, title1, title2,  description }: LearningCardProps ) => {
   return (
-    <div className='w-[23%] pb-[30px] flex flex-col gap-[15px] items-center justify-center mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
+    <div className='md:w-[23%] pb-[30px] flex flex-col gap-[15px] md:px-5 items-center md:justify-center mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
       <img src={bigIcon} alt='blog-image'className='pt-[30px]' />
       <div className='text-center font-bold text-xl text-primaryBlue'>
-            <p className='w-[250px]'>{title1}</p>
-        <p className='w-[250px]'>{title2}</p>
+            <p className='md:w-[250px]'>{title1}</p>
+        <p className=''>{title2}</p>
       </div>
-              <p className='w-[380px] text-gray-700'>{description}</p>
+              <p className=' text-gray-700'>{description}</p>
     </div>
   );
 };
@@ -61,7 +61,7 @@ interface ShopCardProps {
 
 export const ShopCard = ({ book, courseType, courseText,  description, price }: ShopCardProps ) => {
   return (
-   <div className='pl-[20px] ml-[20px] border w-[320px] h-[330px] bg-primaryWhite border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
+   <div className='pl-[20px] sm:ml-[20px] border w-[320px] h-[330px] bg-primaryWhite border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
                               <div className='  flex gap-[20px] pt-[25px]' >
                                    {book}
                               <div className='flex flex-col gap-[13px]'>
@@ -86,7 +86,7 @@ interface VideoCardProps {
 
 export const VideoCard = ({ videoImage, courseType, courseSubject,  description, }: VideoCardProps ) => {
   return (
-   <div className='border mt-[20px] pl-[20px] ml-[20px] w-[320px] h-[360px] bg-primaryWhite border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
+   <div className='border mt-[20px] pl-[20px] sm:ml-[20px] w-[320px] h-[360px] bg-primaryWhite border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
                           <div className='w-[200px] mt-[17px]'>
                             {videoImage}
                           </div>

@@ -17,32 +17,32 @@ const page = () => {
     <Layout>
               <div>
                 {/* first appearance */}
-              <section className="w-full relative h-screen flex  overflow-hidden">
-                <div className="absolute w-[39%] h-full bg-gradient-to-r from-black via-black/10 via-black/100 to-transparent z-10"></div>
+              <section className="w-full relative h-[450px] sm:h-screen flex  overflow-hidden">
+                <div className="absolute w-[39%] h-full md:h-full bg-gradient-to-r from-black  via-black/100 to-transparent z-10"></div>
                 <div className="w-full h-full flex">
                   <div className="w-[20%] h-full"></div>
-                  <div className="w-[80%] h-full border-amber-300">
-                    <img src={YoungLady.src} alt="lady" className="w-[1520] h-[911px]" />
+                  <div className="w-full h-full border-amber-300">
+                    <img src={YoungLady.src} alt="lady" className="w-full h-full sm:h-full" />
                   </div>
                 </div>
   
                 <div className='absolute mt-[8%] ml-[6%] z-10'>
                      <div className='w-[60%]'>
-                          <h2 className='text-5xl font-bold text-primaryWhite'>Ace Your Exams with <span className='text-[#FF9F23]'>EaseReads</span></h2>
+                          <h2 className='md:text-5xl text-3xl md:font-bold font-medium text-primaryWhite'>Ace Your Exams with <span className='text-[#FF9F23]'>EaseReads</span></h2>
                      </div>
                           <div> 
-                           <div className='w-[38%] mt-[7%]'>
-                          <p className='text-[17px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
+                           <div className='w-[42%] sm:w-[38%] mt-[7%]'>
+                          <p className='text-[15px] sm:text-[21px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
                            </div>
                           </div>
-                          <div className='mt-[9%] w-full flex gap-[30px]'>
-                          <Button text="start Reading" />
-                          <button className=' w-[22%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
+                          <div className='mt-[9%] w-full sm:flex gap-[30px]'>
+                          <Button text="start Reading " className='w-[40%]  sm:w-[20%]' />
+                          <button className='mt-[30px] sm:mt-0 w-[w-30%] sm:w-[22%] h-[43%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center justify-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
                           </div>
-                                 <div className='mt-[20%] w-[190%] bg-primaryBlue rounded-[30px] text-primaryWhite flex justify-around align-center  p-[20px]'>
+                                   <div className='mt-[20%] w-[150%] bg-primaryBlue rounded-[30px] text-primaryWhite hidden sm:flex justify-around align-center  p-[20px]'>
                             <div className='w-[28%] flex gap-[20px] border-r-2'>
                           <p className='text-2xl font-bold'> 30 + </p>
-                          <div className='w-[30%]'>
+                          <div className='w-[25%]'>
                             <p >   Tutorial <span className='pl-[2px]'> Videos</span> </p>
                           </div>
                           
@@ -66,10 +66,10 @@ const page = () => {
                               
                             </section>
           
-          {/* service overview */}
+                                {/* service overview */}
                             <div className=''>
                               <h2 className='text-[30px] font-bold ml-[100px] pt-[70px]'> Service Overview </h2>
-                              <div className='flex items-center justify-center gap-[10px]'>
+                              <div className='md:flex items-center justify-center gap-[10px]'>
                           <ServiceCard 
                           imageSrc={Readers.src}
                           title="IJMB"
@@ -98,9 +98,9 @@ const page = () => {
                               <div className='bg-[#DEE8F0] py-[100px]'>
                           <h2 className='text-[30px] font-bold mb-[20px] ml-[7%]'> About Us </h2>
 
-                          <div className='flex pl-[7%] gap-[20%] '>
+                          <div className='md:flex flex md:flex-row flex-col-reverse pl-[7%] gap-[20%] '>
 
-                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                          <div className='md:w-[37%] flex flex-col gap-[35px] text-[17px] py-5'>
 
                             <p>Welcome to Easereads, where learning meets innovation! At our core, we're driven by a commitment to revolutionize your academic journey. Explore a wealth of resources, from textbooks to engaging videos and Easereads AI for instant clarity </p>
                             <p> Our User-friendly study planner and flexible exam options cater to your unique needs, ensuring a personalized approach to your academic goals. we are not just a platform; we are dynamic space designed to empower students.</p>
@@ -123,7 +123,7 @@ const page = () => {
 
                             </div>
                             
-                           <div className='py[30px] flex items-center justify-center mb-[50px]'>
+                           <div className='py-[30px] md:flex gap-5   items-center justify-center flex-wrap mb-[50px]'>
                             <LearningCard 
                             title1={'Textbooks to Help'}
                             title2={'You Gain Insights'}
@@ -143,7 +143,7 @@ const page = () => {
                             bigIcon={ConversationImage.src}
                             />
                            </div>
-                           <div className='flex items-center justify-center'>
+                           <div className='md:flex items-center md:justify-center'>
                             <LearningCard 
                             title1={'Live Exam Practice'}
                             title2={'Software'}
@@ -175,8 +175,8 @@ const page = () => {
 
                               <section>
                              <div className='bg-primaryWhite py-[100px] mt-[60px]'>
-                                                          <div className='flex pl-[7%] gap-[20%]'>
-                                                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                                                          <div className='md:flex md:flex-row flex-col-reverse flex pl-[7%] gap-[20%]'>
+                                                          <div className='md:w-[37%] flex flex-col gap-[35px] text-[17px]'>
                                                            <h2 className='text-[30px] font-bold mb-[20px]'> Join Our Whatsapp community for free </h2>
                                                             <p>Get help with Jupeb-related questions and study resources provided by easereads. </p>
                                                             <p> Connect with students from different schools for collaborative learning </p>
@@ -197,13 +197,13 @@ const page = () => {
                            <section className='bg-lightBlue'>
                             {/* market and video */}
                               <div>
-                                <div className='w-[72.8%] pt-[70px] font-bold ml-[14%] flex justify-between'>
+                                <div className='px-[10%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
                                 <p className='text-[20px]'> Market Place</p>
                                  <p className='text-primaryBlue'> See More</p>
                                 </div>
                            
-                               <p className='ml-[14%] py-[20px]'> Order Study Material</p>
-                            <div className='flex  items-center justify-center gap-[20px]'>
+                               <p className='ml-[10%] sm:ml-[14%] py-[20px]'> Order Study Material</p>
+                            <div className=' flex flex-col md:flex-row md:flex-wrap space-y-5  items-center justify-center gap-[20px]'>
                                <ShopCard 
                                 book={<PhysicsBook/>}
                                 courseType={"JUPEB"}
@@ -241,15 +241,15 @@ const page = () => {
                           </div>
 
                             <div>
-                             <div className='pt-[130px] pl-[14.5%]'>
-                              <div className='w-[84%] flex justify-between'>
-                                 <p className='text-3xl font-bold'> Recommended Videos for you</p>
-                                                               <p className='text-primaryBlue font-bold'> See More</p>
+                             <div className='pt-[40px] sm:pt-[90px]'>
+                              <div className='px-[7%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
+                                 <p className='w-[40%] sm:w-[45%] text-[18px] sm:text-3xl font-bold'> Recommended Videos for you</p>
+                                   <p className=' text-primaryBlue font-bold'> See More</p>
                               </div>
                               
-                              <p className='w-[53%] pt-[1%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
+                              <p className='text-center md:text-left px-[5%] md:px-[14%] lg:w-[53%] pt-[10%] md:pt-[2%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
                              </div>
-                               <div className=' pt-[20px] pb-[80px] flex items-center justify-center gap-[10px]'>
+                               <div className='pb-[3%] flex flex-col md:flex-row md:flex-wrap space-y-5  items-center justify-center gap-[20px] mt-[30px] sm:mt-[20px]'>
                               
                               <VideoCard 
                               videoImage={<VideoIcon/>}
@@ -280,11 +280,11 @@ const page = () => {
 
                           {/* practice Exams Questions */}
                           <section>
-                           <div className='bg-white py-[100px]'>
-                          <div className='flex pl-[7%] gap-[20%]'>
-                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                           <div className='bg-primaryWhite py-[100px] mt-[60px]'>
+                          <div className='md:flex md:flex-row flex flex-col-reverse pl-[7%] gap-[20%]'>
+                          <div className='md:w-[37%] flex flex-col gap-[35px] text-[17px]'>
                            <h2 className='text-[30px] font-bold mb-[20px]'> Practice Exams Questions</h2>
-                           <div className='w-[90%]'>
+                           <div className='md:w-[90%]'>
                              <p>Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing previously asked questions and new question on any topic or Subject of your choice </p>
                            </div>
 
@@ -310,7 +310,7 @@ const page = () => {
                             {/* review */}
                            <section className='bg-lightBlue'>
                             <p className='pl-[14%] pt-[8%] text-3xl font-bold'> User reviews and Success stories </p> 
-                            <div className='flex gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
+                            <div className='md:flex gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
 
                               <ReviewCard
                               passportImage={<Passport/>}
@@ -358,18 +358,18 @@ const page = () => {
                                   backgroundRepeat: 'no-repeat'
                                 }}
                               >
-                              <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
+                              <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite md:text-center'>
                                 <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
-                                <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
+                                <p className='md:my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
 
-                                <div className='flex gap-[20px]'>
+                                <div className='md:flex gap-[20px] space-y-5'>
                                 <input
-                                      className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
+                                      className='h-[40px] md:w-[430px] md:font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
                                       placeholder='Email Address'
                                       />
                                       <Button text="Join Us" />
                               </div>
-                                      <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
+                                      <p className='md:text-[13px] md:mt-[15px] md:pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
                               </div>
                               </div>
                            </section>
@@ -379,7 +379,7 @@ const page = () => {
                                 <p className='text-[25px] font-bold'> Blog and News </p>
                                  <p className='text-primaryBlue'> See More</p>
                                 </div>
-                                <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
+                                <div className='md:flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                  
                                   <BlogCard
                                   imageSrc={Blog.src}

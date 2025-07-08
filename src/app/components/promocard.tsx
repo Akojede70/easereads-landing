@@ -15,7 +15,7 @@ interface PromoCardProps {
 
 const PromoCard: React.FC<PromoCardProps> = ({ text1, text2, text3, text4, text5, text6, text7 }) => {
   return (
-            <div className="my-[150px] flex items-center justify-center h-[500px] bg-white">
+            <div className="my-[80px] flex items-center justify-center h-[500px] bg-white">
                           <div className="relative w-full h-full bg-gradient-to-r from-[#106EBE] to-[#FF9F23] text-white text-center overflow-hidden">
                             <div className="absolute top-0 left-0 w-1/2 h-full bg-[#FF9F23] transform -skew-x-15 origin-bottom-left"></div>
                             <div className="absolute top-0 right-0 w-[70%] h-full bg-[#106EBE] transform skew-x-15 origin-bottom-right"></div>

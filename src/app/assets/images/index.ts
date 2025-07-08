@@ -29,6 +29,7 @@ import Schoolgirl from "./schoolgirl.png"
 import Typing from './typing.png'
 import Books from './books.png'
 import Sitting from './sitting.png'
+import Logo from './logo.png'
 export {
     Lady,
     YoungLady,
@@ -60,5 +61,6 @@ export {
     Schoolgirl,
     Typing,
     Books,
-    Sitting
+    Sitting,
+    Logo
 }
