@@ -16,7 +16,7 @@ const shared = {
     TransparentButton4,
     BlueButton3,
     TransparentButton2,
-    ShareButton
+    ShareButton,
 }
 
 export default shared

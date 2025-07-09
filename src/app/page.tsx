@@ -6,7 +6,7 @@ import { Blog,  } from '@/app/assets/images';
 import {YoungLady, Practice, AnalyticsImage, ConversationImage, VideoImage, OnlineImage, BookImage, Readers, Shelf } from './assets/images';
 import { ServiceCard, LearningCard } from './components';
 import { Shared } from './components';
-import { ReviewCard } from './components/coursecard';
+import { ReviewCard } from './components/card';
 
 import FAQAccordion from './components/accordion';
 
@@ -17,12 +17,12 @@ const page = () => {
     <Layout>
               <div>
                 {/* first appearance */}
-              <section className="w-full relative h-screen flex  overflow-hidden">
-                <div className="absolute w-[39%] h-full bg-gradient-to-r from-black  via-black/100 to-transparent z-10"></div>
+              <section className="w-full relative h-[450px] sm:h-screen flex  overflow-hidden">
+                <div className="absolute w-[39%] h-full md:h-full bg-gradient-to-r from-black  via-black/100 to-transparent z-10"></div>
                 <div className="w-full h-full flex">
                   <div className="w-[20%] h-full"></div>
-                  <div className="w-[80%] h-full border-amber-300">
-                    <img src={YoungLady.src} alt="lady" className="md:w-[1520] w-[500px] md:h-[911px] h-full" />
+                  <div className="w-full h-full border-amber-300">
+                    <img src={YoungLady.src} alt="lady" className="w-full h-full sm:h-full" />
                   </div>
                 </div>
   
@@ -31,26 +31,26 @@ const page = () => {
                           <h2 className='md:text-5xl text-3xl md:font-bold font-medium text-primaryWhite'>Ace Your Exams with <span className='text-[#FF9F23]'>EaseReads</span></h2>
                      </div>
                           <div> 
-                           <div className='md:w-[38%] w-[20%] mt-[7%]'>
-                          <p className='md:text-[17px] text-[12px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
+                           <div className='w-[42%] sm:w-[38%] mt-[7%]'>
+                          <p className='text-[15px] sm:text-[21px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
                            </div>
                           </div>
-                          <div className='mt-[9%] space-y-5 md:flex md:gap-[30px]'>
-                          <Button text="start Reading"  />
-                          <button className=' md:w-[22%] p-[10px]  border rounded-[8px] text-primaryWhite'> <span className='flex items-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
+                          <div className='mt-[9%] w-full sm:flex gap-[30px]'>
+                          <Button text="start Reading " className='w-[40%]  sm:w-[20%]' />
+                          <button className='mt-[30px] sm:mt-0 w-[w-30%] sm:w-[22%] h-[43%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center justify-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
                           </div>
-                                 <div className='mt-[20%] md:w-[190%] w-[100%]  bg-primaryBlue rounded-[30px] text-primaryWhite flex justify-around align-center  p-[20px]'>
-                            <div className='md:w-[28%] flex md:gap-[20px] border-r-2'>
-                          <p className='md:text-2xl md:font-bold'> 30 + </p>
-                          <div className='md:w-[30%] w-[10%]'>
-                            <p >   Tutorial <span className='md:pl-[2px]'> Videos</span> </p>
+                                   <div className='mt-[20%] w-[150%] bg-primaryBlue rounded-[30px] text-primaryWhite hidden sm:flex justify-around align-center  p-[20px]'>
+                            <div className='w-[28%] flex gap-[20px] border-r-2'>
+                          <p className='text-2xl font-bold'> 30 + </p>
+                          <div className='w-[25%]'>
+                            <p >   Tutorial <span className='pl-[2px]'> Videos</span> </p>
                           </div>
                           
                             <Video  />
                             </div>
-                           <div className='md:w-[28%] flex md:gap-[20px] border-r-2'>
+                           <div className='w-[28%] flex gap-[20px] border-r-2'>
                           <p className='text-2xl font-bold'> 12 + </p>
-                          <div className='md:w-[30%]'>
+                          <div className='w-[30%]'>
                             <p >   Textbooks <span className='pl-[2px]'> Available</span> </p>
                           </div>
                           
@@ -58,7 +58,7 @@ const page = () => {
                             </div>
                             <div>
 
-                            <div className='md:w-[90%]'> <span className='md:text-xl md:font-bold'> Unlimited </span> Exam Practice </div>
+                            <div className='w-[90%]'> <span className='text-xl font-bold'> Unlimited </span> Exam Practice </div>
                             </div>
                           </div>
                                       </div>
@@ -66,7 +66,7 @@ const page = () => {
                               
                             </section>
           
-          {/* service overview */}
+                                {/* service overview */}
                             <div className=''>
                               <h2 className='text-[30px] font-bold ml-[100px] pt-[70px]'> Service Overview </h2>
                               <div className='md:flex items-center justify-center gap-[10px]'>
@@ -197,13 +197,13 @@ const page = () => {
                            <section className='bg-lightBlue'>
                             {/* market and video */}
                               <div>
-                                <div className='md:w-[72.8%] pt-[70px] font-bold ml-[14%] flex justify-between'>
+                                <div className='px-[10%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
                                 <p className='text-[20px]'> Market Place</p>
                                  <p className='text-primaryBlue'> See More</p>
                                 </div>
                            
-                               <p className='ml-[14%] py-[20px]'> Order Study Material</p>
-                            <div className='md:flex space-y-5  items-center justify-center gap-[20px]'>
+                               <p className='ml-[10%] sm:ml-[14%] py-[20px]'> Order Study Material</p>
+                            <div className=' flex flex-col md:flex-row md:flex-wrap space-y-5  items-center justify-center gap-[20px]'>
                                <ShopCard 
                                 book={<PhysicsBook/>}
                                 courseType={"JUPEB"}
@@ -241,15 +241,15 @@ const page = () => {
                           </div>
 
                             <div>
-                             <div className='pt-[130px] pl-[14.5%]'>
-                              <div className='md:w-[84%] flex justify-between'>
-                                 <p className='text-3xl font-bold'> Recommended Videos for you</p>
-                                                               <p className='text-primaryBlue font-bold'> See More</p>
+                             <div className='pt-[40px] sm:pt-[90px]'>
+                              <div className='px-[7%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
+                                 <p className='w-[40%] sm:w-[45%] text-[18px] sm:text-3xl font-bold'> Recommended Videos for you</p>
+                                   <p className=' text-primaryBlue font-bold'> See More</p>
                               </div>
                               
-                              <p className='md:w-[53%] pt-[1%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
+                              <p className='text-center md:text-left px-[5%] md:px-[14%] lg:w-[53%] pt-[10%] md:pt-[2%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
                              </div>
-                               <div className=' pt-[20px] pb-[80px] md:flex items-center justify-center gap-[10px]'>
+                               <div className='pb-[3%] flex flex-col md:flex-row md:flex-wrap space-y-5  items-center justify-center gap-[20px] mt-[30px] sm:mt-[20px]'>
                               
                               <VideoCard 
                               videoImage={<VideoIcon/>}
@@ -278,9 +278,8 @@ const page = () => {
                             </div>
                            </section>
 
-
-
                           {/* practice Exams Questions */}
+                          <section>
                            <div className='bg-primaryWhite py-[100px] mt-[60px]'>
                           <div className='md:flex md:flex-row flex flex-col-reverse pl-[7%] gap-[20%]'>
                           <div className='md:w-[37%] flex flex-col gap-[35px] text-[17px]'>
@@ -299,14 +298,13 @@ const page = () => {
                             <div >
                               <Button text="Practice Exams" />
                             </div>
-                            
-
                           </div>
                           <div>
                             <img src={Practice.src} alt='practice' height={620} width={620}/>
                           </div>
                           </div>
                           </div>
+                          </section>
 
 
                             {/* review */}

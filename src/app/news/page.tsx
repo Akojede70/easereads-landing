@@ -10,14 +10,14 @@ const news = () => {
   return (
     <Layout>
     <div className='bg-[#F5F5F5]'>
-        <div className='flex text-deepWhite sm:text-sm md:gap-2 py-5 md:pl-20'>
+        <div className='flex text-deepWhite pl-2 md:gap-2 py-5 md:pl-20'>
             <p className='flex gap-1'>Blog <span><Greater/></span></p>
             <p className='flex gap-1'>JAMB <span><Greater/></span></p>
             <p>JAMB Question and answer Session...</p>
         </div>
         {/* jamb news */}
-    <div className='md:flex md:flex-row flex flex-col-reverse  lg:pl-20 md:pl-10 lg:w-[100%] bg-white justify-between lg:h-[15%] '>
-     <div className='md:w-[400%]  md:pl-20 space-y-5 pt-10 '>
+    <div className='md:flex md:flex-row flex flex-col-reverse  lg:pl-20 md:pl-10 lg:w-[100%] bg-[#FFFFFF] justify-between lg:h-[15%] '>
+     <div className='md:w-[400%] px-5 md:pl-20 space-y-5 pt-10 '>
         <p className='bg-[#FF9F23] rounded-2xl lg:w-[10%] md:w-[18%] w-[20%] px-2  text-white md:px-2  '>JAMB</p>
         <p className='lg:text-2xl lg:font-bold '>JAMB Question and answer Session: <br /> Issue student face during exams</p>
         <p className=' pb-8'>Page Last Updated: February 2025</p>

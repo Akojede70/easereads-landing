@@ -1,8 +1,10 @@
 import React from 'react'
-import { Layout, LearningCard, MarketCard, ShopCard, SyallabusCard, VideoCard } from '../components'
-import { AnalyticsImage, BookImage, ConversationImage, Group, Live, MarketVideo, OnlineImage, VideoImage, PhysicsBook, Schoolgirl } from '../assets/images'
+import { BlogCard, Layout, LearningCard, MarketCard, NonRecommendedCard, RecommendedCard, ShopCard, SyallabusCard, VideoCard } from '../components'
+import { AnalyticsImage, BookImage, ConversationImage, Group, Live, MarketVideo, OnlineImage, VideoImage, PhysicsBook, Schoolgirl, Practice, Blog, Shelf } from '../assets/images'
 import  Button   from '../components/shared/button'
-import { Download, MarkIcon, RightArrow, VideoIcon, } from '../assets/icons';
+import { Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon,  } from '../assets/icons';
+import FAQAccordion from '../components/accordion';
+import { ReviewCard } from '../components/card';
 // import SyallabusCard from '../components/coursecard';
 
 
@@ -232,7 +234,7 @@ const page = () => {
                                                                </section>
                                                                {/* promo card */}
                                                                <section>
-                                                                <div className="mb-[100px] flex h-[500px] bg-white">
+                                                                <div className="flex h-[500px] bg-white">
                           <div className="relative w-full h-full bg-gradient-to-r from-[#FF9F23] to-[#106EBE] text-white overflow-hidden">
                             <div className="absolute top-0 left-0 w-1/2 h-full bg-[#FF9F23] transform -skew-x-15 origin-bottom-left"></div>
                             <div className="absolute top-0 right-0 w-[92%] h-full bg-[#106EBE] transform skew-x-15 origin-bottom-right"></div>
@@ -255,48 +257,195 @@ const page = () => {
                           </div>
                         </div>
                                                                </section>
-                                {/*  plan card */}
-                            <section className='relative'>
-                              <p className="absolute bg-primaryYellow rounded-t-[10px] -top-[5.7%] left-[16.2%]  px-4 py-1 text-[17px] text-primaryWhite ">
-                                  Recommended
-                                </p>
-                             <div className='ml-[4%] pl-[30px] mb-[10%] w-[20%] border-4 border-t-[15px] border-primaryBlue rounded-[6px] rounded-t-[12px] rounded-tl-lg'>
-                              <p className='text-[25px] font-bold pt-[35px]'><span className='text-primaryYellow'> 90 days </span> access </p>
-                              <p className='pt-[20px] text-[18px]'> Starting at <span className='font-bold'> ₦2,500 per month </span> </p>
-                              <div className='pt-[30px]'>
-                              <Button className='w-[275px]' text='Select'/>
-                              </div>
-
-                              <p className='text-[20px] font-bold my-[25px]'> Benefit </p>
-                              
-                              <div className='flex flex-col gap-[10px] mb-[80px]'>
-                                <div className='flex gap-[10px]'>
-                                  <MarkIcon/>
-                                <p className='w-[75%] text-[19px]'> Access  to all jupeb topics in 001, 002, 003, & 004.</p>
+                            
+                            <section className='bg-[#f5f5f5] pt-[120px]'>
+                              <div className='ml-[11%] space-y-3 mb-[50px]'>
+                                <p className='text-3xl font-bold'> Choose a plan for success </p>
+                                <p className='text-[18px]'> subscription pricing. Pick a plan to help you achieve outcomes faster.</p>
                                 </div>
-
-                                  <div className='flex gap-[10px]'>
-                                  <MarkIcon/>
-                                <p className='w-[75%] text-[19px]'> Ability to practice Jupeb likely exam questions and answers. </p>
-                                </div>
-                                
-                                <div className='flex gap-[10px]'>
-                                  <MarkIcon/>
-                                <p className='w-[75%] text-[19px]'> Discuss forum </p>
-                                </div>
-
-                                  <div className='flex gap-[10px]'>
-                                  <MarkIcon/>
-                                <p className='w-[75%] text-[19px]'> Jupeb Reading guide and help from experts </p>
-                                </div>
-                               
-                                 
-                              </div>
+                              <div className='flex items-center justify-center gap-[40px]'>
+                               <NonRecommendedCard
+                             headerText1={'90 days'}
+                             headerText2={'access'}
+                             benefit={'Benefit'}
+                             descriptionText1={'Starting at'}
+                             descriptionText2={'₦2,500 per month'}
+                             text1={'Access  to all jupeb topics in 001, 002, 003, & 004.'}
+                             text2={'Ability to practice Jupeb likely exam questions and answers.'}
+                             text3={'Discuss forum '}
+                             text4={'Jupeb Reading guide and help from experts'}
+                             />
+                              <NonRecommendedCard
+                             headerText1={'90 days'}
+                             headerText2={'access'}
+                             benefit={'Benefit'}
+                             descriptionText1={'Starting at'}
+                             descriptionText2={'₦2,500 per month'}
+                             text1={'Access  to all jupeb topics in 001, 002, 003, & 004.'}
+                             text2={'Ability to practice Jupeb likely exam questions and answers.'}
+                             text3={'Discuss forum '}
+                             text4={'Jupeb Reading guide and help from experts'}
+                             />
+                             <RecommendedCard
+                             recommendedText={"Recommended"}
+                             headerText1={'90 days'}
+                             headerText2={'access'}
+                             benefit={'Benefit'}
+                             descriptionText1={'Starting at'}
+                             descriptionText2={'₦2,500 per month'}
+                             text1={'Access  to all jupeb topics in 001, 002, 003, & 004.'}
+                             text2={'Ability to practice Jupeb likely exam questions and answers.'}
+                             text3={'Discuss forum '}
+                             text4={'Jupeb Reading guide and help from experts'}
+                             />
+                             <NonRecommendedCard
+                             headerText1={'90 days'}
+                             headerText2={'access'}
+                             benefit={'Benefit'}
+                             descriptionText1={'Starting at'}
+                             descriptionText2={'₦2,500 per month'}
+                             text1={'Access  to all jupeb topics in 001, 002, 003, & 004.'}
+                             text2={'Ability to practice Jupeb likely exam questions and answers.'}
+                             text3={'Discuss forum '}
+                             text4={'Jupeb Reading guide and help from experts'}
+                             />
                              </div>
                             </section>
 
-                                          
+                            <section className=''>
+                           <div className='bg-lightBlue py-[100px]'>
+                          <div className='flex pl-[10%] gap-[20%]'>
+                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                           <h2 className='text-[30px] font-bold mb-[20px]'> Practice Exams Questions</h2>
+                           <div className='w-[90%]'>
+                             <p>Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing previously asked questions and new question on any topic or Subject of your choice </p>
+                           </div>
 
+                           <div className='flex gap-[50px]'>
+                            <div className='flex gap-[10px]'> <Time /> <p className='pt-[8px]'> 5,000+ Exams Questions </p>  </div>
+                             <div className='flex gap-[10px]'>  <Correction/> <p className='pt-[8px]'> After Exam Correction </p> </div>
+                            </div>
+                            <div className='flex gap-[10px]'>  <QuestionMark/> <p className='pt-[8px]'> Lifetime access </p> </div>
+                            <div >
+                              <Button text="Practice Exams" />
+                            </div>
+                          </div>
+                          <div>
+                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                          </div>
+                          </div>
+                          </div>
+                          </section>
+
+                           <section className='bg-primaryWhite'>
+                                                      <p className='pl-[11%] pt-[8%] text-3xl font-bold'> User reviews and Success stories </p> 
+                                                      <div className='flex gap-[70px] justify-center items-center pt-[2%] pb-[10%]'>
+                          
+                                                        <ReviewCard
+                                                        passportImage={<Passport/>}
+                                                        name={"Dorcas Adebisi"}
+                                                        courseType={'JUPEB'}
+                                                        description='EaseReads helped me pass JUPEB on my first try. The textbooks are gold!'
+                                                        star={<Stars/>}
+                                                        />
+                          
+                                                        <ReviewCard
+                                                        passportImage={<Passport/>}
+                                                        name={"John D"}
+                                                        courseType={'ICAN'}
+                                                        description='ICAN exams felt easier with the practice tools and videos provided by easereads to ace the exams'
+                                                        star={<Stars/>}
+                                                        />
+                          
+                                                        <ReviewCard
+                                                        passportImage={<Passport/>}
+                                                        name={"Sarah Adebayo"}
+                                                        courseType={'IJMB'}
+                                                        description='Flexible and Comprehensive! The site flexibility to take exams on any subject, or topic is a game-changer'
+                                                        star={<Stars/>}
+                                                        />
+                          
+                                                        <ReviewCard
+                                                        passportImage={<Passport/>}
+                                                        name={"Samuel Ochigo"}
+                                                        courseType={'JUPEB'}
+                                                        description='Easereads helped me pass JUPEB with ease The textbooks and WhatsApp group were lifesavers'
+                                                        star={<Stars/>}
+                                                        />
+                          
+                                                                                    </div>      
+                                                     </section>
+                                                        {/* updated Easereads */}
+                                                     <section >
+                                                    
+                                                        <div
+                                                          className="w-full h-[650px] relative"
+                                                          style={{
+                                                            backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
+                                                            backgroundSize: 'cover',
+                                                            backgroundPosition: 'center',
+                                                            backgroundRepeat: 'no-repeat'
+                                                          }}
+                                                        >
+                                                        <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
+                                                          <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
+                                                          <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
+                          
+                                                          <div className='flex gap-[20px]'>
+                                                          <input
+                                                                className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
+                                                                placeholder='Email Address'
+                                                                />
+                                                                <Button text="Join Us" />
+                                                        </div>
+                                                                <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
+                                                        </div>
+                                                        </div>
+                                                     </section>
+                          
+                                                     <section className='bg-[#f5f5f5]'>
+                                                      <div className='w-[76%] pt-[70px] font-bold ml-[12%] flex justify-between'>
+                                                          <p className='text-[25px] font-bold'> Blog and News </p>
+                                                           <p className='text-primaryBlue'> See More</p>
+                                                          </div>
+                                                          <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
+                                                           
+                                                            <BlogCard
+                                                            imageSrc={Blog.src}
+                                                            title="How to Answer Objection Rightly"
+                                                            date="April 12th 2025"
+                                                            description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
+                                                          />
+                          
+                                                          <BlogCard
+                                                            imageSrc={Blog.src}
+                                                            title="Mastering Negotiation Skills"
+                                                            date="May 5th 2025"
+                                                            description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                                          />
+                                                          <BlogCard
+                                                            imageSrc={Blog.src}
+                                                            title="Mastering Negotiation Skills"
+                                                            date="May 5th 2025"
+                                                            description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                                          />
+                                                          <BlogCard
+                                                            imageSrc={Blog.src}
+                                                            title="Mastering Negotiation Skills"
+                                                            date="May 5th 2025"
+                                                            description="Learn how to navigate high-stakes conversations with confidence and strategy."
+                                                          />
+                                                          </div>
+                                                      
+                                                     </section>
+                          
+                                                     <section className='mb-[100px]'>
+                                                      <p className='text-center text-[25px] font-bold mt-[100px]'> Frequently Asked Questions </p>
+                          
+                                                      <div>
+                                                        <FAQAccordion />
+                                                      </div>
+                                                     </section>
     </Layout>
   )
 }

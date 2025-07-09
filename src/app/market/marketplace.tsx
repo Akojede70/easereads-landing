@@ -20,8 +20,8 @@ const marketplace = () => {
         <h1 className='font-semibold text-black text-2xl'>Market</h1>
         <p className='pb-5'>Order Study Materials</p>
          <div className='relative'>
-        <input  className='md:w-[70%]  w-[350px]  flex justify-center h-[50px] border pl-10 border-[#E5E5E5E5] rounded-2xl py-5 bg-white placeholder:pl-0' placeholder={'Search for Subjects material'}/>
-       <div className='absolute md:right-[31%] sm:right-[10%] top-[4%] text-[#49454F] '> <Search  /></div>
+        <input  className='md:w-[70%]  w-[350px]  flex justify-center h-[50px] border pl-10 border-[#E5E5E5E5] rounded-2xl py-5 bg-[#FFFFFF] placeholder:pl-0' placeholder={'Search for Subjects material'}/>
+       <div className='absolute md:right-[31%] sm:right-[10%] top-[4%] text-[#49454F] opacity-50 '> <Search  /></div>
     </div>
         
       </div>

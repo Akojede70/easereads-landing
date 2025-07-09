@@ -38,8 +38,9 @@ export {default as List} from './list';
 export {default as Tick} from './tick';
 export {default as Remove} from './remove';
 export {default as MarkIcon} from './mark';
-export {default as Greater} from './greater';
 export {default as Share} from './share';
+export {default as Greater} from './greater';
+
 
 
 

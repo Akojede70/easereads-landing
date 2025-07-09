@@ -12,7 +12,7 @@ const checkout = () => {
       <div className='  bg-[#F5F5F5]'>
     <div className='md:flex justify-center justify-items-center md:gap-20  md:py-10   '>
     
-        <div className='py-10 bg-white md:w-[739px] md:h-[42%] rounded-2xl  '>
+        <div className='py-10 bg-[#FFFFFF] md:w-[739px] md:h-[42%] rounded-2xl  '>
            <h1 className='border-b pl-10 font-bold border-[#F5F5F5]'>Cart(2)</h1>
            <div className='p' >
             {/* cart card */}
@@ -38,7 +38,7 @@ const checkout = () => {
            </div>
         </div>
         {/* cart summary */}
-        <div className='md:w-[30%] md:h-[200px] bg-white rounded-2xl md:pt-10  '>
+        <div className='md:w-[30%] md:h-[200px] bg-[#FFFFFF] rounded-2xl md:pt-10  '>
           <p className='border-b py-2 border-[#F5F5F5] p-5 '>Cart Summary</p>
 
           <div className='flex justify-between px-5 pb-10'> Sub Total <span className='font-black'>N7,000 </span></div>
@@ -47,7 +47,7 @@ const checkout = () => {
         </div>
     </div>
     {/* related product */}
-    <div className='bg-white w-full justify-items-center mt-10  '>
+    <div className='bg-[#FFFFFF] w-full justify-items-center mt-10  '>
     <div className=' '>
     <div >
     <p className=' font-bold pt-10 pb-5 text-xl'>Related Product</p>

@@ -14,7 +14,7 @@ interface CartCardProps {
 const CartCard : React.FC<CartCardProps> = ({  ImgSrc, title, name, description,price }) => {
 
   return (
-    <div className='bg-white p-3 px-10 space-y-3 justify-center   '>
+    <div className='bg-[#FFFFFF] p-3 px-10 space-y-3 justify-center   '>
         <div className='md:flex md:justify-between'>
        <div className='md:flex md:gap-5 gap-2'>
         <img src={ImgSrc} alt="" className='w-[40%] h-[120%]' />
