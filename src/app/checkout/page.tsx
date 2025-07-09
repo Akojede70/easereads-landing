@@ -53,7 +53,7 @@ const checkout = () => {
     <p className=' font-bold pt-10 pb-5 text-xl'>Related Product</p>
     {/* cards */}
     <div>
-      <div className='md:flex gap-3 justify-between  '>
+      <div className='md:flex gap-4 justify-items-center '>
       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook.src}
