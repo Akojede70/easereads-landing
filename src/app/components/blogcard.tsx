@@ -13,7 +13,7 @@ const BlogCard: React.FC<BlogCardProps> = ({ imageSrc, title, date, description 
   return (
     
     <div className='lg:w-[25%] md:w-[40%] bg-white border border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
-    <Link href={'/'}>
+    <Link href={'/news'}>
       <img src={imageSrc} alt='blog-image' className='w-full   rounded-t-[10px]' />
       <div className=' bg-contain px-5 py-5  '>
       <div className='  '> 

@@ -1,17 +1,19 @@
 import React from 'react'
-import { LeftArrow, RightArrow, Add, Bin, Cart, Cart2 } from '@/app/assets/icons';
+import { LeftArrow, RightArrow, Add, Bin, Cart, Cart2, Share } from '@/app/assets/icons';
+import { Icon } from 'next/dist/lib/metadata/types/metadata-types';
 
 interface ButtonProps {
     text: string;
     onClick?: React.MouseEventHandler<HTMLDivElement>;
     className?: string;
+   
     
 }
 
-export const button = ({ text, onClick, className }: ButtonProps) => {
+export const button = ({ text, onClick, className , }: ButtonProps) => {
   return (
     <div className={` text-center bg-primaryBlue p-[10px] md:px-[2px] md:w-[27%]  w-[160px] rounded-[10px] text-primaryWhite ${className}`} onClick={onClick}>
-        <button>{text}</button>
+        <button>{text} </button>
     </div>
   )
 }
@@ -54,6 +56,14 @@ export const CartButton = () => {
   return (
     <div className='border-2 md:w-[149px] h-[48px] text-white bg-primaryBlue rounded-2xl'>
       <div className='flex gap-4 py-3 px-1  justify-center'>Add to Cart <span className=''><Cart2/></span> </div>
+    </div>
+  )
+}
+
+export const ShareButton = () => {
+  return (
+    <div className='border-2 md:w-[170px] h-[48px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex py-3 px-2 gap-2 justify-center'> Share this Article<span className=''><Share/></span> </div>
     </div>
   )
 }

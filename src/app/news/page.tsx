@@ -1,0 +1,78 @@
+import React from 'react'
+import { BlogCard, Layout } from '../components'
+import { Greater,  Share } from '../assets/icons'
+import Button, { ShareButton } from '../components/shared/button'
+import Image from 'next/image'
+import { Blog, Robot, People } from '../assets/images'
+import people from '../assets/icons/people'
+
+const news = () => {
+  return (
+    <Layout>
+    <div className='bg-[#F5F5F5]'>
+        <div className='flex text-deepWhite sm:text-sm md:gap-2 py-5 md:pl-20'>
+            <p className='flex gap-1'>Blog <span><Greater/></span></p>
+            <p className='flex gap-1'>JAMB <span><Greater/></span></p>
+            <p>JAMB Question and answer Session...</p>
+        </div>
+        {/* jamb news */}
+    <div className='md:flex md:flex-row flex flex-col-reverse  lg:pl-20 md:pl-10 lg:w-[100%] bg-white justify-between lg:h-[15%] '>
+     <div className='md:w-[400%]  md:pl-20 space-y-5 pt-10 '>
+        <p className='bg-[#FF9F23] rounded-2xl lg:w-[10%] md:w-[18%] w-[20%] px-2  text-white md:px-2  '>JAMB</p>
+        <p className='lg:text-2xl lg:font-bold '>JAMB Question and answer Session: <br /> Issue student face during exams</p>
+        <p className=' pb-8'>Page Last Updated: February 2025</p>
+        {/* <Button text='Share this Article'  className='md:w-[5%]  '/> */}
+        <ShareButton />
+     </div>
+     <div  className='md:w-[290%]   justify-items-end '>
+         <Image alt='blog' src={Blog}  />
+     </div>
+    </div>
+   <div className='py-10 px-20 w-[98%]'>
+    <h1>As organizations race to embrace generative AI, many learning and development teams find themselves wondering how to begin upskilling their workforce on this transformative technology. Success in the age of AI requires more than just offering training programs, leaders must use these initiatives to fundamentally reshape how work gets done. In a recent webinar, Udemy leaders shared insights related to the top learning trends for 2025, including a four-stage roadmap for implementing an effective GenAI learning program.
+As the Udemy team stressed, in order to best take advantage of the opportunities that GenAI presents, related upskilling initiatives must be broadened to include the entire organization, not limited to technical teams. Drawing from both Udemy’s internal GenAI learning program and guidance provided to Udemy Business customers crafting GenAI learning, here’s a practical approach to including AI in your company’s learning strategy – and why starting small can lead to big wins. 
+<br />
+As organizations race to embrace generative AI, many learning and development teams find themselves wondering how to begin upskilling their workforce on this transformative technology. Success in the age of AI requires more than just offering training programs, leaders must use these initiatives to fundamentally reshape how work gets done. In a recent webinar, Udemy leaders shared insights related to the top learning trends for 2025, including a four-stage roadmap for implementing an effective GenAI learning program.
+As the Udemy team stressed, in order to best take advantage of the opportunities that GenAI presents, related upskilling initiatives must be broadened to include the entire organization, not limited to technical teams. Drawing from both Udemy’s internal GenAI learning program and guidance provided to Udemy Business customers crafting GenAI learning, here’s a practical approach to including AI in your company’s learning strategy – and why starting small can lead to big wins. 
+
+As organizations race to embrace generative AI, many learning and development teams find themselves wondering how to begin upskilling their workforce on this transformative technology. Success in the age of AI requires more than just offering training programs, leaders must use these initiatives to fundamentally reshape how work gets done. In a recent webinar, Udemy leaders shared insights related to the top learning trends for 2025, including a four-stage roadmap for implementing an effective GenAI learning program.
+As the Udemy team stressed, in order to best take advantage of the opportunities that GenAI presents, related upskilling initiatives must be broadened to include the entire organization, not limited to technical teams. Drawing from both Udemy’s internal GenAI learning program and guidance provided to Udemy Business customers crafting GenAI learning, here’s a practical approach to including AI in your company’s learning strategy – and why starting small can lead to big wins. </h1>
+   </div>
+{/* recomended articlle */}
+     <div className='bg-[#FFC67D] w-[100%] px-20'> 
+        <div><p className='text-[#000000] py-5 font-semibold text-2xl px-5'>Recommended Articles </p></div>
+         <div className=' md:flex md:pl-2 pb-10 flex flex-wrap md:flex-wrap justify-items-center lg:flex-nowrap gap-3 lg:gap-3 md:gap-5 md:w-[95%] md:h-[20%] '>
+              <BlogCard
+                imageSrc={Blog.src}
+                title="How to Answer Objection Rightly"
+                date="April 12th 2025"
+                description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+              />
+        
+              {/* Example: Reuse with another blog post */}
+              <BlogCard
+                imageSrc={ Robot.src}
+                title="Mastering Negotiation Skills"
+                date="May 5th 2025"
+                description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+              />
+               <BlogCard
+               imageSrc={People.src}
+                title="How to Answer Objection Rightly"
+                date="May 5th 2025"
+                description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+              />
+               <BlogCard
+                imageSrc={Blog.src}
+                title="How to Answer Objection Rightly"
+                date="April 12th 2025"
+                description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+              />
+            </div>
+     </div>
+    </div>
+    </Layout>
+  )
+}
+
+export default news
