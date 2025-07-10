@@ -70,7 +70,7 @@ const page = () => {
                             <section>
                             <div className=''>
                               <h2 className='text-[30px] font-bold ml-[7%] pt-[70px]'> Service Overview </h2>
-                              <div className='md:flex items-center justify-center gap-[10px]'>
+                              <div className='px-[5%] sm:px-0 space-y-[40px] md:space-y-[20px] lg:space-y-0 md:flex flex-wrap items-center justify-center lg:gap-[10px]'>
                           <ServiceCard 
                           imageSrc={Readers}
                           title="IJMB"
@@ -312,7 +312,7 @@ const page = () => {
                             {/* review */}
                            <section className='bg-lightBlue'>
                             <p className='pl-[14%] pt-[8%] text-3xl font-bold'> User reviews and Success stories </p> 
-                            <div className='md:flex gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
+                            <div className='md:flex flex-wrap gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
 
                               <ReviewCard
                               passportImage={<Passport/>}
@@ -383,7 +383,7 @@ const page = () => {
                                 <p className='text-[25px] font-bold'> Blog and News </p>
                                  <p className='text-primaryBlue'> See More</p>
                                 </div>
-                                <div className='md:flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
+                                <div className='space-y-[10%] sm:space-y-0 px-[5%] md:px-0 flex flex-wrap item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                  
                                   <BlogCard
                                   imageSrc={Blog}
