@@ -5,7 +5,7 @@ import  Button   from '../components/shared/button'
 import { Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon,  } from '../assets/icons';
 import FAQAccordion from '../components/accordion';
 import { ReviewCard } from '../components/card';
-// import SyallabusCard from '../components/coursecard';
+import Image from 'next/image';
 
 
 const page = () => {
@@ -16,7 +16,7 @@ const page = () => {
                 <div className="w-full h-full flex">
                   <div className="w-[20%] h-full"></div>
                   <div className="w-[80%] h-full border-amber-300">
-                    <img src={Group.src} alt="lady" className="w-[1520] h-[911px]" />
+                    <Image src={Group} alt="lady" className="w-[1520] h-[911px]" />
                   </div>
                 </div>
   
@@ -251,7 +251,7 @@ const page = () => {
                               </div>
                             </div>
                             <div className='' >
-                              <img src={Schoolgirl.src} alt="schoolgirl" className='absolute w-[49.5%] h-[500px]' />
+                              <Image src={Schoolgirl} alt="schoolgirl" className='absolute w-[49.5%] h-[500px]' />
                             </div>
                             </div>
                           </div>
@@ -331,7 +331,7 @@ const page = () => {
                             </div>
                           </div>
                           <div>
-                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                            <Image src={Practice} alt='practice' height={620} width={620}/>
                           </div>
                           </div>
                           </div>
@@ -411,26 +411,26 @@ const page = () => {
                                                           <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                                            
                                                             <BlogCard
-                                                            imageSrc={Blog.src}
+                                                            imageSrc={Blog}
                                                             title="How to Answer Objection Rightly"
                                                             date="April 12th 2025"
                                                             description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
                                                           />
                           
                                                           <BlogCard
-                                                            imageSrc={Blog.src}
+                                                            imageSrc={Blog}
                                                             title="Mastering Negotiation Skills"
                                                             date="May 5th 2025"
                                                             description="Learn how to navigate high-stakes conversations with confidence and strategy."
                                                           />
                                                           <BlogCard
-                                                            imageSrc={Blog.src}
+                                                            imageSrc={Blog}
                                                             title="Mastering Negotiation Skills"
                                                             date="May 5th 2025"
                                                             description="Learn how to navigate high-stakes conversations with confidence and strategy."
                                                           />
                                                           <BlogCard
-                                                            imageSrc={Blog.src}
+                                                            imageSrc={Blog}
                                                             title="Mastering Negotiation Skills"
                                                             date="May 5th 2025"
                                                             description="Learn how to navigate high-stakes conversations with confidence and strategy."

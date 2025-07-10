@@ -7,7 +7,7 @@ import {YoungLady, Practice, AnalyticsImage, ConversationImage, VideoImage, Onli
 import { ServiceCard, LearningCard } from './components';
 import { Shared } from './components';
 import { ReviewCard } from './components/card';
-
+import Image from 'next/image';
 import FAQAccordion from './components/accordion';
 
 
@@ -22,7 +22,7 @@ const page = () => {
                 <div className="w-full h-full flex">
                   <div className="w-[20%] h-full"></div>
                   <div className="w-full h-full border-amber-300">
-                    <img src={YoungLady.src} alt="lady" className="w-full h-full sm:h-full" />
+                    <Image src={YoungLady} alt="lady" className="w-full h-full sm:h-full" />
                   </div>
                 </div>
   
@@ -67,31 +67,33 @@ const page = () => {
                             </section>
           
                                 {/* service overview */}
+                            <section>
                             <div className=''>
-                              <h2 className='text-[30px] font-bold ml-[100px] pt-[70px]'> Service Overview </h2>
+                              <h2 className='text-[30px] font-bold ml-[7%] pt-[70px]'> Service Overview </h2>
                               <div className='md:flex items-center justify-center gap-[10px]'>
                           <ServiceCard 
-                          imageSrc={Readers.src}
+                          imageSrc={Readers}
                           title="IJMB"
                           description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
                           />
                             <ServiceCard 
-                          imageSrc={Readers.src}
+                          imageSrc={Readers}
                           title="ICAN"
                           description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
                           />
                             <ServiceCard 
-                          imageSrc={Readers.src}
+                          imageSrc={Readers}
                           title="JUPEB"
                           description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
                           />
                             <ServiceCard 
-                          imageSrc={Readers.src}
+                          imageSrc={Readers}
                           title="JAMB"
                           description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
                           />
                             </div>
                             </div>
+                          </section>
 
                               {/*  About US */}
                              <section>
@@ -109,7 +111,7 @@ const page = () => {
                             <Button text="Learn More" />
                           </div>
                           <div>
-                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                            <Image src={Practice.src} alt='practice' height={620} width={620}/>
                           </div>
                           </div>
                           </div>
@@ -128,19 +130,19 @@ const page = () => {
                             title1={'Textbooks to Help'}
                             title2={'You Gain Insights'}
                             description={"Get access to a curated library of textbooks across subjects and levels. Our materials are organized, concise, and easy to understand- making complex concepts approachable for every learner."}
-                            bigIcon={BookImage.src}
+                            bigIcon={BookImage}
                             />
                             <LearningCard 
                             title1={'Explanatory Videos'}
                             title2={'on Each Topic'}
                             description={"Learn visually with high-quality, topic-specific videos, Each lesson is designed to break down core ideas into digestible formats, helping you retain knowledge faster and more effectively."}
-                            bigIcon={VideoImage.src}
+                            bigIcon={VideoImage}
                             />
                             <LearningCard 
                             title1={'Past Questions'}
                             title2={'and Answers'}
                             description={"Practice smarter with a growing collection of real exam past questions. Explore detailed solutions and pattern that give you a clearer understanding of what to expect and how to prepare confidently"}
-                            bigIcon={ConversationImage.src}
+                            bigIcon={ConversationImage}
                             />
                            </div>
                            <div className='md:flex items-center md:justify-center'>
@@ -148,13 +150,13 @@ const page = () => {
                             title1={'Live Exam Practice'}
                             title2={'Software'}
                             description={"Simulate the real exam experience with our interactive exam platform. Track time, receive instant feedback, and monitor your scores to build the confidence you need before the big day."}
-                            bigIcon={OnlineImage.src}
+                            bigIcon={OnlineImage}
                             />
                             <LearningCard 
                             title1={'Weak & Strength Section'}
                             title2={'Identification'}
                             description={"Stop guessing amd start growing. Our analytics engine identifies your strong points and topics that need more attention, allowing you to focus your study time where it matters the most."}
-                            bigIcon={AnalyticsImage.src}
+                            bigIcon={AnalyticsImage}
                             />
                            </div>
                           </section>
@@ -188,7 +190,7 @@ const page = () => {
                                                             </div>
                                                           </div>
                                                           <div>
-                                                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                                                            <Image src={Practice} alt='practice' height={620} width={620}/>
                                                           </div>
                                                           </div>
                                                           </div>
@@ -198,7 +200,7 @@ const page = () => {
                             {/* market and video */}
                               <div>
                                 <div className='px-[10%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
-                                <p className='text-[20px]'> Market Place</p>
+                                <p className='text-[25px]'> Market Place</p>
                                  <p className='text-primaryBlue'> See More</p>
                                 </div>
                            
@@ -300,7 +302,7 @@ const page = () => {
                             </div>
                           </div>
                           <div>
-                            <img src={Practice.src} alt='practice' height={620} width={620}/>
+                            <Image src={Practice} alt='practice' height={620} width={620}/>
                           </div>
                           </div>
                           </div>
@@ -367,7 +369,9 @@ const page = () => {
                                       className='h-[40px] md:w-[430px] md:font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
                                       placeholder='Email Address'
                                       />
-                                      <Button text="Join Us" />
+                                      {/* <div className='w-[100%]'>  */}
+                                        <Button text="Join Us" className='w-[130px] h-[40px]'/>
+                                        {/* </div> */}
                               </div>
                                       <p className='md:text-[13px] md:mt-[15px] md:pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
                               </div>
@@ -382,26 +386,26 @@ const page = () => {
                                 <div className='md:flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                  
                                   <BlogCard
-                                  imageSrc={Blog.src}
+                                  imageSrc={Blog}
                                   title="How to Answer Objection Rightly"
                                   date="April 12th 2025"
                                   description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
                                 />
 
                                 <BlogCard
-                                  imageSrc={Blog.src}
+                                  imageSrc={Blog}
                                   title="Mastering Negotiation Skills"
                                   date="May 5th 2025"
                                   description="Learn how to navigate high-stakes conversations with confidence and strategy."
                                 />
                                 <BlogCard
-                                  imageSrc={Blog.src}
+                                  imageSrc={Blog}
                                   title="Mastering Negotiation Skills"
                                   date="May 5th 2025"
                                   description="Learn how to navigate high-stakes conversations with confidence and strategy."
                                 />
                                 <BlogCard
-                                  imageSrc={Blog.src}
+                                  imageSrc={Blog}
                                   title="Mastering Negotiation Skills"
                                   date="May 5th 2025"
                                   description="Learn how to navigate high-stakes conversations with confidence and strategy."

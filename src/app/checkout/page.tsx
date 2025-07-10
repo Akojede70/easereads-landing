@@ -17,7 +17,7 @@ const checkout = () => {
            <div className='' >
             {/* cart card */}
             <CartCard 
-            imageSrc={PhysicsBook.src}
+            imageSrc={PhysicsBook}
             name ="ICAN"
             description='soft copy'
             title='Physics Textbook'
@@ -28,7 +28,7 @@ const checkout = () => {
            <div className='' >
             {/* cart card */}
             <CartCard 
-            imageSrc={PhysicsBook.src}
+            imageSrc={PhysicsBook}
             name ="JUPEB"
             description='Hard copy'
             title='English Textbook'

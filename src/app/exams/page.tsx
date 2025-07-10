@@ -5,6 +5,7 @@ import { Correction, Passport, QuestionMark, Stars, Time, Book, OneIcon, TwoIcon
 import { Blog, Practice, Shelf, Typing, BookImage, VideoImage, ConversationImage, OnlineImage, Sitting } from '../assets/images'
 import FAQAccordion from '../components/accordion'
 import Button from '../components/shared/button'
+import Image from 'next/image'
 
 const page = () => {
   return (
@@ -52,7 +53,7 @@ const page = () => {
       <OneIcon />
     </div>
     <ProcessCard 
-      icon={BookImage.src}
+      icon={BookImage}
       headerText="Easy Start Process"
       description="Navigate to Exam page on your Dashboard to read exam instruction."
     />
@@ -63,7 +64,7 @@ const page = () => {
       <TwoIcon />
     </div>
     <ProcessCard 
-      icon={VideoImage.src}
+      icon={VideoImage}
       headerText="Select Topics"
       description="Follow instructions to select subject, section and any topic of your choice and wait for exam questions."
     />
@@ -74,7 +75,7 @@ const page = () => {
       <ThreeIcon />
     </div>
     <ProcessCard 
-      icon={ConversationImage.src}
+      icon={ConversationImage}
       headerText="Attempt Question"
       description="Read through all exams question and answer all under the stipulated time."
     />
@@ -85,7 +86,7 @@ const page = () => {
       <FourIcon />
     </div>
     <ProcessCard 
-      icon={OnlineImage.src}
+      icon={OnlineImage}
       headerText="View Result"
       description="Wait for your exam result to go through and restart the process to see another set of questions to attempt."
     />
@@ -128,7 +129,7 @@ const page = () => {
                                                                       
                                                                     </div>
                                                                     <div >
-                                                                      <img src={Sitting.src} alt='practice' height={220} width={620}/>
+                                                                      <Image src={Sitting} alt='practice' height={220} width={620}/>
                                                                     </div>
                                                                     </div>
                                                                     </div>
@@ -208,26 +209,26 @@ const page = () => {
                                                                  <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                                                   
                                                                    <BlogCard
-                                                                   imageSrc={Blog.src}
+                                                                   imageSrc={Blog}
                                                                    title="How to Answer Objection Rightly"
                                                                    date="April 12th 2025"
                                                                    description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda."
                                                                  />
                                  
                                                                  <BlogCard
-                                                                   imageSrc={Blog.src}
+                                                                   imageSrc={Blog}
                                                                    title="Mastering Negotiation Skills"
                                                                    date="May 5th 2025"
                                                                    description="Learn how to navigate high-stakes conversations with confidence and strategy."
                                                                  />
                                                                  <BlogCard
-                                                                   imageSrc={Blog.src}
+                                                                   imageSrc={Blog}
                                                                    title="Mastering Negotiation Skills"
                                                                    date="May 5th 2025"
                                                                    description="Learn how to navigate high-stakes conversations with confidence and strategy."
                                                                  />
                                                                  <BlogCard
-                                                                   imageSrc={Blog.src}
+                                                                   imageSrc={Blog}
                                                                    title="Mastering Negotiation Skills"
                                                                    date="May 5th 2025"
                                                                    description="Learn how to navigate high-stakes conversations with confidence and strategy."

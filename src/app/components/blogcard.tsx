@@ -1,8 +1,8 @@
 // components/BlogCard.tsx
 import React from 'react';
-
+import Image from 'next/image';
 interface BlogCardProps {
-  imageSrc: string;
+  imageSrc: any;
   title: string;
   date: string;
   description: string;
@@ -10,8 +10,8 @@ interface BlogCardProps {
 
 const BlogCard: React.FC<BlogCardProps> = ({ imageSrc, title, date, description }) => {
   return (
-    <div className='md:w-[22%] w-auto h-auto border border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
-      <img src={imageSrc} alt='blog-image' className='w-full rounded-t-[10px]' />
+    <div className='md:w-[20%] w-auto h-auto border border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
+      <Image src={imageSrc} alt='blog-image' className='w-full h-[230px] rounded-t-[10px]' height={230} width={200} />
 
       <div className='h-[290px] pt-[20px] pl-[30px] pr-[20px] bg-primaryWhite rounded-b-[10px]'>
         <p className='w-[245px] text-xl font-bold'>{title}</p>

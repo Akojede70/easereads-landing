@@ -3,31 +3,32 @@ import React from 'react';
 import { Download, MarkIcon, OneIcon, ProductIcon, Stars } from '../assets/icons';
 import Button from './shared/button';
 import { BookImage } from '../assets/images';
+import Image from 'next/image';
 
-interface BlogCardProps {
-  imageSrc: string;
-  title: string;
-  date: string;
-  description: string;
-}
+// interface BlogCardProps {
+//   imageSrc: any;
+//   title: string;
+//   date: string;
+//   description: string;
+// }
 
-export const CourseCard = ({ imageSrc, title, date, description }: BlogCardProps ) => {
-  return (
-    <div className='w-[18%] h-auto border border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
-      <img src={imageSrc} alt='blog-image' className='w-full rounded-t-[10px]' />
+// export const CourseCard = ({ imageSrc, title, date, description }: BlogCardProps ) => {
+//   return (
+//     <div className='w-[18%] h-auto border border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
+//       <Image src={imageSrc} alt='blog-image' className='w-full rounded-t-[10px]' />
 
-      <div className='h-[290px] pt-[20px] pl-[30px] pr-[20px] bg-primaryWhite rounded-b-[10px]'>
-        <p className='w-[245px] text-xl font-bold'>{title}</p>
-        <p className='pt-[20px] pb-[10px] text-gray-500'>{date}</p>
-        <p className='w-[245px] text-gray-700'>{description}</p>
+//       <div className='h-[290px] pt-[20px] pl-[30px] pr-[20px] bg-primaryWhite rounded-b-[10px]'>
+//         <p className='w-[245px] text-xl font-bold'>{title}</p>
+//         <p className='pt-[20px] pb-[10px] text-gray-500'>{date}</p>
+//         <p className='w-[245px] text-gray-700'>{description}</p>
 
-        <div className='text-primaryBlue py-[20px] font-bold hover:underline'>
-          <button><p>Read More...</p></button>
-        </div>
-      </div>
-    </div>
-  );
-};
+//         <div className='text-primaryBlue py-[20px] font-bold hover:underline'>
+//           <button><p>Read More...</p></button>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// };
 
 
 interface LearningCardProps {
@@ -40,7 +41,7 @@ interface LearningCardProps {
 export const LearningCard = ({ bigIcon, title1, title2,  description }: LearningCardProps ) => {
   return (
     <div className='md:w-[23%] pb-[30px] flex flex-col gap-[15px] md:px-5 items-center md:justify-center mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
-      <img src={bigIcon} alt='blog-image'className='pt-[30px]' />
+      <Image src={bigIcon} alt='blog-image'className='pt-[30px]' width={50} height={80}  />
       <div className='text-center font-bold text-xl text-primaryBlue'>
             <p className='md:w-[250px]'>{title1}</p>
         <p className=''>{title2}</p>
@@ -52,7 +53,7 @@ export const LearningCard = ({ bigIcon, title1, title2,  description }: Learning
 
 
 interface ShopCardProps {
-  book?: React.ReactNode;
+  book?: any;
   courseType: string;
   courseText: string;
   price: string;
@@ -274,7 +275,7 @@ interface ProcessCardProps {
                               return (
                                             <div className='bg-primaryWhite shadow-md h-[130px] rounded-[10px] w-[600px]'>
                                               <div className='flex justify-center gap-[30px] pt-[30px]'>
-                                                <img src={icon} alt="book" className='h-[45px]'/>
+                                                <Image src={icon} alt="book" width={45} height={60}/>
                                                 <div className='flex flex-col'>
                                                   <p className='text-[18px] text-primaryBlue'> {headerText}</p>
                                               <p className='w-[400px]'> {description} </p>

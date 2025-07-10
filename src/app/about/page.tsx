@@ -4,15 +4,15 @@ import { Layout, LearningCard } from '../components'
 import { Vision, Practice, Support, Affiliate, Interactive, Creator, Shake } from '../assets/images';
 import {Shared} from '../components';
 import { RightArrow } from '../assets/icons';
-
+import Image from 'next/image';
 const { Button} = Shared
 
 const page = () => {
   return (
     <Layout>
        <section className="relative w-full h-[911px] bg-[#002e78] text-white overflow-hidden">
-  <img 
-    src={Practice.src} 
+  <Image
+    src={Practice} 
     alt="Students studying" 
     className="absolute inset-0 w-full h-full object-cover opacity-50" 
   />
@@ -51,7 +51,7 @@ const page = () => {
 
                           </div>
                           <div>
-                            <img src={Vision.src} alt='practice' height={620} width={620}/>
+                            <Image src={Vision} alt='practice' height={620} width={620}/>
                           </div>
                           </div>
                           </div>
@@ -68,25 +68,25 @@ const page = () => {
                                                           title1={'Support for'}
                                                           title2={'Educators'}
                                                           description={"Clear, concise, and engaging resources designed for better understanding and retention"}
-                                                          bigIcon={Interactive.src}
+                                                          bigIcon={Interactive}
                                                           />
                                                           <LearningCard 
                                                           title1={'Support for'}
                                                           title2={'Educators'}
                                                           description={"Tools to help teachers create, share, and track content effortlessly"}
-                                                          bigIcon={Support.src}
+                                                          bigIcon={Support}
                                                           />
                                                           <LearningCard 
                                                           title1={'Creator-Friendly'}
                                                           title2={'Market Place'}
                                                           description={"Earn by sharing your original educational content with students across the world"}
-                                                          bigIcon={Creator.src}
+                                                          bigIcon={Creator}
                                                           />
                                                            <LearningCard 
                                                           title1={'Affiliate'}
                                                           title2={'Opportunities'}
                                                           description={"Promote learning and get rewarded-join our affiliate network to earn while making an impact"}
-                                                          bigIcon={Affiliate.src}
+                                                          bigIcon={Affiliate}
                                                           />
                                                          </div>
 
@@ -98,7 +98,7 @@ const page = () => {
                                                          <div className='flex pl-[7%] gap-[7%] '>
 
                                                            <div>
-                                                           <img src={Shake.src} alt='practice' height={620} width={620}/>
+                                                           <Image src={Shake} alt='practice' height={620} width={620}/>
                                                          </div>
                                
                                                          <div className='w-[37%] flex flex-col gap-[35px] text-[17px]'>
