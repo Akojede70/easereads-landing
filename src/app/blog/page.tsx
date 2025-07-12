@@ -14,7 +14,7 @@ const landing = () => {
 
   return (
     <Layout>
-      <div className='px-10 bg-[#f5f5f5] h-full'>
+      <div className='pl-20 bg-[#f5f5f5] h-full'>
         <div className='pt-[10px] '>
             <p className='text-2xl font-bold mb-[12px]'> Blog and News</p>
             <p> Check out every News and blog related to our programs</p>

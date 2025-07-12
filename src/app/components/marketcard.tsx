@@ -13,8 +13,8 @@ interface MarketCardProps {
 const MarketCard: React.FC<MarketCardProps> = ({ imageSrc, name, price, title, description, }) => {
   return (
     <div className=' '>
-    <div className='w-[300px] h-[430px] border border-[#E5E5E5E5] bg-white rounded-2xl '>
-         <div className='p-3 flex justify-center'>     
+    <div className='w-[300px] h-[430px] px-3 border border-[#E5E5E5E5] bg-[#FFFFFF] rounded-2xl '>
+         <div className='p-5 px-3 flex justify-center'>     
                <img src={imageSrc} alt="market-image" />
                {/* {imageSrc} */}
          </div>

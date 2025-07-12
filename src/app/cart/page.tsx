@@ -27,7 +27,7 @@ return(
 <br />
 
 <div className='bg-white pl-10 rounded-2xl md:w-[100%]  '>
-    <div className='md:p-10 md:flex flex-wrap md:gap-14 gap-5 justify-items-center '>
+    <div className='md:p-10 md:flex flex-wrap md:gap-14 gap-5 justify-items-center pr-3 '>
         <div><Image src={PhysicsBook}  alt='physics' className='md:w-[420px] md:h-[390px]'/></div>
         <div className='lg:w-[55%] md:w-screen  '>
             <div className='md:flex flex  md:gap-10 gap-3 py-3 '>
@@ -77,7 +77,7 @@ return(
         </div>
         </div>
         {/* tab */}
-         <div className='flex md:gap-[45px] gap-8  md:pl-[25px] pl-3 pt-[40px]'>
+         <div className='flex md:gap-[45px] gap-4  md:px-[17px] pr-1 pt-[40px]'>
                           <div
                           className={`cursor-pointer pb-[10px] ${
                             activeTab === 'book description' ? 'border-b-2 border-[#FF9F23] font-semibold' : ''
