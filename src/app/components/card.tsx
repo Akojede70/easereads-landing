@@ -15,7 +15,7 @@ interface LearningCardProps {
 
 export const LearningCard = ({ bigIcon, title1, title2,  description }: LearningCardProps ) => {
   return (
-    <div className='w-[100%] md:w-[80%] lg:w-[23%] pb-[30px] flex flex-col gap-[15px] md:px-5 items-center md:justify-center mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
+    <div className='w-[94%] md:w-[80%] lg:w-[23%] pb-[30px] flex flex-col gap-[15px] md:px-5 items-center md:justify-center mb-[20px] sm:ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
       <Image src={bigIcon} alt='blog-image'className='pt-[30px]' width={50} height={80}  />
       <div className='text-center font-bold text-xl text-primaryBlue'>
             <p className='md:w-[250px]'>{title1}</p>
@@ -147,8 +147,8 @@ export const ReviewCard = ({ passportImage, courseType,  description, star, name
 
                             export const RecommendedCard = ({ headerText1, headerText2,  descriptionText1, descriptionText2, recommendedText, benefit, text1, text2, text3, text4 }: RecommendedCardProps ) => {
                               return (
-                                <div className='relative pl-[30px] mb-[6%] w-[18%] border-4 border-t-[15px] border-primaryBlue rounded-[15px] rounded-t-[5px] rounded-tl-lg'>
-                              <p className="absolute bg-primaryYellow rounded-t-[10px] -top-[8.4%] left-[57%]  px-4 py-1 text-[17px] text-primaryWhite ">
+                                <div className='relative pl-[30px] mb-[6%] w-[90%] md:w-[40%] lg:w-[18%] border-4 border-t-[15px] border-primaryBlue rounded-[15px] rounded-t-[5px] rounded-tl-lg'>
+                              <p className="absolute bg-primaryYellow rounded-t-[10px] -top-[8.4%] sm:-top-[8%] lg:-top-[8.4%] left-[57%] sm:left-[52%] lg:left-[57%]  px-4 py-1 text-[17px] text-primaryWhite ">
                                                               {recommendedText}
                                                             </p>
                                                          <div className=''>
@@ -203,7 +203,7 @@ export const ReviewCard = ({ passportImage, courseType,  description, star, name
 
                             export const NonRecommendedCard = ({ headerText1, headerText2,  descriptionText1, descriptionText2, benefit, text1, text2, text3, text4 }: NonRecommendedCardProps ) => {
                               return (
-                                                         <div className='pl-[30px] mb-[6%] w-[18%]  border-gray-300 shadow-md border-t-[15px] border-primaryBlue rounded-[6px] rounded-t-[20px]'>
+                                                         <div className='pl-[30px] mb-[6%] w-[90%] md:w-[40%] lg:w-[18%]  border-gray-300 shadow-md border-t-[15px] border-primaryBlue rounded-[6px] rounded-t-[20px]'>
                                                           <p className='text-[25px] font-bold pt-[35px]'><span className='text-primaryYellow'> {headerText1} </span> {headerText2} </p>
                                                           <p className='pt-[20px] text-[18px]'> {descriptionText1} <span className='font-bold'> {descriptionText2} </span> </p>
                                                           <div className='pt-[30px]'>
