@@ -29,9 +29,9 @@ const FAQAccordion = () => {
   };
 
   return (
-    <div className="w-[60%] mx-auto my-8">
+    <div className="w-[89%]  sm:w-[80%] lg:w-[60%] mx-auto my-8">
       {faqs.map((faq, index) => (
-        <div key={index} className="border rounded-[8px] border-gray-300 my-[3px]">
+        <div key={index} className="border rounded-[8px] border-gray-300 my-[15px]">
           <button
             onClick={() => toggleAccordion(index)}
             className="w-full text-left py-4 px-2 font-semibold text-lg focus:outline-none flex justify-between items-center"
