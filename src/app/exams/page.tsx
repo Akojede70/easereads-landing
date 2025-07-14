@@ -1,5 +1,5 @@
 import React from 'react'
-import { BlogCard, Layout } from '../components'
+import { BlogCard, Layout, Subscribe } from '../components'
 import { ProcessCard, ReviewCard } from '../components/card'
 import { Correction, Passport, QuestionMark, Stars, Time, Book, OneIcon, TwoIcon, ThreeIcon, FourIcon, QuestionIcon, PerfectionIcon, RingIcon} from '../assets/icons'
 import { Blog, Practice, Shelf, Typing, BookImage, VideoImage, ConversationImage, OnlineImage, Sitting } from '../assets/images'
@@ -22,19 +22,19 @@ const page = () => {
                                                                  }}
                                                                >
                                                                <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
-                                                                 <p className='text-[60px]'> Practice </p>
-                                                                 <p className='text-[70px]'> <span className='text-primaryYellow'> English </span> Exams</p>
-                                                                 <p className='text-[60px] mb-[25px]'> Questions </p>
-                                                                 <p> Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing </p>
-                                                                 <p className='mt-[20px] mb-[35px]'> previously asked questions and new question on any topic or Subject of your choice </p>
+                                                                 <p className='text-[40px] text-[50px] lg::text-[60px]'> Practice </p>
+                                                                 <p className='text-[40px] text-[40px] lg:text-[70px]'> <span className='text-primaryYellow'> English </span> Exams</p>
+                                                                 <p className='text-[40px] text-[40px] lg:text-[60px] mb-[25px]'> Questions </p>
+                                                                 <p className='sm:text-[22px] lg:text-[17px]'> Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing </p>
+                                                                 <p className='mt-[20px] mb-[35px] sm:text-[22px] lg:text-[17px]'> previously asked questions and new question on any topic or Subject of your choice </p>
                                                                  <div className='flex items-center justify-center'>
-                                                                 <Button className='w-[360px]' text={'Click to Practice'}/>
+                                                                 <Button className='w-[300px] sm:w-[360px]' text={'Click to Practice'}/>
                                                                  </div>
                                                                 </div>
                                                                </div>
                                                                <div className='flex justify-center items-center'>
-                                                               <div className='absolute mx-auto flex items-center justify-center top-[7%5] bg-primaryWhite rounded-[200px] h-[75px] w-[1000px]'>
-                                                                  <div className='text-primaryBlack flex items-center justify-center gap-[20px]'>
+                                                               <div className='hidden lg:block absolute mx-auto flex items-center justify-center top-[75%] bg-primaryWhite rounded-[200px] h-[75px] w-[1000px]'>
+                                                                  <div className='text-primaryBlack flex items-center justify-center pt-[15px] gap-[20px]'>
                                                                 <div className='flex gap-[10px]'> <QuestionMark /><p className='pt-[8px]'> 5,000+ Exams Questions</p> </div>
                                                                 <div className='flex gap-[10px]'>  <Correction/> <p className='pt-[8px]'> After Exam Correction </p> </div>
                                                                 <div className='flex gap-[10px]'> <Time /><p className='pt-[8px]'>Lifetime access</p> </div>
@@ -44,63 +44,63 @@ const page = () => {
                                                             </section>
 
 
-                                        <section className='bg-white space-y-[20px] py-[100px] pl-[20px'>
+                                        <section className='bg-white space-y-[20px] py-[100px] sm:pl-[20px'>
                                          <div className="flex flex-col items-center w-full">
-  <h2 className="text-[25px] text-center mb-8 font-bold">How it works</h2>
+                                          <h2 className="text-[25px] text-center mb-8 font-bold">How it works</h2>
 
-  <div className="flex gap-[40px] items-start mb-8">
-    <div className="pt-[40px]">
-      <OneIcon />
-    </div>
-    <ProcessCard 
-      icon={BookImage}
-      headerText="Easy Start Process"
-      description="Navigate to Exam page on your Dashboard to read exam instruction."
-    />
-  </div>
+                                          <div className="flex gap-[10px] sm:gap-[40px] items-start mb-8">
+                                            <div className="pt-[40px]">
+                                              <OneIcon />
+                                            </div>
+                                            <ProcessCard 
+                                              icon={BookImage}
+                                              headerText="Easy Start Process"
+                                              description="Navigate to Exam page on your Dashboard to read exam instruction."
+                                            />
+                                          </div>
 
-  <div className="flex gap-[40px] items-start mb-8">
-    <div className="pt-[40px]">
-      <TwoIcon />
-    </div>
-    <ProcessCard 
-      icon={VideoImage}
-      headerText="Select Topics"
-      description="Follow instructions to select subject, section and any topic of your choice and wait for exam questions."
-    />
-  </div>
+                                          <div className="flex gap-[10px] sm:gap-[40px] items-start mb-8">
+                                            <div className="pt-[40px]">
+                                              <TwoIcon />
+                                            </div>
+                                            <ProcessCard 
+                                              icon={VideoImage}
+                                              headerText="Select Topics"
+                                              description="Follow instructions to select subject, section and any topic of your choice and wait for exam questions."
+                                            />
+                                          </div>
 
-  <div className="flex gap-[40px] items-start mb-8">
-    <div className="pt-[40px]">
-      <ThreeIcon />
-    </div>
-    <ProcessCard 
-      icon={ConversationImage}
-      headerText="Attempt Question"
-      description="Read through all exams question and answer all under the stipulated time."
-    />
-  </div>
+                                          <div className="flex gap-[10px] sm:gap-[40px] items-start mb-8">
+                                            <div className="pt-[40px]">
+                                              <ThreeIcon />
+                                            </div>
+                                            <ProcessCard 
+                                              icon={ConversationImage}
+                                              headerText="Attempt Question"
+                                              description="Read through all exams question and answer all under the stipulated time."
+                                            />
+                                          </div>
 
-  <div className="flex gap-[40px] items-start">
-    <div className="pt-[40px]">
-      <FourIcon />
-    </div>
-    <ProcessCard 
-      icon={OnlineImage}
-      headerText="View Result"
-      description="Wait for your exam result to go through and restart the process to see another set of questions to attempt."
-    />
-  </div>
-</div>
+                                          <div className="flex gap-[10px] sm:gap-[40px] items-start">
+                                            <div className="pt-[40px]">
+                                              <FourIcon />
+                                            </div>
+                                            <ProcessCard 
+                                              icon={OnlineImage}
+                                              headerText="View Result"
+                                              description="Wait for your exam result to go through and restart the process to see another set of questions to attempt."
+                                            />
+                                          </div>
+                                        </div>
 
                                         </section>
                        {/* our program */}
                                         <section>
                                           <div className='bg-primaryWhite py-[100px]'>
-                                                                    <div className=' flex item-center justify-center gap-[5%]'>
-                                                                    <div className='w-[37%] flex flex-col gap-[10px] text-[17px]'>
-                                                                     <h2 className='text-[30px] font-bold w-[80%] text-primaryBlue'> The most powerful tool to scale your PROGRAM</h2>
-                                                                     <div className='w-[90%]'>
+                                                                    <div className='lg:flex lg:flex-row flex flex-col-reverse lg:pl-[7%] gap-[20%]  item-center justify-center '>
+                                                                    <div className='pl-[10%] lg:pl-[20%] mx-auto lg:mx-0 w-[100%] lg:w-[37%] flex flex-col gap-[10px] text-[17px]'>
+                                                                     <h2 className=' text-[17px] md:text-[20px] lg:text-[30px] font-bold w-[80%] text-primaryBlue'> The most powerful tool to scale your PROGRAM</h2>
+                                                                     <div className=' w-[90%]'>
                                                                        <p >Prepare yourself for jupeb forthcoming exams</p>
                                                                      </div>
                                           
@@ -137,7 +137,7 @@ const page = () => {
        
                                   <section className='bg-lightBlue'>
                                                              <p className='pl-[11%] pt-[8%] text-3xl font-bold'> User reviews and Success stories </p> 
-                                                             <div className='flex gap-[70px] justify-center items-center pt-[2%] pb-[10%]'>
+                                                             <div className='w-[92%] mx-auto lg:mx-0 md:flex flex-wrap gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
                                  
                                                                <ReviewCard
                                                                passportImage={<Passport/>}
@@ -175,30 +175,12 @@ const page = () => {
                                                             </section>
                                                                {/* updated Easereads */}
                                                             <section >
-                                                           
-                                                               <div
-                                                                 className="w-full h-[650px] relative"
-                                                                 style={{
-                                                                   backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
-                                                                   backgroundSize: 'cover',
-                                                                   backgroundPosition: 'center',
-                                                                   backgroundRepeat: 'no-repeat'
-                                                                 }}
-                                                               >
-                                                               <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
-                                                                 <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
-                                                                 <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
-                                 
-                                                                 <div className='flex gap-[20px]'>
-                                                                 <input
-                                                                       className='h-[40px] w-[430px] font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
-                                                                       placeholder='Email Address'
-                                                                       />
-                                                                       <Button text="Join Us" />
-                                                               </div>
-                                                                       <p className='text-[13px] mt-[15px] pr-[80px]'> By Clicking Join Us, you agree to the terms and conditions </p>
-                                                               </div>
-                                                               </div>
+                                                               <Subscribe 
+                                                               subscribe={'Subscribe to our Newsletter for latest update, news releases and exclusive offers'}
+                                                              text={'Stay Updated with'}
+                                                              companyName={'Easereads'}
+                                                              click={' By Clicking Join Us, you agree to the terms and conditions'}
+                                                               />
                                                             </section>
                                  
                                                             <section className='bg-[#f5f5f5]'>
@@ -206,7 +188,7 @@ const page = () => {
                                                                  <p className='text-[25px] font-bold'> Blog and News </p>
                                                                   <p className='text-primaryBlue'> See More</p>
                                                                  </div>
-                                                                 <div className='flex item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
+                                                                 <div className='space-y-[10%] sm:space-y-0 px-[5%] md:px-0 flex flex-wrap item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                                                   
                                                                    <BlogCard
                                                                    imageSrc={Blog}

@@ -1,5 +1,5 @@
 import React from 'react'
-import { BlogCard, Layout, LearningCard, MarketCard, NonRecommendedCard, RecommendedCard, ShopCard, SyallabusCard, VideoCard } from '../components'
+import { BlogCard, Layout, LearningCard, MarketCard, NonRecommendedCard, RecommendedCard, ShopCard, Subscribe, SyallabusCard, VideoCard } from '../components'
 import { AnalyticsImage, BookImage, ConversationImage, Group, Live, MarketVideo, OnlineImage, VideoImage, PhysicsBook, Schoolgirl, Practice, Blog, Shelf } from '../assets/images'
 import  Button   from '../components/shared/button'
 import { Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon,  } from '../assets/icons';
@@ -377,34 +377,14 @@ const page = () => {
                                                                                     </div>      
                                                      </section>
                                                         {/* updated Easereads */}
-                                                     <section >
-                                                    
-                                                        <div
-                                                          className="w-full h-[650px] relative"
-                                                          style={{
-                                                            backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Shelf.src})`,
-                                                            backgroundSize: 'cover',
-                                                            backgroundPosition: 'center',
-                                                            backgroundRepeat: 'no-repeat'
-                                                          }}
-                                                        >
-                                                        <div className=' px-[10px] sm:px-0 absolute top-1/2 sm:left-1/2 transform sm:-translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
-                                                          <p className='text-3xl font-bold'> Stay Updated with <span className='text-primaryYellow'>Easereads </span> </p>
-                                                          <p className='my-[20px]'> Subscriber to our Newsletter for latest update, news releases and exclusive offers </p>
-                          
-                                                          <div className='flex flex-col md:flex-row items-center justify-center gap-[20px] '>
-                                                          <input
-                                                                className='mt-[20px] sm:mt-0 h-[40px] w-[270px] md:w-[430px] md:font-extrabold pl-[20px] rounded-[5px] bg-primaryWhite text-[12px] text-[#000]'
-                                                                placeholder='Email Address'
-                                                                />
-                                                                <div className=''> 
-                                                                  <Button text="Join Us" className='w-[130px] h-[40px]'/>
-                                                                  </div>
-                                                        </div>
-                                                                <p className=' mt-[15px] md:pr-[80px] text-[13px] sm:text-[20px]'> By Clicking Join Us, you agree to the terms and conditions </p>
-                                                        </div>
-                                                        </div>
-                                                     </section>
+                                                   <section >
+                                                               <Subscribe 
+                                                               subscribe={'Subscribe to our Newsletter for latest update, news releases and exclusive offers'}
+                                                              text={'Stay Updated with'}
+                                                              companyName={'Easereads'}
+                                                              click={' By Clicking Join Us, you agree to the terms and conditions'}
+                                                               />
+                                                            </section>
                           
                                                      <section className='bg-[#f5f5f5]'>
                                                       <div className='w-[76%] pt-[70px] font-bold ml-[12%] flex justify-between'>

@@ -248,12 +248,12 @@ interface ProcessCardProps {
 
                             export const ProcessCard = ({ headerText, description, icon }: ProcessCardProps ) => {
                               return (
-                                            <div className='bg-primaryWhite shadow-md h-[130px] rounded-[10px] w-[600px]'>
-                                              <div className='flex justify-center gap-[30px] pt-[30px]'>
+                                            <div className='bg-primaryWhite shadow-md h-[150px] sm:h-[150px] rounded-[10px] w-[270px] sm:w-[600px] text-[14px] sm:text-[17px]'>
+                                              <div className='flex justify-center gap-[10px] sm:gap-[30px] pt-[30px]'>
                                                 <Image src={icon} alt="book" width={45} height={60}/>
                                                 <div className='flex flex-col'>
                                                   <p className='text-[18px] text-primaryBlue'> {headerText}</p>
-                                              <p className='w-[400px]'> {description} </p>
+                                              <p className='w-[200px] sm:w-[400px]'> {description} </p>
                                                 </div>
                                               </div>
                                               </div>
