@@ -11,7 +11,6 @@ const page = () => {
   return (
     <Layout>
         <section >
-                                                           
                                                                <div
                                                                  className="w-full h-[650px] relative"
                                                                  style={{
@@ -22,9 +21,9 @@ const page = () => {
                                                                  }}
                                                                >
                                                                <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
-                                                                 <p className='text-[40px] text-[50px] lg::text-[60px]'> Practice </p>
-                                                                 <p className='text-[40px] text-[40px] lg:text-[70px]'> <span className='text-primaryYellow'> English </span> Exams</p>
-                                                                 <p className='text-[40px] text-[40px] lg:text-[60px] mb-[25px]'> Questions </p>
+                                                                 <p className='text-[40px] sm:text-[50px] lg::text-[60px]'> Practice </p>
+                                                                 <p className='text-[40px] sm:text-[40px] lg:text-[70px]'> <span className='text-primaryYellow'> English </span> Exams</p>
+                                                                 <p className='text-[40px] sm:text-[40px] lg:text-[60px] mb-[25px]'> Questions </p>
                                                                  <p className='sm:text-[22px] lg:text-[17px]'> Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing </p>
                                                                  <p className='mt-[20px] mb-[35px] sm:text-[22px] lg:text-[17px]'> previously asked questions and new question on any topic or Subject of your choice </p>
                                                                  <div className='flex items-center justify-center'>
@@ -33,7 +32,7 @@ const page = () => {
                                                                 </div>
                                                                </div>
                                                                <div className='flex justify-center items-center'>
-                                                               <div className='hidden lg:block absolute mx-auto flex items-center justify-center top-[75%] bg-primaryWhite rounded-[200px] h-[75px] w-[1000px]'>
+                                                               <div className='hidden lg:block absolute mx-auto lg:flex items-center justify-center top-[75%] bg-primaryWhite rounded-[200px] h-[75px] w-[1000px]'>
                                                                   <div className='text-primaryBlack flex items-center justify-center pt-[15px] gap-[20px]'>
                                                                 <div className='flex gap-[10px]'> <QuestionMark /><p className='pt-[8px]'> 5,000+ Exams Questions</p> </div>
                                                                 <div className='flex gap-[10px]'>  <Correction/> <p className='pt-[8px]'> After Exam Correction </p> </div>
@@ -98,7 +97,7 @@ const page = () => {
                                         <section>
                                           <div className='bg-primaryWhite py-[100px]'>
                                                                     <div className='lg:flex lg:flex-row flex flex-col-reverse lg:pl-[7%] gap-[20%]  item-center justify-center '>
-                                                                    <div className='pl-[10%] lg:pl-[20%] mx-auto lg:mx-0 w-[100%] lg:w-[37%] flex flex-col gap-[10px] text-[17px]'>
+                                                                    <div className='pl-[10%] lg:pl-0 mx-auto lg:mx-0 w-[100%] lg:w-[37%] flex flex-col gap-[10px] text-[17px]'>
                                                                      <h2 className=' text-[17px] md:text-[20px] lg:text-[30px] font-bold w-[80%] text-primaryBlue'> The most powerful tool to scale your PROGRAM</h2>
                                                                      <div className=' w-[90%]'>
                                                                        <p >Prepare yourself for jupeb forthcoming exams</p>
