@@ -64,13 +64,13 @@ const page = () => {
                                 <p className='text-[19px] py-[35px]'>We offer a smart learning platform that brings together:</p>
                               </div>
                                <div className='px-[60px] py[30px] sm:flex flex-wrap items-center justify-center mb-[50px]'>
-                                                          <LearningCard 
-                                                          title1={'Support for'}
-                                                          title2={'Educators'}
-                                                          description={"Clear, concise, and engaging resources designed for better understanding and retention"}
-                                                          bigIcon={Interactive}
-                                                          />
-                                                          <LearningCard 
+                                  <LearningCard 
+                                  title1={'Support for'}
+                                  title2={'Educators'}
+                                  description={"Clear, concise, and engaging resources designed for better understanding and retention"}
+                                  bigIcon={Interactive}
+                                  />
+                                  <LearningCard 
                                                           title1={'Support for'}
                                                           title2={'Educators'}
                                                           description={"Tools to help teachers create, share, and track content effortlessly"}

@@ -45,5 +45,6 @@ export {default as FourIcon} from './four';
 export {default as RingIcon} from './ring';
 export {default as PerfectionIcon} from './perfection';
 export {default as QuestionIcon} from './question';
+export {default as CircleRightArrow} from './circlerightarrow';
 
 
