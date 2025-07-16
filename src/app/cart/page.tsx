@@ -125,7 +125,7 @@ return(
       <div className='md:flex lg:flex-nowrap flex-wrap gap-8 lg:gap-5 md:gap-8 justify-between  '>
       <div className='py-5'>
          <MarketCard
-        imageSrc={PhysicsBook.src}
+        imageSrc={PhysicsBook}
         name="JUPEB"
         price='N 1,500'
         title="Physics Textbook"
@@ -135,7 +135,7 @@ return(
       </div>
        <div className='py-5'>
          <MarketCard
-        imageSrc={PhysicsBook.src}
+        imageSrc={PhysicsBook}
         name="JUPEB"
         price='N 1,500'
         title="Physics Textbook"
@@ -145,7 +145,7 @@ return(
       </div>
        <div className='py-5'>
          <MarketCard
-        imageSrc={PhysicsBook.src}
+        imageSrc={PhysicsBook}
         name="JUPEB"
         price='N 1,500'
         title="Physics Textbook"
@@ -155,7 +155,7 @@ return(
       </div>
        <div className='py-5'>
          <MarketCard
-        imageSrc={PhysicsBook.src}
+        imageSrc={PhysicsBook}
         name="JUPEB"
         price='N 1,500'
         title="Physics Textbook"

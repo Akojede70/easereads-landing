@@ -9,7 +9,8 @@ import Accordion from "./accordion"
 import CartCard from "./cartcard"
 import MarketCard from "./marketcard"
 import PromoCard from "./promocard"
-import { LearningCard, VideoCard, SyallabusCard, ShopCard, RecommendedCard, NonRecommendedCard, ProcessCard } from "./card"
+import Subscribe from "./subscribe"
+import { LearningCard, VideoCard, SyallabusCard, ShopCard, RecommendedCard, NonRecommendedCard, ProcessCard, } from "./card"
 
 export {
     Footer,
@@ -29,5 +30,6 @@ export {
     PromoCard,
     RecommendedCard,
     NonRecommendedCard,
-    ProcessCard
+    ProcessCard,
+    Subscribe
 }
