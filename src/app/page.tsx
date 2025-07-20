@@ -9,10 +9,11 @@ import { Shared } from './components';
 import { ReviewCard } from './components/card';
 import Image from 'next/image';
 import FAQAccordion from './components/accordion';
-
+import { useRouter } from 'next/navigation';
 
 const  {Button} = Shared
 const page = () => {
+  const router = useRouter()
   return (
     <Layout>
               <div>
@@ -36,7 +37,7 @@ const page = () => {
                            </div>
                           </div>
                           <div className='mt-[9%] w-full sm:flex gap-[30px]'>
-                          <Button text="start Reading " className='w-[40%]  sm:w-[20%]' />
+                          <Button text="Start Reading " className='w-[40%]  sm:w-[20%]' />
                           <button className='mt-[30px] sm:mt-0 w-[w-30%] sm:w-[22%] h-[43%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center justify-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
                           </div>
                                    <div className='mt-[20%] w-[150%] bg-primaryBlue rounded-[30px] text-primaryWhite hidden lg:flex justify-around align-center  p-[20px]'>
@@ -85,6 +86,7 @@ const page = () => {
                           imageSrc={Readers}
                           title="JUPEB"
                           description="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae tenetur assumenda maiores."
+                          href={'/jupeb'}
                           />
                             <ServiceCard 
                           imageSrc={Readers}
@@ -107,7 +109,14 @@ const page = () => {
                             <p> Our User-friendly study planner and flexible exam options cater to your unique needs, ensuring a personalized approach to your academic goals. we are not just a platform; we are dynamic space designed to empower students.</p>
                             <p>Every feature, from Easereads AI to customizable exams, is crafted to make learning accessible, interactive, and enjoyable. Join us in this transformative experience</p>
                             <p> At Easereads, we believe in a future where education is limitless, and success is with in reach. Welcome to a platform that is redefining the way you learn and prepare for exams</p>
-                            <Button text="Learn More" className='w-[150px] lg:w-[200px]'/>
+                            <div>
+                              
+                            </div>
+                            <Button 
+                            text="Learn More" 
+                            className='w-[150px] lg:w-[200px] cursor-pointer'
+                            onClick={() => router.push('/about')}
+                            />
                           </div>
                           <div>
                             <Image src={Practice.src} alt='practice' height={620} width={620} className='w-[90%] lg:w-[620px]'/>
@@ -182,7 +191,10 @@ const page = () => {
                                                             <p> Find motivation and support during your Jupeb exam preparation Journey</p>
                                                             <p> Stay informed about Jupeb exam important announcements </p>
                                                             <div className='flex gap-[40px]'>
-                                                              <Button text="Click to join" className='w-[150px]' />
+                                                              <Button 
+                                                              onClick={() => window.open('https://chat.whatsapp.com/IpVaZqvpmmp0wMq4copvrC', '_blank')}
+                                                              text="Click to join" 
+                                                              className='w-[150px] cursor-pointer' />
                                                             <Whatsapp />
                                                             </div>
                                                           </div>
@@ -198,12 +210,15 @@ const page = () => {
                               <div>
                                 <div className='px-[10%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
                                 <p className='text-[25px]'> Market Place</p>
-                                 <p className='text-primaryBlue'> See More</p>
+                                 <p className='text-primaryBlue cursor-pointer'
+                                 onClick={() => router.push('/market')}
+                                 > See More</p>
                                 </div>
                            
                                <p className='ml-[10%] sm:ml-[14%] py-[20px]'> Order Study Material</p>
                             <div className=' flex flex-col md:flex-row md:flex-wrap space-y-5  items-center justify-center gap-[20px]'>
                                <ShopCard 
+                                href={"/market"}
                                 book={<PhysicsBook/>}
                                 courseType={"JUPEB"}
                                 courseText={"Physics"}
@@ -212,6 +227,7 @@ const page = () => {
                               />
 
                                <ShopCard 
+                               href={"/market"}
                                 book={<PhysicsBook/>}
                                 courseType={"JUPEB"}
                                 courseText={"Physics"}
@@ -220,6 +236,7 @@ const page = () => {
                               />
 
                                <ShopCard 
+                               href={"/market"}
                                 book={<PhysicsBook/>}
                                 courseType={"JUPEB"}
                                 courseText={"Physics"}
@@ -228,6 +245,7 @@ const page = () => {
                               />
 
                                <ShopCard 
+                               href={"/market"}
                                 book={<PhysicsBook/>}
                                 courseType={"JUPEB"}
                                 courseText={"Physics"}
@@ -295,7 +313,10 @@ const page = () => {
 
                             
                             <div >
-                              <Button text="Practice Exams" className='w-[44%] md:w-[90%] lg:w-[22%]' />
+                              <Button 
+                              onClick={() => router.push('/exams')}
+                              text="Practice Exams" 
+                              className='w-[44%] md:w-[90%] lg:w-[22%] cursor-pointer' />
                             </div>
                           </div>
                           <div className='mx-auto w-[300px] lg:w-[620px] mb-[50px] lg:mb-0'>

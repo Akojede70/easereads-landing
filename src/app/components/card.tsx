@@ -1,9 +1,10 @@
-// components/BlogCard.tsx
+'use client'
 import React from 'react';
 import { Download, MarkIcon, OneIcon, ProductIcon, Stars } from '../assets/icons';
 import Button from './shared/button';
 import { BookImage } from '../assets/images';
 import Image from 'next/image';
+import { useRouter } from 'next/navigation';
 
 
 interface LearningCardProps {
@@ -33,11 +34,15 @@ interface ShopCardProps {
   courseText: string;
   price: string;
   description: string;
+  href?: any
 }
 
-export const ShopCard = ({ book, courseType, courseText,  description, price }: ShopCardProps ) => {
+export const ShopCard = ({ book, courseType, courseText,  description, price, href }: ShopCardProps ) => {
+  const router = useRouter()
   return (
-   <div className='pl-[20px] sm:ml-[20px] border w-[320px] h-[330px] bg-primaryWhite border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
+   <div 
+   onClick={() => router.push(href)}
+   className='pl-[20px] sm:ml-[20px] border w-[320px] h-[330px] bg-primaryWhite border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
                               <div className='  flex gap-[20px] pt-[25px]' >
                                    {book}
                               <div className='flex flex-col gap-[13px]'>

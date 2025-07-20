@@ -15,13 +15,13 @@ const Navbar: React.FC = () => {
   }
   
   // use this to ensure faster loading
-  useEffect(() => {
-    router.prefetch('/');
-    router.prefetch('/account');
-    router.prefetch('/market');
-    router.prefetch('/blog');
-    router.prefetch('/about');
-  }, [router]);
+  // useEffect(() => {
+  //   router.prefetch('/');
+  //   router.prefetch('/account');
+  //   router.prefetch('/market');
+  //   router.prefetch('/blog');
+  //   router.prefetch('/about');
+  // }, [router]);
 
   return (
                             <nav >
@@ -30,24 +30,23 @@ const Navbar: React.FC = () => {
                                    <div className="w-[130px] md:w-[30%]">
                                       <Link href="/">
                                    <img src={Logo.src} alt="logo" className="w-[550px] h-[40px]"/>
-                                   {/* Easereads */}
                                    </Link>
                                    </div>
                                   
                                 {/* </h2> */}
                               </div>
-                              <div className=" flex md:gap-[8%]">
-                                <div className="flex gap-[10px] pt-[20px]">
+                              <div className=" flex md:gap-[8%] ">
+                                <div className="flex gap-[10px]  pt-[20px]">
                                 <Cart />
                                 <p> Cart</p>
                                 </div>
-                                  <div className="flex gap-[20px]">
+                                  <div className="flex gap-[20px] ">
 
-                                <div className="flex md:gap-[10px] pl-[20px] pt-[20px] cursor-pointer relative" onClick={handleClick}>
+                                <div className="  flex md:gap-[10px] pl-[20px] pt-[20px] cursor-pointer relative" onClick={handleClick}>
                                  <div> <Menu /></div>
                           
-                                 <div className=" md:flex hidden"> <p className="flex ">Menu
-                                  <span className="pt-[5px] pl-[5px]">
+                                 <div className=" md:flex hidden w-[10%]"> <p className="flex ">Menu
+                                  <span className="pt-[5px] ml-[20px] ">
                                     {isOpen ? <FaChevronUp /> : <DownArrow />}
                                   </span></p></div>
 
@@ -61,21 +60,25 @@ const Navbar: React.FC = () => {
 
                                   <div className="flex items-center gap-2 px-4 py-2 hover:bg-gray-100">
                                     <Window />
-                                    <a href="/market" className="text-gray-800"> Market</a>
+                                    <Link href="/market" passHref>
+                                    <span className="text-gray-800">Market</span>
+                                  </Link>
                                   </div>
 
                                   <div className="flex items-center gap-2 px-4 py-2 hover:bg-gray-100">
                                     <BlogIcon />
-                                    <a href="/blog" className="text-gray-800 ">Blog & News</a>
-                                  </div>
-
-                                  <div className="flex items-center gap-2 px-4 py-2 hover:bg-gray-100">
-                                    <About />
-                                    {/* <a href="/about" className="text-gray-800">About Us</a> */}
-                                    <Link href="/about" passHref>
-                                    <span className="text-gray-800">About Us</span>
+                                    <Link href="/blog" passHref>
+                                    <span className="text-gray-800">Blog & News</span>
                                   </Link>
                                   </div>
+                                 <Link href="/about" >
+                                  <div className="flex items-center gap-2 px-4 py-2 hover:bg-gray-100">
+                                    <About />
+                                    <span className="text-gray-800">
+                                      About Us
+                                      </span>
+                                  </div>
+                                  </Link>
                         </div>
                                   )}
                                 </div>
