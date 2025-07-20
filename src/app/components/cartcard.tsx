@@ -25,14 +25,14 @@ const CartCard : React.FC<CartCardProps> = ({ imageSrc  , title, name, descripti
 
          <Image src={imageSrc} alt='blog-image'height={100} width={270} className='' />
  
-              <div className='pt-5'>
+              <div className='pt-8'>
                 <p className='flex gap-3 font-bold '>{name} <span className='rounded-2xl bg-[#FF9F23] text-[#F7F7F7]  px-2 mb-2 font-semibold'>{description}</span></p>
                 <p className='font-bold'>{title}</p>
               </div>
          </div>
                 <div>
-                <p className='pt-10 font-semibold'>{price}</p> 
-                </div>
+                <p className='pt-14 font-semibold'>{price}</p> 
+                </div> 
         </div>
         {/*  add or remove buttons */}
         <div className='flex justify-between p-3 pt-3'>

@@ -10,11 +10,11 @@ const checkout = () => {
   return (
     <Layout >
       <div className='  bg-[#F5F5F5]'>
-    <div className='md:flex justify-center justify-items-center md:gap-20  md:py-10   '>
+    <div className='md:flex justify-center justify-items-center md:gap-20  md:py-20   '>
     
-        <div className='py-10 bg-[#FFFFFF] md:w-[739px] md:h-[42%] rounded-2xl  '>
-           <h1 className='border-b pl-10 font-bold border-[#F5F5F5]'>Cart(2)</h1>
-           <div className='p' >
+        <div className='py-10 bg-[#FFFFFF] md:w-[60%] md:h-[42%] rounded-2xl  '>
+           <h1 className='border-b pl-10 font-bold border-[#F5F5F5] pb-3'>Cart(2)</h1>
+           <div className='pt-5' >
             {/* cart card */}
             <CartCard 
 
@@ -41,10 +41,10 @@ const checkout = () => {
            </div>
         </div>
         {/* cart summary */}
-        <div className='md:w-[30%] md:h-[200px] bg-[#FFFFFF] rounded-2xl md:pt-10  '>
-          <p className='border-b py-2 border-[#F5F5F5] p-5 '>Cart Summary</p>
+        <div className='md:w-[25%] md:h-[220px] bg-[#FFFFFF] rounded-2xl md:pt-10 md:px-5 '>
+          <p className='border-b py-2 border-[#F5F5F5] p-5 font-bold '>Cart Summary</p>
 
-          <div className='flex justify-between px-5 pb-10'> Sub Total <span className='font-black'>N7,000 </span></div>
+          <div className='flex justify-between px-5 pb-5 pt-10 font-bold '> Sub Total <span className='font-black'>N7,000 </span></div>
           <div className='px-5 flex justify-center  '><BlueButton4  /></div>
         
         </div>

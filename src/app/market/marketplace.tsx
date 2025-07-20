@@ -26,8 +26,8 @@ const marketplace = () => {
         
       </div>
    {/* picture cards */}
-   <div className=''>
-   <div className='md:flex flex flex-wrap md:gap-5 '>
+   <div className='md:px-6 lg:px-0 md:pl-10 justify-items-center'> 
+   <div className='md:flex flex flex-wrap md:gap-5  '>
       <div className='py-10'>
          <MarketCard
         imageSrc={PhysicsBook.src}
@@ -200,14 +200,14 @@ const marketplace = () => {
       </div>
       </div>
       
-        <div className='md:justify-between  md:py-10 py-10 lg:pl-[400px] flex lg:justify-items-end md:justify-items-center '>
+        <div className='md:justify-items-center md:py-10 py-10 lg:pl-[380px] md:pl-[100px] flex lg:justify-items-end md: '>
           <div className=' flex md:justify-items-center  '>
               <div className='flex md:gap-5 gap-2'>
               <TransparentButton2  />
               <CartButton />
               </div>
               </div>
-              <div className='text-[#000000] pt-2  lg:pl-96 pl-3 '><div className='flex lg:justify-items-end  '>Page 1 of 400</div></div>
+              <div className='text-[#000000] pt-2  lg:pl-96 pl-3 md:pl-20 '><div className='flex lg:justify-items-end md:pr-10'>Page 1 of 400</div></div>
 
              </div>
      </div>
