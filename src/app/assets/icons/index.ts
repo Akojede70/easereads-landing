@@ -38,6 +38,8 @@ export {default as List} from './list';
 export {default as Tick} from './tick';
 export {default as Remove} from './remove';
 export {default as MarkIcon} from './mark';
+export {default as Share} from './share';
+export {default as Greater} from './greater';
 export {default as OneIcon} from './one';
 export {default as TwoIcon} from './two';
 export {default as ThreeIcon} from './three';
@@ -46,5 +48,6 @@ export {default as RingIcon} from './ring';
 export {default as PerfectionIcon} from './perfection';
 export {default as QuestionIcon} from './question';
 export {default as CircleRightArrow} from './circlerightarrow';
+
 
 

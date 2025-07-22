@@ -5,7 +5,7 @@ import {Stars} from '@/app/assets/icons'
 
 const bookrev = () => {
   return (
-    <div className='border-t w-[1070px] '>
+    <div className='border-t lg:w-[1070px] px-5 '>
     <div className='flex gap-10 py-10 '>
       <div>
         <Image  src={User} alt=''/>
