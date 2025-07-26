@@ -37,7 +37,7 @@ const page = () => {
                            </div>
                           </div>
                           <div className='mt-[9%] w-full sm:flex gap-[30px]'>
-                          <Button text="Start Reading " className='w-[40%]  sm:w-[20%]' />
+                          <Button text="Start Reading " className='w-[40%]  sm:w-[20%]' onClick={ () =>  window.location.href = 'https://app.easereads.com'}/>
                           <button className='mt-[30px] sm:mt-0 w-[w-30%] sm:w-[22%] h-[43%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center justify-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
                           </div>
                                    <div className='mt-[20%] w-[150%] bg-primaryBlue rounded-[30px] text-primaryWhite hidden lg:flex justify-around align-center  p-[20px]'>
