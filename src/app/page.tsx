@@ -210,7 +210,7 @@ const page = () => {
                               <div>
                                 <div className='px-[10%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
                                 <p className='text-[25px]'> Market Place</p>
-                                 <p className='text-primaryBlue cursor-pointer'
+                                 <p className='text-primaryBlue cursor-pointer underline'
                                  onClick={() => router.push('/market')}
                                  > See More</p>
                                 </div>
@@ -261,7 +261,7 @@ const page = () => {
                              <div className='pt-[40px] sm:pt-[90px]'>
                               <div className='px-[7%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
                                  <p className='w-[40%] sm:w-[45%] text-[18px] sm:text-3xl font-bold'> Recommended Videos for you</p>
-                                   <p className=' text-primaryBlue font-bold text-underline'> See More</p>
+                                   <p className=' text-primaryBlue font-bold underline'> See More</p>
                               </div>
                               
                               <p className='text-center md:text-left px-[5%] md:px-[14%] lg:w-[53%] pt-[10%] md:pt-[2%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
@@ -401,7 +401,7 @@ const page = () => {
                            <section className='bg-[#f5f5f5]'>
                             <div className='w-[76%] pt-[70px] font-bold ml-[12%] flex justify-between'>
                                 <p className='text-[25px] font-bold'> Blog and News </p>
-                                 <p className='text-primaryBlue' > See More</p>
+                                 <p className='text-primaryBlue cursor-pointer underline' onClick={() => router.push('/blog?tab=jupeb')}> See More</p>
                                 </div>
                                 <div className='space-y-[10%] sm:space-y-0 px-[5%] md:px-0 flex flex-wrap item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                  

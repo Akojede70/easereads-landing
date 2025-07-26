@@ -3,7 +3,7 @@ import { Blog, People, Robot } from '@/app/assets/images';
 import { BlogCard } from '@/app/components';
 import { BlueButton, TransparentButton, TransparentButton2 } from '@/app/components/shared/button';
 
-const ican = () => {
+const jupeb = () => {
   return (
     <div>
 
@@ -110,4 +110,4 @@ const ican = () => {
   )
 }
  
-export default ican
+export default jupeb
