@@ -37,8 +37,8 @@ const page = () => {
                            </div>
                           </div>
                           <div className='mt-[9%] w-full sm:flex gap-[30px]'>
-                          <Button text="Start Reading " className='w-[40%]  sm:w-[20%]' onClick={ () =>  window.location.href = 'https://app.easereads.com'}/>
-                          <button className='mt-[30px] sm:mt-0 w-[w-30%] sm:w-[22%] h-[43%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center justify-center gap-[10px]'> Practice Exams  <RightArrow/> </span> </button>
+                          <Button text="Start Reading " className='w-[40%]  sm:w-[20%]' onClick={ () =>  window.location.href = 'https://app.easereads.com?reading'}/>
+                          <button className='mt-[30px] sm:mt-0 w-[w-30%] sm:w-[22%] h-[43%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center justify-center gap-[10px]' onClick={ () =>  window.location.href = 'https://app.easereads.com?exams'}> Practice Exams  <RightArrow/> </span> </button>
                           </div>
                                    <div className='mt-[20%] w-[150%] bg-primaryBlue rounded-[30px] text-primaryWhite hidden lg:flex justify-around align-center  p-[20px]'>
                             <div className='w-[28%] flex gap-[20px] border-r-2'>
@@ -261,7 +261,7 @@ const page = () => {
                              <div className='pt-[40px] sm:pt-[90px]'>
                               <div className='px-[7%] sm:px-0 sm:w-[72.8%] pt-[70px] font-bold sm:ml-[14%] flex justify-between'>
                                  <p className='w-[40%] sm:w-[45%] text-[18px] sm:text-3xl font-bold'> Recommended Videos for you</p>
-                                   <p className=' text-primaryBlue font-bold'> See More</p>
+                                   <p className=' text-primaryBlue font-bold text-underline'> See More</p>
                               </div>
                               
                               <p className='text-center md:text-left px-[5%] md:px-[14%] lg:w-[53%] pt-[10%] md:pt-[2%]'> Explore tailored knowledge with our recommended videos, enhancing your understanding of specific subject topics. Streamline your study sessions with content designed to amplify comprehension and boost academic success</p>
@@ -330,7 +330,7 @@ const page = () => {
                             {/* review */}
                            <section className='bg-lightBlue'>
                             <div className='text-center lg:text-left'>
-                            <p className='lg:pl-[14%] pt-[8%] text-[17px] md:text-[22px] lg:text-3xl font-bold'> User reviews and Success stories </p> 
+                            <p className='lg:pl-[10%] pt-[8%] text-[17px] md:text-[22px] lg:text-3xl font-bold'> User reviews and Success stories </p> 
                             </div>
                             <div className='w-[92%] mx-auto lg:mx-0 md:flex flex-wrap gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
 
@@ -393,7 +393,7 @@ const page = () => {
                                         <Button text="Join Us" className='w-[130px] h-[40px]'/>
                                         </div>
                               </div>
-                                      <p className=' mt-[15px] md:pr-[80px] text-[13px] sm:text-[20px]'> By Clicking Join Us, you agree to the terms and conditions </p>
+                                      <p className=' mt-[15px] md:pr-[120px] text-[13px] sm:text-[15px]'> By Clicking Join Us, you agree to the terms and conditions </p>
                               </div>
                               </div>
                            </section>
@@ -401,7 +401,7 @@ const page = () => {
                            <section className='bg-[#f5f5f5]'>
                             <div className='w-[76%] pt-[70px] font-bold ml-[12%] flex justify-between'>
                                 <p className='text-[25px] font-bold'> Blog and News </p>
-                                 <p className='text-primaryBlue'> See More</p>
+                                 <p className='text-primaryBlue' > See More</p>
                                 </div>
                                 <div className='space-y-[10%] sm:space-y-0 px-[5%] md:px-0 flex flex-wrap item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                  
