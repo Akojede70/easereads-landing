@@ -3,6 +3,7 @@ import React from 'react';
 import { TransparentRightArrowButton, TransparentLeftArrowButton, TransparentButton, CartButton } from './shared/button';
 import Image from 'next/image';
 
+
 interface MarketCardProps {
   imageSrc: any;
   title: string;
@@ -14,12 +15,8 @@ interface MarketCardProps {
 const MarketCard: React.FC<MarketCardProps> = ({ imageSrc, name, price, title, description, }) => {
   return (
     <div className=' '>
-{/* <<<<<<< HEAD
-    <div className='w-[300px] h-[430px] px-3 border border-[#E5E5E5E5] bg-[#FFFFFF] rounded-2xl '>
-         <div className='p-5 px-3 flex justify-center'>     
-               <img src={imageSrc} alt="market-image" />
-======= */}
-    <div className='w-[300px] h-[430px] border border-[#E5E5E5E5] bg-[#FFFFFF]  rounded-2xl '>
+      <Link href={'/cart'}>
+    <div className='w-[300px] h-[430px] border border-[#E5E5E5E5] bg-[#FFFFFF]  rounded-2xl cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
          <div className='p-3 flex justify-center'>     
                <Image src={imageSrc} alt="market-image" height={230} width={250} />
                {/* {imageSrc} */}
@@ -40,6 +37,7 @@ const MarketCard: React.FC<MarketCardProps> = ({ imageSrc, name, price, title, d
          </div>
          </div>
     </div>
+    </Link>
     </div>
   )
 }

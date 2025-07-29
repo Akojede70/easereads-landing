@@ -23,23 +23,22 @@ const page = () => {
                 { course: 'Visual Art', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
               ];
        
-                          const [index, setIndex] = useState(0);
-                const visibleCount = 4;
-                const total = cards.length;
+                const [index, setIndex] = useState(0);
+const visibleCount = 4;
+const cardWidth = 800; // adjust based on your card width (px)
+const total = cards.length;
 
-                const nextSlide = () => {
-                  setIndex((prev:any) => (prev + 1) % total);
-                };
+const nextSlide = () => {
+  setIndex((prev) => (prev + 1) % total);
+};
 
-                // Auto slide every 4 seconds
-                useEffect(() => {
-                  const interval = setInterval(() => {
-                    nextSlide();
-                  }, 4000);
-                  return () => clearInterval(interval);
-                }, []);
+useEffect(() => {
+  const interval = setInterval(() => {
+    nextSlide();
+  }, 4000);
+  return () => clearInterval(interval);
+}, []);
 
-                const visibleCards = [...cards, ...cards].slice(index, index + visibleCount);
   return (
     <Layout>
        <section className="w-full relative h-[320px] sm:h-[610px] lg:h-screen flex  overflow-hidden">
@@ -119,7 +118,7 @@ const page = () => {
                                                       <section className='bg-[#f5f5f5] pb-[6%]'>
                                                         <p className='pl-[14%] text-[25px] font-bold pt-[5%] pb-[1%]'> Syllabus for all Jupeb Subjects </p>
 
-                                                         <div className="flex justify-center items-center relative">
+                                                         {/* <div className="flex justify-center items-center relative">
                                                         <div className="lg:flex w-[90%] sm:w-[65%] lg:w-[75%] transition-all duration-500 ease-in-out sm:gap-[30px] ">
                                                           {visibleCards.map((card, idx) => (
                                                             <SyallabusCard
@@ -136,7 +135,34 @@ const page = () => {
                                                         >
                                                           <CircleRightArrow />
                                                         </div>
-                                                      </div>
+                                                      </div> */}
+                                                       <div className="flex justify-center items-center relative">
+  <div className="overflow-hidden w-[90%] sm:w-[65%] lg:w-[75%]">
+    <div
+      className="flex gap-[30px] transition-transform duration-500 ease-in-out"
+      style={{
+        transform: `translateX(-${index * (cardWidth + 10)}px)`, 
+      }}
+    >
+      {[...cards, ...cards].map((card, idx) => (
+        <SyallabusCard
+          key={`${card.course}-${idx}`}
+          course={card.course}
+          description={card.description}
+        />
+      ))}
+    </div>
+  </div>
+
+  {/* Only Right Icon */}
+  <div
+    onClick={nextSlide}
+    className="absolute right-[1%] sm:right-[12%] lg:right-[5%] top-[40%] z-10 cursor-pointer bg-white p-2 rounded-full shadow-lg"
+  >
+    <CircleRightArrow />
+  </div>
+</div>
+
                                                       </section>
                                     <section className='bg-lightBlue'>
                                                                 {/* market and video */}
