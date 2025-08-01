@@ -8,11 +8,17 @@ import { List, Stars, Tick } from '../assets/icons';
 import { BookDescription,BookReview ,Faq } from './tabs';
 import MarketCard from '../components/marketcard'
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 
 
 
 
 const cart = () => {
+  const router = useRouter();
+  const handleBack = () => {
+    router.back();  
+  }
+
       const [activeTab, setActiveTab] = useState('book description');
        const r = {
         switchTab(screen: string) {
@@ -23,7 +29,9 @@ return(
 <Layout>
 <div className='bg-[#E5E5E5E5] '>
 <div className='py-10 md:px-16   '>
-<div className='md:pl-0 pl-5'><TransparentLeftArrowButton /></div>
+<div className='md:pl-0 pl-5 cursor-pointer' onClick={handleBack}>
+  <TransparentLeftArrowButton />
+  </div>
 <br />
 
 <div className='bg-white pl-10 rounded-2xl md:w-[100%]  '>

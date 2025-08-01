@@ -6,14 +6,22 @@ import MarketCard from '../components/marketcard'
 import {Video} from '../assets/icons'
 import { PhysicsBook, MarketVideo } from '../assets/images'
 import { CartButton, TransparentButton, TransparentButton2, TransparentLeftArrowButton } from '../components/shared/button';
+import { useRouter } from 'next/navigation';
 const marketplace = () => {
+  const router = useRouter()
+
+  const handleBack = () => {
+    router.back();  
+  }
   return (
+
+
     <div  >
-      <div className='pt-5 pl-10' > 
+      <div className='pt-5 pl-10 cursor-pointer' onClick={handleBack}> 
         <TransparentLeftArrowButton />
       </div>
         <div>
-          < PromoCard text1='JUPEB PROMO OFFER' text2='Get undefined percent Discount offer to Purchase Jupeb ' text3='Textbooks for ' text4='Mathematics, Chemistry, Government' text5='Promo end on the' text6='14th of April, 2025' text7='Get Offer Now' />
+          < PromoCard text1='JUPEB PROMO OFFER' text2='Get undefined percent Discount offer to Purchase Jupeb ' text3='Textbooks for ' text4='Mathematics, Chemistry, Government' text5='Promo end on the' text6='14th of April, 2025' text7='Get Offer Now' />
         </div>
         <div className='px-10 '>
       <div className=' pb-10'>
