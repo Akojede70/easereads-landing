@@ -378,61 +378,67 @@ const page = () => {
                                               </div>
                                               </section>
 
-                              <section >
-                                        <div
-                                          className="w-full h-screen relative"
-                                          style={{
-                                            backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Screen.src})`,
-                                            backgroundSize: 'cover',
-                                            backgroundPosition: 'center',
-                                            backgroundRepeat: 'no-repeat'
-                                          }}
-                                        >
-                                        <div className='flex border h-[40%] gap-[50px] absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite text-center'>
-                                        <div className='border'>
-                                          <p> Join Our Monthly</p>
-                                          <p> Live Class</p>
-                                          <p> Learn from experts tutors in real-time, ask questions, and solve though JUPEB problems together.</p>
-                                        </div>
-                                        <div className='border w-[100%] h-[80%] rounded-[10px] bg-[#5b5c5c] flex flex-col items-center justify-center'>
-                                          <div className='flex gap-[15px]'> 
-                                            <div className='bg-primaryBlue rounded-[10px] p-[9px] h-[35px] w-[90px] flex gap-[8px]'>
-                                              <Date />
-                                              <p> Date </p>
-                                              
-                                            </div>
-                                            <div>
-                                              <p> Last Week of every month</p>
-                                            </div>
-                                          </div>
+                                          <section >
+                                                    <div
+                                                      className="w-full h-screen relative"
+                                                      style={{
+                                                        backgroundImage: `linear-gradient(to right, rgba(0,0.9,0.8,0.8), rgba(0,0,0,0)), url(${Screen.src})`,
+                                                        backgroundSize: 'cover',
+                                                        backgroundPosition: 'center',
+                                                        backgroundRepeat: 'no-repeat'
+                                                      }}
+                                                    >
+                                                    <div className='flex w-[50%] h-[40%] gap-[50px] absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite'>
+                                                    <div>
+                                                      <p className='text-4xl font-bold'> Join Our Monthly</p>
+                                                      <p className='text-4xl font-bold text-primaryYellow mt-[10px]'> Live Classes</p>
+                                                      <p className='mt-[50px] w-[375px] text-[17px] '> Learn from experts tutors in real-time, ask questions, and solve though JUPEB problems together.</p>
+                                                    </div>
+                                                    <div className='pt-[5%] w-[100%] h-[60%] rounded-[10px] bg-gray-300/23 backdrop flex flex-col gap-[5px]'>
+                                                      <div className='flex gap-[15px] pl-[4%]'> 
+                                                        <div className='bg-primaryBlue rounded-[10px] p-[9px] h-[35px] w-[90px] flex gap-[8px]'>
+                                                          <Date />
+                                                          <p> Date </p>
+                                                          
+                                                        </div>
+                                                        <div className='pt-[7px] pl-[10px]'>
+                                                          <p> Last Week of every month</p>
+                                                        </div>
+                                                      </div>
 
-                                           <div className='flex gap-[15px] mt-[10px]'> 
-                                            <div className='bg-primaryBlue rounded-[10px] p-[3px] h-[35px] w-[90px] flex gap-[8px]'>
-                                              <Subject />
-                                              <p> Subject </p>
-                                              
-                                            </div>
-                                            <div>
-                                              <p> Last Week of every month</p>
-                                            </div>
-                                          </div>
+                                                      <div className='flex gap-[5px] mt-[10px] pl-[4%]'> 
+                                                        <div className='bg-primaryBlue rounded-[10px] p-[3px] h-[35px] w-[100px] flex gap-[5px]'>
+                                                          <Subject />
+                                                          <p> Subject </p>
+                                                          
+                                                        </div>
+                                                        <div className='pt-[7px] pl-[10px] pl-[4%]'>
+                                                          <p> Physics, Chemistry, Biology, Government, etc</p>
+                                                        </div>
+                                                      </div>
 
-                                          <div className='flex gap-[15px] mt-[10px]'> 
-                                            <div className='bg-primaryBlue rounded-[10px] p-[9px] h-[35px] w-[90px] flex gap-[8px]'>
-                                              <Help />
-                                              <p> Help </p>
-                                              
-                                            </div>
-                                            <div>
-                                              <p> Last Week of every month</p>
-                                            </div>
-                                          </div>
+                                                      <div className='flex gap-[15px] mt-[10px] pl-[4%]'> 
+                                                        <div className='bg-primaryBlue rounded-[10px] p-[9px] h-[35px] w-[90px] flex gap-[8px]'>
+                                                          <Help />
+                                                          <p> Help </p>
+                                                          
+                                                        </div>
+                                                        <div className='pt-[7px] pl-[10px] pl-[4%]'>
+                                                          <p> Get feedback and personal support </p>
+                                                        </div>
+                                                      </div>
 
-                                        </div>
-                                         </div>
-                                        </div>
-                                       
-                                     </section>
+                                                      <div className='mt-[60px]'>
+                                                        <button className="mt-6 w-[100%] px-6 py-2 bg-[#ffa024] text-gray-900 font-semibold  flex items-center justify-center  rounded-[10px] hover:bg-yellow-600 transition duration-300">
+                                                                            <span className='flex gap-[12px]'> <p> Reserve My Spot Now </p>  <span className='pt-[7px]'> <ButtonArrow />  </span></span>
+                                                                          </button>
+                                                      </div>
+
+                                                    </div>
+                                                    </div>
+                                                    </div>
+                                                  
+                                                </section>
 
                                               
                                                                {/* promo card */}
@@ -461,38 +467,38 @@ const page = () => {
                                                                 </div>
                                                                </section>
 
-                                              <section className=''>
-                                             <div className='bg-lightBlue py-[100px] mt-[60px]'>
-                                            <div className='lg:flex lg:flex-row flex flex-col-reverse lg:pl-[7%] gap-[20%]'>
-                                            <div className='mx-auto lg:mx-0 w-[90%]  md:w-[90%] lg:w-[37%] flex flex-col gap-[35px] text-[17px]'>
-                                                                       <h2 className='mx-auto lg:mx-0 text-[20px]  lg:text-[30px] font-bold mb-[20px]' > Practice Exams Questions</h2>
-                                              <div className=' md:w-[90%]'>
-                                                                         <p>Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing previously asked questions and new question on any topic or Subject of your choice </p>
-                                                                       </div>
-                                            
-                                              <div className='flex gap-[50px]'>
-                                               <div className='flex gap-[10px]'> <Time /> <p className='pt-[8px]'> 5,000+ Exams Questions </p>  </div>
-                                                <div className='flex gap-[10px]'>  <Correction/> <p className='pt-[8px]'> After Exam Correction </p> </div>
-                                               </div>
-                                              <div className='flex gap-[10px]'>  <QuestionMark/> <p className='pt-[8px]'> Lifetime access </p> </div>
-                                            
-                                                                        
-                                              <div >
-                                                                          <Button 
-                                                                          onClick={() => router.push('/exams')}
-                                                                          text="Practice Exams" 
-                                                                          className='w-[44%] md:w-[90%] lg:w-[22%]' 
-                                                                          />
-                                              </div>
-                                            </div>
-                                            <div className='mx-auto w-[300px] lg:w-[620px] mb-[50px] lg:mb-0'>
-                                                                        <Image src={Practice} alt='practice' height={620} width={620}/>
-                                            </div>
-                                            </div>
-                                            </div>
-                                            </section>
+                                                                      <section className=''>
+                                                                    <div className='bg-lightBlue py-[100px]'>
+                                                                    <div className='lg:flex lg:flex-row flex flex-col-reverse lg:pl-[7%] gap-[20%]'>
+                                                                    <div className='mx-auto lg:mx-0 w-[90%]  md:w-[90%] lg:w-[37%] flex flex-col gap-[35px] text-[17px]'>
+                                                                                              <h2 className='mx-auto lg:mx-0 text-[20px]  lg:text-[30px] font-bold mb-[20px]' > Practice Exams Questions</h2>
+                                                                      <div className=' md:w-[90%]'>
+                                                                                                <p>Prepare yourself for JUPEB test, Incourse-exams, mock and Jupeb main Exams by practicing previously asked questions and new question on any topic or Subject of your choice </p>
+                                                                                              </div>
+                                                                    
+                                                                      <div className='flex gap-[50px]'>
+                                                                      <div className='flex gap-[10px]'> <Time /> <p className='pt-[8px]'> 5,000+ Exams Questions </p>  </div>
+                                                                        <div className='flex gap-[10px]'>  <Correction/> <p className='pt-[8px]'> After Exam Correction </p> </div>
+                                                                      </div>
+                                                                      <div className='flex gap-[10px]'>  <QuestionMark/> <p className='pt-[8px]'> Lifetime access </p> </div>
+                                                                    
+                                                                                                
+                                                                      <div >
+                                                                                                  <Button 
+                                                                                                  onClick={() => router.push('/exams')}
+                                                                                                  text="Practice Exams" 
+                                                                                                  className='w-[44%] md:w-[90%] lg:w-[22%]' 
+                                                                                                  />
+                                                                      </div>
+                                                                    </div>
+                                                                    <div className='mx-auto w-[300px] lg:w-[620px] mb-[50px] lg:mb-0'>
+                                                                                                <Image src={Practice} alt='practice' height={620} width={620}/>
+                                                                    </div>
+                                                                    </div>
+                                                                    </div>
+                                                                    </section>
 
-                           <section className='bg-primaryWhite'>
+                                                     <section className='bg-primaryWhite'>
                                                       <p className='pl-[11%] pt-[8%] text-3xl font-bold'> User reviews and Success stories </p> 
                                                       <div className='w-[92%] mx-auto lg:mx-0 md:flex flex-wrap gap-[30px] justify-center items-center pt-[2%] pb-[10%]'>
                           
