@@ -31,6 +31,8 @@ import Books from './books.png'
 import Sitting from './sitting.png'
 import Logo from './logo.png'
 import Screen from './screen.png'
+import Entrance from './entrance.png'
+
 export {
     Lady,
     YoungLady,
@@ -64,5 +66,6 @@ export {
     Books,
     Sitting,
     Logo,
-    Screen
+    Screen,
+    Entrance
 }

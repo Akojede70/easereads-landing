@@ -1,9 +1,9 @@
 'use client'
 import React, { useEffect, useRef, useState } from 'react'
 import { BlogCard, Layout, LearningCard, MarketCard, NonRecommendedCard, RecommendedCard, ShopCard, Subscribe, SyallabusCard, VideoCard } from '../components'
-import { AnalyticsImage, BookImage, ConversationImage, Group, Live, MarketVideo, OnlineImage, VideoImage, PhysicsBook, Schoolgirl, Practice, Blog, Shelf, Screen } from '../assets/images'
+import { AnalyticsImage, BookImage, ConversationImage, Group, Live, MarketVideo, OnlineImage, VideoImage, PhysicsBook, Schoolgirl, Practice, Blog, Shelf, Screen, Entrance } from '../assets/images'
 import  Button   from '../components/shared/button'
-import { CircleRightArrow, Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon, Entrance, Thick, ButtonArrow, Date, Subject, Help  } from '../assets/icons';
+import { Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon, Thick, ButtonArrow, Date, Subject, Help  } from '../assets/icons';
 import FAQAccordion from '../components/accordion';
 import { ReviewCard } from '../components/card';
 import Image from 'next/image';
@@ -275,19 +275,18 @@ const page = () => {
                                                                </section>
 
                                                                <section >
-                                                                                                                    <div className="relative w-full h-screen bg-[#05213b] flex items-center justify-center ">
-                                                          {/* Background Shape */}
+                                                                  <div className="relative w-full h-[950px] lg:h-screen bg-[#05213b] md:flex md:items-center md:justify-center ">
                                                           <div className="absolute top-0 right-0 w-[22%] h-[30%] bg-[#ffa024] rounded-bl-[100%] opacity-50"></div>
                                                           <div className="absolute bottom-0 left-0 w-[12%] h-[18%]  bg-[#ffa024] rounded-tr-[100%] opacity-50"></div>
 
-                                                          {/* Content */}
-                                                          <div className="w-[63%] flex gap-[100px]">
-                                                            {/* Text Section */}
-                                                            <div className="text-white flex flex-col gap-[30px] w-[45%] h-[80%] text-center md:text-left mb-6 md:mb-0">
+                                                          <div className="lg:w-[63%] flex flex-col-reverse lg:flex-row gap-[100px]">
+
+                                                            <div className="text-white flex flex-col gap-[30px] w-full lg:w-[45%] h-auto lg:h-[80%] items-center lg:items-start justify-center text-center md:text-left mb-6 md:mb-0">
+
                                                               <h1 className="text-3xl md:text-4xl w-[400px]  font-bold text-[#ffa024] mb-4">
                                                                 Prepare for Your JUPEB Entrance Exam
                                                               </h1>
-                                                              <p className="text-sm md:text-base mb-4">
+                                                              <p className="text-[16px] md:text-[18px] mb-4 w-[400px] md:w-[500px] lg:w-[400px]">
                                                                 Get ahead of others and secure your JUPEB admission. Practice real questions, learn tips, and access exclusive past entrance exam materials.
                                                               </p>
                                                               <ul className="list-none space-y-2 text-sm md:text-base">
@@ -314,10 +313,8 @@ const page = () => {
                                                               </button>
                                                             </div>
 
-                                                            {/* Image Section */}
-                                                            <div >
-                                                              
-                                                              <Entrance />
+                                                            <div className='flex justify-center lg:block mt-[70px] lg:mt-0'>
+                                                              <Image src={Entrance} alt="Entrance Exam" className="w-[300px] lg:w-[600px] h-full object-cover rounded-lg" />
                                                             </div>
                                                           </div>
                                                         </div>
@@ -388,13 +385,16 @@ const page = () => {
                                                         backgroundRepeat: 'no-repeat'
                                                       }}
                                                     >
-                                                    <div className='flex w-[50%] h-[40%] gap-[50px] absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primaryWhite'>
-                                                    <div>
-                                                      <p className='text-4xl font-bold'> Join Our Monthly</p>
-                                                      <p className='text-4xl font-bold text-primaryYellow mt-[10px]'> Live Classes</p>
-                                                      <p className='mt-[50px] w-[375px] text-[17px] '> Learn from experts tutors in real-time, ask questions, and solve though JUPEB problems together.</p>
+                                                    <div className=' flex flex-col items-center justify-center text-center lg:text-left 
+                                                        lg:flex lg:flex-row w-[50%] h-[40%] gap-[50px] 
+                                                        lg:absolute top-1/2 lg:left-1/2 lg:transform 
+                                                        lg:-translate-x-1/2 lg:-translate-y-1/2 text-primaryWhite mx-auto'>
+                                                    <div className='pt-[450px] lg:pt-0'>
+                                                      <p className='text-[23px] lg:text-4xl font-bold'> Join Our Monthly</p>
+                                                      <p className='text-[23px] lg:text-4xl font-bold text-primaryYellow mt-[10px]'> Live Classes</p>
+                                                      <p className='mt-[50px] w-[375px] text-[18px] lg:text-[17px] '> Learn from experts tutors in real-time, ask questions, and solve though JUPEB problems together.</p>
                                                     </div>
-                                                    <div className='pt-[5%] w-[100%] h-[60%] rounded-[10px] bg-gray-300/23 backdrop flex flex-col gap-[5px]'>
+                                                    <div className='pt-[5%] w-[190%] sm:w-[130%] lg:w-[180%] h-[60%] rounded-[10px] bg-gray-300/23 backdrop flex flex-col gap-[5px]'>
                                                       <div className='flex gap-[15px] pl-[4%]'> 
                                                         <div className='bg-primaryBlue rounded-[10px] p-[9px] h-[35px] w-[90px] flex gap-[8px]'>
                                                           <Date />
@@ -428,7 +428,7 @@ const page = () => {
                                                         </div>
                                                       </div>
 
-                                                      <div className='mt-[60px]'>
+                                                      <div className='mt-[60px] md:mt-[90px] lg:mt-[60px]'>
                                                         <button className="mt-6 w-[100%] px-6 py-2 bg-[#ffa024] text-gray-900 font-semibold  flex items-center justify-center  rounded-[10px] hover:bg-yellow-600 transition duration-300">
                                                                             <span className='flex gap-[12px]'> <p> Reserve My Spot Now </p>  <span className='pt-[7px]'> <ButtonArrow />  </span></span>
                                                                           </button>
