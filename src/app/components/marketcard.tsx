@@ -19,8 +19,8 @@ const MarketCard: React.FC<MarketCardProps> = ({ imageSrc, name, price, title, d
          <div className='p-5 px-3 flex justify-center'>     
                <img src={imageSrc} alt="market-image" />
 ======= */}
-    <div className='w-[300px] h-[430px] border border-[#E5E5E5E5] bg-[#FFFFFF]  rounded-2xl '>
-         <div className='p-3 flex justify-center'>     
+    <div className='w-full md:w-[70%] sm:w-[30%] lg:w-[90%] h-auto border border-[#E5E5E5E5] bg-[#FFFFFF]  rounded-2xl '>
+         <div className='py-2 flex justify-center rounded-t-[10px]'>     
                <Image src={imageSrc} alt="market-image" height={230} width={250} />
                {/* {imageSrc} */}
          </div>

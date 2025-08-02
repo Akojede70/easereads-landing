@@ -2,7 +2,7 @@
 import React, {useState } from 'react';
 import { Layout } from '../components';
 import { CartButton, TransparentLeftArrowButton, TransparentButton, TransparentButton4, BlueButton3 } from '../components/shared/button';
-import { PhysicsBook,Man, Woman,Anime } from '../assets/images';
+import { Book,Man, Woman,Anime,PhysicsBook } from '../assets/images';
 import Image from 'next/image';
 import { List, Stars, Tick } from '../assets/icons';
 import { BookDescription,BookReview ,Faq } from './tabs';
@@ -27,10 +27,10 @@ return(
 <br />
 
 <div className='bg-white pl-10 rounded-2xl md:w-[100%]  '>
-    <div className='md:p-10 md:flex flex-wrap md:gap-14 gap-5 justify-items-center pr-3 '>
-        <div><Image src={PhysicsBook}  alt='physics' className='md:w-[420px] md:h-[390px]'/></div>
+    <div className='md:p-10 md:flex md:flex-col lg:flex-row md:gap-20 gap-5 justify-items-center pr-3 '>
+        <div><Image src={Book}  alt='physics' className='md:w-[%] md:h-[%]'/></div>
         <div className='lg:w-[55%] md:w-screen  '>
-            <div className='md:flex flex  md:gap-10 gap-3 py-3 '>
+            <div className='md:flex flex  md:gap-10 gap-3 py-5 '>
             <h1 className='text-primaryBlue md:font-bold font-semibold md:text-2xl text-[20px] '>Physics Textbook</h1> 
             <h1 className='bg-primaryBlue text-[#F7F7F7] border rounded-2xl md:px-2 md:py-1.5 md:w-[80px] w-[80px] text-center '>JUPEB</h1>
            </div>
@@ -64,14 +64,14 @@ return(
     </div>
     {/* benefits */}
     <div className='md:pl-0 pb-5 justify-items-center mr-4 '>
-      <div className=' md:px-16 md:pr-16 px-2 rounded-2xl bg-[#DEE8F0] w-[250px] md:w-[92%] '> 
+      <div className=' md:px-16 md:pr-16 px-2 rounded-2xl bg-[#DEE8F0] w-[90%] md:w-[92%] '> 
             <p className='pt-5 font-bold'>Benefits</p>
             <div className='py-5'>
-                <ul className='md:flex flex  flex-wrap md:gap-20 gap-3 space-y-2'>
-                    <li className='flex gap-2'><span><Tick/></span>One Month Access</li>
+                <ul className='md:flex-col flex-col  flex-wrap md:space-y-3 lg:space-y-5'>
+                   <div className='flex flex-wrap md:gap-20 gap-3 '> <li className='flex gap-2'><span><Tick/></span>One Month Access</li>
                     <li className='flex gap-2'><span><Tick/></span>Discussion Forums</li>
-                     <li className='flex gap-2'><span><Tick/></span>Access To Study Planner</li>
-                       <li className='flex gap-2 md:-mt-10'><span><Tick/></span>Access to Practice Unlimited Chemistry exam Questions</li>
+                     <li className='flex gap-2'><span><Tick/></span>Access To Study Planner</li></div>
+                       <li className='flex gap-2 '><span><Tick/></span>Access to Practice Unlimited Chemistry exam Questions</li>
                 </ul>
             </div>
         </div>
@@ -113,16 +113,18 @@ return(
                             <p>FAQ</p>
                         </div>
                           </div>
+                          <div className='border border-[#E5E5E5E5] w-[70%]'></div>
+
                     {activeTab === 'book description' && <BookDescription   />}
                     {activeTab === 'book review' && <BookReview  />}
                     {activeTab === 'faq' && <Faq   />}
 
 </div>
 <div>
-    <p className='pt-10  text-xl md:pl-10 pl-14 font-bold'>Related Product</p>
+    <p className='pt-10 text-xl md:pl-10 pl-14 font-bold'>Related Product</p>
     {/* cards */}
-    <div  className='justify-items-center'>
-      <div className='md:flex lg:flex-nowrap flex-wrap gap-8 lg:gap-5 md:gap-8 justify-between  '>
+    <div  className=''>
+      <div className='md:flex lg:flex-nowrap md:flex-row md:flex-wrap sm:flex-wrap md:justify-items-center md:pl-10 lg:w-[100%]   '>
       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook}
