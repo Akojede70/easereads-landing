@@ -20,14 +20,14 @@ const marketplace = () => {
         <h1 className='font-semibold text-black text-2xl'>Market</h1>
         <p className='pb-5'>Order Study Materials</p>
          <div className='relative'>
-        <input  className='md:w-[70%]  sm:w-[50%]  flex justify-center h-[50px] border pl-10 border-[#E5E5E5E5] rounded-2xl py-5 bg-[#FFFFFF] placeholder:pl-0' placeholder={'Search for Subjects material'}/>
+        <input  className='md:w-[70%]  sm:w-full flex justify-center h-[50px] border pl-10 border-[#E5E5E5E5] rounded-2xl py-5 bg-[#FFFFFF] placeholder:pl-0 sm:placeholder:px-5' placeholder={'Search for Subjects material'}/>
        <div className='absolute md:right-[31%] sm:right-[10%] top-[4%] text-[#49454F] opacity-50 '> <Search  /></div>
     </div>
         
       </div>
    {/* picture cards */}
 
-   <div className=' pt-[50px] pb-[130px] lg:w-[100%] justify-center '>
+   <div className=' pt-[50px] pb-[130px] lg:w-[100%] justify-items-center sm:pr-3 '>
    {/* <div className='space-y-[10%] sm:space-y-0 px-[5%]   md:justify-items-center md:pl-[10%] md:flex md:flex-col md:flex-wrap md:space-x-0'>  */}
    <div className='md:flex lg:flex-nowrap md:flex-wrap sm:flex-wrap lg:w-[100%] md:gap-[5px] lg:justify-items-center justify-center  '>
       <div className='py-10'>

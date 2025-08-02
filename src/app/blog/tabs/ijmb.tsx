@@ -6,7 +6,7 @@ import { BlueButton, TransparentButton, TransparentButton2 } from '@/app/compone
 const ijmb = () => {
   return (
     <div className='justify-items-center sm:px-3'>
-<div className='py-[20px] md:flex md:pl-2 flex flex-wrap lg:flex-nowrap gap-4 lg:gap-3 '>
+ <div className='py-[20px] md:flex md:px-2 lg:px-0 justify-items-center flex flex-wrap md:flex-wrap lg:flex-nowrap gap-5 lg:gap-3 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -35,7 +35,7 @@ const ijmb = () => {
       />
     </div>
 
-      <div className='py-[20px] md:flex md:pl-2 flex flex-wrap lg:flex-nowrap gap-4 lg:gap-3'>
+  <div className='py-[20px] md:flex md:px-2 lg:px-0 justify-items-center flex flex-wrap md:flex-wrap lg:flex-nowrap gap-5 lg:gap-3 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -64,7 +64,7 @@ const ijmb = () => {
       />
     </div>
 
-     <div className='py-[20px] md:flex md:pl-2 flex flex-wrap lg:flex-nowrap gap-4 lg:gap-3'>
+     <div className='py-[20px] md:flex md:px-2 lg:px-0 justify-items-center flex flex-wrap md:flex-wrap lg:flex-nowrap gap-5 lg:gap-3 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"

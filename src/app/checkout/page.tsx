@@ -10,7 +10,7 @@ const checkout = () => {
   return (
     <Layout >
       <div className='  bg-[#F5F5F5]'>
-    <div className='md:flex justify-center justify-items-center md:gap-20 md:py-20 lg:px-5 md:px-5 md:flex-col lg:flex-row md:pl-8 lg:pl-0  '>
+    <div className='md:flex justify-center justify-items-center md:gap-20 md:py-20 lg:px-5 md:px-5 md:flex-col sm:flex-col  lg:flex-row md:pl-8 lg:pl-0  '>
     
         <div className='py-10 bg-[#FFFFFF] lg:w-[50%] md:w-[80%] md:h-[35%] rounded-2xl  '>
            <h1 className='border-b pl-10 font-bold border-[#F5F5F5] pb-3'>Cart(2)</h1>
@@ -41,11 +41,11 @@ const checkout = () => {
            </div>
         </div>
         {/* cart summary */}
-        <div className='lg:w-[30%] md:w-[60%] sm:w-[50%]  md:h-[15%] bg-[#FFFFFF] rounded-2xl md:pt-10 md:px-5 md:pr-5'>
+        <div className='lg:w-[30%] md:w-[60%] sm:w-[50%] md:h-[15%] bg-[#FFFFFF] rounded-2xl md:pt-10 md:px-5 sm:px-0 md:pr-5'>
           <p className='border-b py-2 border-[#F5F5F5] p-5 font-bold '>Cart Summary</p>
 
           <div className='flex justify-between px-5 pb-5 pt-10 font-bold '> Sub Total <span className='font-black'>N7,000 </span></div>
-          <div className='px-5 flex justify-center py-5 '><BlueButton4  /></div>
+          <div className='px-5 flex justify-items-center py-5 '><BlueButton4  /></div>
         
         </div>
     </div>
