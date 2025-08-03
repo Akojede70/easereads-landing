@@ -16,18 +16,42 @@ const page = () => {
   const router = useRouter();
 
                 const cards = [
-                { course: 'Physics', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
-                { course: 'Chemistry', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
-                { course: 'Mathematics', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
-                { course: 'Account', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
-                { course: 'Economics', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
-                { course: 'Lit-In-Eng', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
-                { course: 'Business Studies', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
-                { course: 'Visual Art', description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.' },
+                { course: 'Physics', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.', 
+                  download: "https://drive.google.com/file/d/19gRa1H4AoogeWGwh46z0WlEuh30iKVjW/view?usp=sharing"
+                },
+                { course: 'Chemistry', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.',
+                 download: "https://drive.google.com/file/d/1qTfO2qyN3hnOMEixd3J0WaRjmkaVSwve/view?usp=sharing",
+                },
+                { course: 'Mathematics', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.',
+                  download: "https://drive.google.com/file/d/1LqUONRmx2mw0-XrSrC7zshhx4zHoiVT0/view?usp=sharing",
+                },
+                { course: 'Account', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.',
+                  download: "https://drive.google.com/file/d/1xjQaMJnuPkka_ddaLeRTjvMU8lPW0QSc/view?usp=sharing",
+                },
+                { course: 'Economics', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.',
+                  download: "https://drive.google.com/file/d/11f2ih6JV6sWRxsM89OYZj0ROcix4APda/view?usp=sharing"
+                },
+                { course: 'Lit-In-Eng', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.',
+                 download: "https://drive.google.com/file/d/1hXT1NB84hQFu2fiK4iVeSR6M2RphZy_H/view?usp=sharing",
+                },
+                { course: 'Business Studies', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.',
+                  download: "https://drive.google.com/file/d/1nzZJEGhq-lngxoAx2zr6uQLY9aQQQKOo/view?usp=sharing",
+                 },
+                { course: 'Visual Art', 
+                  description: 'This syllabus offers a comprehensive overview of fundamental and advance concepts in Physics, Covering various Topics such as mechanics, thermodynamics, electromagnetism, optics, and modern physics.',
+                  download: "https://drive.google.com/file/d/1j92QkOAdsRsn7fbzFZeY3NTMw9p3sAhD/view?usp=sharing",
+                },
               ];
        
                 const [index, setIndex] = useState(0);
-  const visibleCount = 4; // Number of cards visible at once
+  const visibleCount = 5; // Number of cards visible at once
   const total = cards.length;
   const containerRef = useRef<HTMLDivElement>(null);
   const [cardWidth, setCardWidth] = useState(0);
@@ -139,53 +163,59 @@ const page = () => {
 
                                                       
 
-                                                      <section className='bg-[#f5f5f5] pb-[6%]'>
-                                                        <p className='pl-[14%] text-[25px] font-bold pt-[5%] pb-[1%]'> Syllabus for all Jupeb Subjects </p>
-                                                            <div className="flex justify-center items-center relative pt-[20px]">
-      <div
-        className="overflow-hidden w-[90%] sm:w-[65%] lg:w-[100%] border"
-        ref={containerRef}
-        onMouseEnter={() => setIsPaused(true)}
-        onMouseLeave={() => setIsPaused(false)}
-      >
-        <div
-          className="flex transition-transform duration-500 ease-in-out"
-          style={{
-            transform: `translateX(-${translateX}px)`,
-            width: `${cardWidth * total}px`,
-          }}
-        >
-          {cards.map((card, idx) => (
-            <div
-              key={`${card.course}-${idx}`}
-              className="flex-shrink-0"
-              style={{ width: `${cardWidth}px` }}
-            >
-              <SyallabusCard course={card.course} description={card.description} />
-            </div>
-          ))}
-        </div>
-      </div>
+                                                      <section className='bg-[#f5f5f5] pb-[6%] '>
+                                                        <p className='pl-[14%] text-[25px] font-bold pt-[5%] pb-[1%] border'> Syllabus for all Jupeb Subjects </p>
+                                                            <div className="flex justify-center border items-center relative pt-[20px]"> 
+                                    <div
+                                      className="overflow-hidden w-[90%] sm:w-[65%] lg:w-[100%] border"
+                                      ref={containerRef}
+                                      onMouseEnter={() => setIsPaused(true)}
+                                      onMouseLeave={() => setIsPaused(false)}
+                                    >
+                                      <div
+                                        className="flex transition-transform duration-500 ease-in-out"
+                                        style={{
+                                          transform: `translateX(-${translateX}px)`,
+                                          width: `${cardWidth * total}px`,
+                                          border: '2px solid red',
+                                        }}
+                                      >
+                                        {cards.map((card, idx) => (
+                                          <div
+                                            key={`${card.course}-${idx}`}
+                                            className="flex-shrink-0 border w-[100px]"
+                                            style={{ width: `${cardWidth}px` }}
+                                          >
+                                            <SyallabusCard 
+                                            course={card.course} 
+                                            description={card.description} 
+                                            download={card.download}
+                                            />
+                                          </div>
+                                        ))}
+                                      </div>
+                                    </div> 
 
-      {/* Left Arrow */}
-      {/* <div
-        onClick={prevSlide}
-        className="absolute left-[1%] sm:left-[12%] lg:left-[5%] top-[40%] z-10 cursor-pointer bg-white p-2 rounded-full shadow-lg"
-      >
-        <ChevronLeft className="w-6 h-6 text-gray-600" />
-      </div> */}
+                                                      {/* Left Arrow */}
+                                                      {/* <div
+                                                        onClick={prevSlide}
+                                                        className="absolute left-[1%] sm:left-[12%] lg:left-[5%] top-[40%] z-10 cursor-pointer bg-white p-2 rounded-full shadow-lg"
+                                                      >
+                                                        <ChevronLeft className="w-6 h-6 text-gray-600" />
+                                                      </div> */}
 
-      {/* Right Arrow */}
-      {/* <div
-        onClick={nextSlide}
-        className="absolute right-[1%] sm:right-[12%] lg:right-[5%] top-[40%] z-10 cursor-pointer bg-white p-2 rounded-full shadow-lg"
-      >
-        <ChevronRight className="w-6 h-6 text-gray-600" />
-      </div> */}
-    </div>
+                                                      {/* Right Arrow */}
+                                                      {/* <div
+                                                        onClick={nextSlide}
+                                                        className="absolute right-[1%] sm:right-[12%] lg:right-[5%] top-[40%] z-10 cursor-pointer bg-white p-2 rounded-full shadow-lg"
+                                                      >
+                                                        <ChevronRight className="w-6 h-6 text-gray-600" />
+                                                      </div> */}
+                                                    </div>
                                                       </section>
-                                    <section className='bg-lightBlue'>
-                                                                {/* market and video */}
+
+
+                                     <section className='bg-lightBlue'>
                                                                   <div>
                                                                     <div className='w-[70%] pt-[70px] font-bold ml-[15%] flex justify-between'>
                                                                     <p className='text-[20px]'> Market Place</p>
@@ -272,21 +302,21 @@ const page = () => {
                                                                         />
                                                                   </div>
                                                                 </div>
-                                                               </section>
+                                                               </section> 
 
                                                                <section >
                                                                   <div className="relative w-full h-[950px] lg:h-screen bg-[#05213b] md:flex md:items-center md:justify-center ">
                                                           <div className="absolute top-0 right-0 w-[22%] h-[30%] bg-[#ffa024] rounded-bl-[100%] opacity-50"></div>
                                                           <div className="absolute bottom-0 left-0 w-[12%] h-[18%]  bg-[#ffa024] rounded-tr-[100%] opacity-50"></div>
 
-                                                          <div className="lg:w-[63%] flex flex-col-reverse lg:flex-row gap-[100px]">
+                                                          <div className=" lg:w-[63%] flex flex-col-reverse lg:flex-row gap-[100px]">
 
-                                                            <div className="text-white flex flex-col gap-[30px] w-full lg:w-[45%] h-auto lg:h-[80%] items-center lg:items-start justify-center text-center md:text-left mb-6 md:mb-0">
+                                                            <div className=" text-white flex flex-col gap-[30px] w-full lg:w-[45%] h-auto lg:h-[80%] items-center lg:items-start justify-center text-center md:text-left mb-6 md:mb-0">
 
-                                                              <h1 className="text-3xl md:text-4xl w-[400px]  font-bold text-[#ffa024] mb-4">
+                                                              <h1 className=" text-3xl md:text-4xl w-[360px] sm:w-[400px]  font-bold text-[#ffa024] mb-4">
                                                                 Prepare for Your JUPEB Entrance Exam
                                                               </h1>
-                                                              <p className="text-[16px] md:text-[18px] mb-4 w-[400px] md:w-[500px] lg:w-[400px]">
+                                                              <p className=" text-[16px] md:text-[18px] mb-4 w-[370px] md:w-[500px] lg:w-[400px]">
                                                                 Get ahead of others and secure your JUPEB admission. Practice real questions, learn tips, and access exclusive past entrance exam materials.
                                                               </p>
                                                               <ul className="list-none space-y-2 text-sm md:text-base">
@@ -295,15 +325,15 @@ const page = () => {
                                                                   <Thick />
                                                                   Real JUPEB entrance past questions
                                                                 </li>
-                                                                <li className="flex gap-[10px] items-center">
+                                                                <li className=" flex gap-[10px] items-center">
                                                                   <Thick />
                                                                   Entrance mock tests
                                                                 </li>
-                                                                <li className="flex gap-[10px] items-center">
+                                                                <li className=" flex gap-[10px] items-center">
                                                                   <Thick />
                                                                   Three subject combination questions and study tips
                                                                 </li>
-                                                                <li className="flex gap-[10px] items-center">
+                                                                <li className=" flex gap-[10px] items-center">
                                                                   <Thick />
                                                                   Access to JUPEB WhatsApp Community
                                                                 </li>
@@ -318,7 +348,7 @@ const page = () => {
                                                             </div>
                                                           </div>
                                                         </div>
-                                                               </section>
+                                                               </section> 
 
                                                         
                                                          <section className='bg-[#f5f5f5] pt-[120px]'>
@@ -373,9 +403,9 @@ const page = () => {
                                               text4={'Jupeb Reading guide and help from experts'}
                                               />
                                               </div>
-                                              </section>
+                                              </section> 
 
-                                          <section >
+                                           {/* <section >
                                                     <div
                                                       className="w-full h-screen relative"
                                                       style={{
@@ -438,8 +468,8 @@ const page = () => {
                                                     </div>
                                                     </div>
                                                   
-                                                </section>
-
+                                                </section> */}
+ 
                                               
                                                                {/* promo card */}
                                                                <section>

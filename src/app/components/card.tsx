@@ -118,26 +118,33 @@ export const ReviewCard = ({ passportImage, courseType,  description, star, name
                                 interface SyallabusCardProps {
                               course: string;
                               description: string;
+                              download: string
                             }
 
-                            export const SyallabusCard = ({ course,  description, }: SyallabusCardProps ) => {
+                            export const SyallabusCard = ({ course,  description, download }: SyallabusCardProps ) => {
                               return (
-                              <div className=' w-[100%] sm:w-[70%] pl-[25px] pt-[30px]  pb-[30px] flex flex-col gap-[15px] mb-[20px] ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
+                              <div className=' w-[100%] sm:w-[70%] pl-[25px] pt-[30px]  pb-[30px] flex flex-col gap-[15px] mb-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
                                   <div className='font-bold text-xl text-primaryBlue'>
-                                        <p className='w-[250px]  text-primaryBlack'>Syllabus for </p>
-                                    <p className='w-[230px]'>{course}</p>
+                                        <p className='w-[250px]  text-primaryBlack border'>Syllabus for </p>
+                                    <p className='w-[230px] border'>{course}</p>
                                   </div>
-                                          <p className='w-[270px] text-gray-700'>{description}</p>
-                                          <div className='flex gap-[10px]'>
-                                            <p className='text-primaryBlue'> Download </p>
-                                            <Download />
-                                          </div>
+                                          <p className='w-[270px] text-gray-700 border'>{description}</p>
+                                          <div className="flex gap-[10px] items-center border">
+                                      <a 
+                                        href={download} 
+                                        target="_blank" 
+                                        rel="noopener noreferrer"
+                                        className="text-primaryBlue flex items-center gap-2 hover:underline"
+                                      >
+                                        <span>Download</span>
+                                        <Download />
+                                      </a>
+                                    </div>
                                 </div> 
-
                               );
                             };
 
-     interface RecommendedCardProps {
+               interface RecommendedCardProps {
                               headerText1: string;
                               headerText2: string;
                               descriptionText1: string;
