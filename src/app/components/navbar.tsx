@@ -23,7 +23,7 @@ const Navbar = memo(() => {
       <div className="w-full h-[70px] px-[6%] bg-primaryWhite flex justify-between shadow-2xl">
         <div className="pt-[15px]">
           <Link href="/">
-            <Image src={Logo} alt="logo" width={550} height={40} className="w-[130px] md:w-[200px] h-[40px]" priority />
+            <Image src={Logo} alt="logo" height={37}  priority />
           </Link>
         </div>
         <div className="flex md:gap-[8%]">

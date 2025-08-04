@@ -4,9 +4,9 @@ import { BlogCard } from '@/app/components';
 import { BlueButton, TransparentButton, TransparentButton2 } from '@/app/components/shared/button';
 const All = () => {
   return (
-   <div>
+   <div className='justify-items-center sm:px-2 lg:px-0 md:px-0 border'>
 
-    <div className='py-[20px] md:flex md:pl-2 flex flex-wrap md:flex-wrap lg:flex-nowrap gap-5 lg:gap-3 '>
+   <div className='py-[20px] md:flex md:px-2 lg:px-0 justify-center items-center border flex flex-wrap md:flex-wrap lg:flex-nowrap gap-5 lg:gap-3 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -35,7 +35,7 @@ const All = () => {
       />
     </div>
 
-      <div className='py-[20px] md:flex md:pl-2 flex flex-wrap md:flex-wrap lg:flex-nowrap gap-4 lg:gap-3'>
+    <div className='py-[20px] md:flex md:px-2 lg:px-0 justify-items-center flex flex-wrap md:flex-wrap lg:flex-nowrap gap-5 lg:gap-3 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -64,7 +64,7 @@ const All = () => {
       />
     </div>
 
-     <div className='py-[20px] md:flex md:pl-2 flex flex-wrap lg:flex-nowrap gap-4 lg:gap-3'>
+    <div className='py-[20px] md:flex md:px-2 lg:px-0 justify-items-center flex flex-wrap md:flex-wrap lg:flex-nowrap gap-5 lg:gap-3 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -94,16 +94,15 @@ const All = () => {
     </div>
 
     {/* buttons */}
-    <div className='md:justify-between  md:py-10 py-10 lg:pl-[400px] flex lg:justify-items-end md:justify-items-center '>
-             <div className=' flex md:justify-items-center  '>
-                 <div className='flex md:gap-5 gap-2'>
-                 <TransparentButton2  />
-                 <BlueButton />
-                 </div>
-                 </div>
-                 <div className='text-[#000000] pt-2  lg:pl-96 pl-2 '><div className='flex lg:justify-items-end text-[12px] py-2 md:text-[16px]  '>Page 1 of 400</div></div>
-   
-                </div>
+   <div className='md:justify-between  md:py-10 py-10 lg:pl-[35%] sm:gap-3  sm:pl-0  flex lg:justify-items-end md:justify-items-center '>
+                              <div className=' flex md:justify-items-center  '>
+                                  <div className='flex md:gap-5 gap-1.5'>
+                                  <TransparentButton2  />
+                                  <BlueButton />
+                                  </div>
+                                  </div>
+                                  <div className='text-[#000000] pt-2 lg:pl-96 '><div className='flex lg:justify-items-end text-[10px] py-2 md:text-[16px] '>Page 1 of 400</div></div>
+                    </div>
     </div>
   );
 };

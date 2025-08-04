@@ -12,7 +12,7 @@ interface BlogCardProps {
 
 const BlogCard: React.FC<BlogCardProps> = ({ imageSrc, title, date, description }) => {
   return (
-    <div  className='w-full md:w-[43%] lg:w-[18%] h-auto border border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
+    <div  className='w-full  md:w-[43%] lg:w-[18%] h-auto border border-gray-200 shadow-lg rounded-[10px] cursor-pointer transition-transform duration-300 hover:scale-105 hover:shadow-xl'>
      <Link href={'/blog-page'}>
       <Image src={imageSrc} alt='blog-image' className='w-full h-[230px] rounded-t-[10px]' height={230} width={200} />
 

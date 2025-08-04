@@ -93,16 +93,16 @@ export const BlueButton = () => {
 
 export const BlueButton4 = () => {
   return (
-    <div className='border w-[280px] h-[45px] text-white bg-primaryBlue rounded-2xl'>
-      <div className='flex gap-4 py-3 justify-center'>Checkout (N7,000)  </div>
+    <div className='border md:w-[170%] h-[45px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-4 py-3 justify-items-center md:px-2.5 sm:px-2'>Checkout (N7,000)  </div>
     </div>
   )
 }
 
 export const BlueButton3 = () => {
   return (
-    <div className='border  md:w-[96%]  h-[45px] text-white bg-primaryBlue rounded-2xl'>
-      <div className='flex gap-4 py-3 justify-center'>Add Textbooks to Cart <span className=''><Cart2/></span> </div>
+    <div className='border  lg:w-[96%] md:w-[70%]  h-[45px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-3 py-3 justify-center'>Add Textbooks to Cart <span className=''><Cart2/></span> </div>
     </div>
   )
 }
@@ -116,15 +116,15 @@ export const RemoveButton = () => {
 
 export const TransparentButton4 = () => {
   return (
-    <div className='border md:w-[96%]  h-[45px]  bg-transparent border-primaryBlue text-[#333333] rounded-2xl  '>
+    <div className='border lg:w-[96%] md:w-[70%]  h-[45px]  bg-transparent border-primaryBlue text-[#333333] rounded-2xl  '>
       <div className='py-3 flex justify-center '>Preview Textbook</div>
     </div>
   )
 }
 export const BlueButton2 = () => {
   return (
-    <div className='border-2 md:w-[149px] h-[48px] text-white bg-primaryBlue rounded-2xl'>
-      <div className='flex gap-4 py-3 px-1  justify-center'>Add to Cart <span className=''><Cart2/></span> </div>
+    <div className='border-2 md:w-[90%] sm:w-[50%] h-[48px] text-white bg-primaryBlue rounded-2xl'>
+      <div className='flex gap-4 py-3 px-2 sm:px-1 justify-items-center'>Add to Cart <span className=''><Cart2/></span> </div>
     </div>
   )
 }

@@ -8,6 +8,8 @@ import FAQAccordion from '../components/accordion';
 import { ReviewCard } from '../components/card';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
+import Carousel from "react-multi-carousel";
+import "react-multi-carousel/lib/styles.css";
 
 
 
@@ -50,40 +52,32 @@ const page = () => {
                 },
               ];
        
-                const [index, setIndex] = useState(0);
-  const visibleCount = 5; // Number of cards visible at once
-  const total = cards.length;
-  const containerRef = useRef<HTMLDivElement>(null);
-  const [cardWidth, setCardWidth] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
+               
 
-  // Calculate card width dynamically
-  useEffect(() => {
-    if (containerRef.current) {
-      const containerWidth = containerRef.current.offsetWidth;
-      setCardWidth(containerWidth / visibleCount);
-    }
-  }, [visibleCount]);
+  const responsive = {
+  superLargeDesktop: {
+    breakpoint: { max: 4000, min: 3000 },
+    items: 5,
+    partialVisibilityGutter: 40
+  },
+  desktop: {
+    breakpoint: { max: 3000, min: 1024 },
+    items: 4,
+    partialVisibilityGutter: 30
+  },
+  tablet: {
+    breakpoint: { max: 1024, min: 464 },
+    items: 2,
+    partialVisibilityGutter: 20
+  },
+  mobile: {
+    breakpoint: { max: 464, min: 0 },
+    items: 1,
+    partialVisibilityGutter: 10
+  }
+};
 
-  // Auto-slide every 4 seconds unless paused
-  useEffect(() => {
-    if (isPaused) return;
-    const interval = setInterval(() => {
-      setIndex((prev) => (prev >= total - visibleCount ? 0 : prev + 1));
-    }, 4000);
-    return () => clearInterval(interval);
-  }, [isPaused, total, visibleCount]);
 
-  const nextSlide = () => {
-    setIndex((prev) => (prev >= total - visibleCount ? 0 : prev + 1));
-  };
-
-  const prevSlide = () => {
-    setIndex((prev) => (prev === 0 ? total - visibleCount : prev - 1));
-  };
-
-  // Calculate translateX for smooth sliding
-  const translateX = index * cardWidth;
 
   return (
     <Layout>
@@ -161,59 +155,40 @@ const page = () => {
                                                        
                                                       </section>
 
+                                                      <section className='bg-[#f5f5f5] pb-[6%]'>
+      <p className='pl-[14%] text-[25px] font-bold pt-[5%] pb-[1%] border'> Syllabus for all Jupeb Subjects </p>
+      <div className="flex justify-center items-center relative pt-[20px] px-[5%]"> 
+        <div className="w-full relative">
+          <Carousel
+            responsive={responsive}
+            infinite={true}
+            autoPlay={true}
+            autoPlaySpeed={4000}
+            keyBoardControl={true}
+            customTransition="transform 500ms ease-in-out"
+            transitionDuration={500}
+            containerClass="carousel-container"
+            removeArrowOnDeviceType={["tablet", "mobile"]}
+            itemClass="px-2" // Add horizontal padding between cards
+            partialVisible={true}
+            // customLeftArrow={<CustomLeftArrow />}
+            // customRightArrow={<CustomRightArrow />}
+            arrows={true}
+            focusOnSelect={true}
+          >
+            {cards.map((card, idx) => (
+              <SyallabusCard 
+                key={`${card.course}-${idx}`}
+                course={card.course} 
+                description={card.description} 
+                download={card.download}
+              />
+            ))}
+          </Carousel>
+        </div>
+      </div>
+    </section>
                                                       
-
-                                                      <section className='bg-[#f5f5f5] pb-[6%] '>
-                                                        <p className='pl-[14%] text-[25px] font-bold pt-[5%] pb-[1%] border'> Syllabus for all Jupeb Subjects </p>
-                                                            <div className="flex justify-center border items-center relative pt-[20px]"> 
-                                    <div
-                                      className="overflow-hidden w-[90%] sm:w-[65%] lg:w-[100%] border"
-                                      ref={containerRef}
-                                      onMouseEnter={() => setIsPaused(true)}
-                                      onMouseLeave={() => setIsPaused(false)}
-                                    >
-                                      <div
-                                        className="flex transition-transform duration-500 ease-in-out"
-                                        style={{
-                                          transform: `translateX(-${translateX}px)`,
-                                          width: `${cardWidth * total}px`,
-                                          border: '2px solid red',
-                                        }}
-                                      >
-                                        {cards.map((card, idx) => (
-                                          <div
-                                            key={`${card.course}-${idx}`}
-                                            className="flex-shrink-0 border w-[100px]"
-                                            style={{ width: `${cardWidth}px` }}
-                                          >
-                                            <SyallabusCard 
-                                            course={card.course} 
-                                            description={card.description} 
-                                            download={card.download}
-                                            />
-                                          </div>
-                                        ))}
-                                      </div>
-                                    </div> 
-
-                                                      {/* Left Arrow */}
-                                                      {/* <div
-                                                        onClick={prevSlide}
-                                                        className="absolute left-[1%] sm:left-[12%] lg:left-[5%] top-[40%] z-10 cursor-pointer bg-white p-2 rounded-full shadow-lg"
-                                                      >
-                                                        <ChevronLeft className="w-6 h-6 text-gray-600" />
-                                                      </div> */}
-
-                                                      {/* Right Arrow */}
-                                                      {/* <div
-                                                        onClick={nextSlide}
-                                                        className="absolute right-[1%] sm:right-[12%] lg:right-[5%] top-[40%] z-10 cursor-pointer bg-white p-2 rounded-full shadow-lg"
-                                                      >
-                                                        <ChevronRight className="w-6 h-6 text-gray-600" />
-                                                      </div> */}
-                                                    </div>
-                                                      </section>
-
 
                                      <section className='bg-lightBlue'>
                                                                   <div>
@@ -405,7 +380,7 @@ const page = () => {
                                               </div>
                                               </section> 
 
-                                           {/* <section >
+                                           <section >
                                                     <div
                                                       className="w-full h-screen relative"
                                                       style={{
@@ -468,7 +443,7 @@ const page = () => {
                                                     </div>
                                                     </div>
                                                   
-                                                </section> */}
+                                                </section>
  
                                               
                                                                {/* promo card */}
