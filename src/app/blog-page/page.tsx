@@ -41,7 +41,7 @@ As the Udemy team stressed, in order to best take advantage of the opportunities
 {/* recomended articlle */}
      <div className='bg-[#FFC67D] md:w-[100%]  lg:px-20 md:px-12 px-8'> 
         <div><p className='text-[#000000] py-7 font-semibold text-2xl '>Recommended Articles </p></div>
-         <div className=' md:flex md:pl-1 pb-14 flex flex-wrap md:flex-wrap justify-items-center md:justify-items-centers lg:flex-nowrap gap-3 lg:gap-3 md:gap-5 lg:w-[100%] lg:h-[25%] '>
+         <div className=' md:flex md:pl-1 pb-14 flex flex-wrap md:flex-wrap justify-items-center md:justify-items-centers lg:flex-wrap gap-3 lg:gap-3 md:gap-5 lg:w-[100%] lg:h-[25%] '>
               <BlogCard
                 imageSrc={Blog.src}
                 title="How to Answer Objection Rightly"

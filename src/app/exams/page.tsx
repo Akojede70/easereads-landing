@@ -1,3 +1,4 @@
+'use client'
 import React from 'react'
 import { BlogCard, Layout, Subscribe } from '../components'
 import { ProcessCard, ReviewCard } from '../components/card'
@@ -6,8 +7,10 @@ import { Blog, Practice, Shelf, Typing, BookImage, VideoImage, ConversationImage
 import FAQAccordion from '../components/accordion'
 import Button from '../components/shared/button'
 import Image from 'next/image'
+import { useRouter } from 'next/navigation';
 
 const page = () => {
+  const router = useRouter()
   return (
     <Layout>
         <section >
@@ -185,7 +188,7 @@ const page = () => {
                                                             <section className='bg-[#f5f5f5]'>
                                                              <div className='w-[76%] pt-[70px] font-bold ml-[12%] flex justify-between'>
                                                                  <p className='text-[25px] font-bold'> Blog and News </p>
-                                                                  <p className='text-primaryBlue'> See More</p>
+                                                                  <p className='text-primaryBlue cursor-pointer'  onClick={() => router.push('/market')} > See More</p>
                                                                  </div>
                                                                  <div className='space-y-[10%] sm:space-y-0 px-[5%] md:px-0 flex flex-wrap item-center justify-center gap-[30px] pt-[50px] pb-[130px]'>
                                                                   

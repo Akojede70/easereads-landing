@@ -1,14 +1,14 @@
 
 import All from "./all"
 import Jamb from "./jamb"
-import Ican from "./ican"
+import Jupeb from "./jupeb"
 import Ijmb from "./ijmb"
 
 export const blogTab = {
     All,
     Jamb,
-    Ican,
+    Jupeb,
     Ijmb,
 }
 
-export { All, Jamb, Ican, Ijmb, };
+export { All, Jamb, Jupeb, Ijmb, };

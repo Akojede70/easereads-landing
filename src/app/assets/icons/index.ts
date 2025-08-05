@@ -48,6 +48,12 @@ export {default as RingIcon} from './ring';
 export {default as PerfectionIcon} from './perfection';
 export {default as QuestionIcon} from './question';
 export {default as CircleRightArrow} from './circlerightarrow';
+export {default as Entrance} from './entrance';
+export {default as Thick} from './thick';
+export {default as ButtonArrow} from './buttonarrow';
+export {default as Date} from './date';
+export {default as Help} from './help';
+export {default as Subject} from './subject';
 
 
 
