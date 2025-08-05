@@ -28,13 +28,13 @@ const cart = () => {
 return(
 <Layout>
 <div className='bg-[#E5E5E5E5] '>
-<div className='py-10 md:px-16   '>
+<div className='py-10 md:px-10 justify-center items-center   '>
 <div className='md:pl-0 pl-5 cursor-pointer' onClick={handleBack}>
   <TransparentLeftArrowButton />
   </div>
 <br />
 
-<div className='bg-white pl-10 rounded-2xl md:w-[100%]  '>
+<div className='bg-white pl-10 rounded-2xl md:w-[100%] w-full '>
     <div className='md:p-10 md:flex md:flex-col lg:flex-row md:gap-20 gap-5 justify-items-center pr-3 '>
         <div><Image src={Book}  alt='physics' className='md:w-[%] md:h-[%]'/></div>
         <div className='lg:w-[55%] md:w-screen  '>
@@ -72,7 +72,7 @@ return(
     </div>
     {/* benefits */}
     <div className='md:pl-0 pb-5 justify-items-center mr-4 '>
-      <div className=' md:px-16 md:pr-16 px-2 rounded-2xl bg-[#DEE8F0] w-[90%] md:w-[92%] '> 
+      <div className=' md:px-16 md:pr-16 px-2 rounded-2xl bg-[#DEE8F0] w-[90%] md:w-[92%] lg:w-[100%] '> 
             <p className='pt-5 font-bold'>Benefits</p>
             <div className='py-5'>
                 <ul className='md:flex-col flex-col  flex-wrap md:space-y-3 lg:space-y-5'>
@@ -111,7 +111,7 @@ return(
                         </div>
                         <div
                             className={`cursor-pointer pb-[10px] ${
-                            activeTab === 'faq' ? 'border-b-2 border-[#FF9F23] font-semibold' : ''
+                            activeTab === 'faq' ? 'border-b-2 border-[#F5F5F5] font-semibold' : ''
                           }`}
                             onClick={() => {
                                 setActiveTab('faq');
@@ -121,7 +121,7 @@ return(
                             <p>FAQ</p>
                         </div>
                           </div>
-                          <div className='border border-[#E5E5E5E5] w-[70%]'></div>
+                          <div className='border border-[#E5E5E5] w-[70%] sm:px-2'></div>
 
                     {activeTab === 'book description' && <BookDescription   />}
                     {activeTab === 'book review' && <BookReview  />}
@@ -129,10 +129,11 @@ return(
 
 </div>
 <div>
-    <p className='pt-10 text-xl md:pl-10 pl-14 font-bold'>Related Product</p>
+    <p className='pt-10 text-xl md:px-10 px-14 font-bold'>Related Product</p>
     {/* cards */}
     <div  className=''>
-      <div className='md:flex lg:flex-nowrap md:flex-row md:flex-wrap sm:flex-wrap md:justify-items-center md:pl-10 lg:w-[100%]   '>
+      {/* <div className='md:flex lg:flex-nowrap md:flex-row md:flex-wrap sm:flex-wrap md:justify-items-center md:pl-10 lg:w-[100%]   '> */}
+      <div className='md:flex lg:flex-wrap md:flex-wrap sm:flex-wrap lg:w-[100%] md:gap-[10%] lg:gap-[3%] sm:px-3 items-center lg:justify-items-center justify-center  '>
       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook}

@@ -7,7 +7,7 @@ const jamb = () => {
   return (
     <div className='justify-items-center sm:px-3'>
    
-    <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
+    <div className='py-[20px] md:flex md:px-2 justify-center lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
        <BlogCard
          imageSrc={Blog.src}
          title="How to Answer Objection Rightly"
@@ -36,7 +36,7 @@ const jamb = () => {
        />
      </div>
  
-    <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
+    <div className='py-[20px] md:flex md:px-2 justify-center lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
        <BlogCard
          imageSrc={Blog.src}
          title="How to Answer Objection Rightly"
@@ -65,7 +65,7 @@ const jamb = () => {
        />
      </div>
  
-     <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
+     <div className='py-[20px] md:flex md:px-2 justify-center lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
        <BlogCard
          imageSrc={Blog.src}
          title="How to Answer Objection Rightly"

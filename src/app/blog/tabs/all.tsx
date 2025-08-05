@@ -6,7 +6,7 @@ const All = () => {
   return (
    <div className='justify-items-center items-center sm:px-2 lg:px-8 md:px-0'>
 
-   <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
+   <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center justify-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -35,7 +35,7 @@ const All = () => {
       />
     </div>
 
-     <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
+     <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center justify-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
@@ -64,7 +64,7 @@ const All = () => {
       />
     </div>
 
-  <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
+  <div className='py-[20px] md:flex md:px-2  lg:px-3 justify-items-center justify-center items-center flex flex-wrap md:flex-wrap lg:flex-wrap md:gap-10 lg:gap-4 gap-5 '>
       <BlogCard
         imageSrc={Blog.src}
         title="How to Answer Objection Rightly"
