@@ -1,5 +1,5 @@
 import { Layout, PromoCard } from '@/app/components'
-import React from 'react'
+import React, { useState } from 'react'
 // import { InputFieldIcon } from '../components/InputField'
 import { Search } from '../assets/icons'
 import { MarketCard } from '@/app/components'
@@ -13,6 +13,7 @@ const marketplace = () => {
   const handleBack = () => {
     router.back();  
   }
+  const [isFocused, setIsFocused] = useState(false);
   return (
 
 
@@ -28,8 +29,47 @@ const marketplace = () => {
         <h1 className='font-semibold text-black text-2xl'>Market</h1>
         <p className='pb-5'>Order Study Materials</p>
          <div className='relative'>
-        <input  className='md:w-[70%]  sm:w-full flex justify-center h-[50px] border pl-10 border-[#E5E5E5E5] rounded-2xl py-5 bg-[#FFFFFF] placeholder:pl-0 sm:placeholder:px-5' placeholder={'Search for Subjects material'}/>
+        <input  
+        className='md:w-[70%]  sm:w-full flex justify-center h-[50px] border pl-10 border-[#E5E5E5E5] rounded-t-2xl py-5 bg-[#FFFFFF] placeholder:pl-0 sm:placeholder:px-5 focus:outline-none focus:ring-0' 
+        placeholder={'Search for Subjects material'}
+        onFocus={() => setIsFocused(true)}
+        onBlur={() => setIsFocused(false)}
+        />
        <div className='absolute md:right-[31%] sm:right-[10%] top-[4%] text-[#49454F] opacity-50 '> <Search  /></div>
+       {/* input big border */}
+       {isFocused && (
+           <div className='w-[60%] border border-borderColor rounded-b-[20px] pl-[3.2%] bg-primaryWhite'>
+        <p className='text-[18px] font-bold mt-[20px]'> Subjects </p>
+        <div className=' flex gap-[40px]'>
+        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > Physics</p>
+        </div>
+        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > Chemistry</p>
+        </div>
+        <div className='w-[13%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > Mathematics</p>
+        </div>
+        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > English</p>
+        </div>
+        </div>
+
+          <p className='text-[18px] font-bold mt-[30px]'> Type of Materials </p>
+        <div className=' flex gap-[40px] mb-[30px]'>
+          
+
+        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > Videos </p>
+        </div>
+        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > Textbook</p>
+        </div>
+        </div>
+
+       </div>
+        )}
+      
     </div>
         
       </div>

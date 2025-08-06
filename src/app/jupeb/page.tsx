@@ -3,7 +3,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import { BlogCard, Layout, LearningCard, MarketCard, NonRecommendedCard, RecommendedCard, ShopCard, Subscribe, SyallabusCard, VideoCard } from '../components'
 import { AnalyticsImage, BookImage, ConversationImage, Group, Live, MarketVideo, OnlineImage, VideoImage, PhysicsBook, Schoolgirl, Practice, Blog, Shelf, Screen, Entrance } from '../assets/images'
 import  Button   from '../components/shared/button'
-import { Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon, Thick, ButtonArrow, Date, Subject, Help  } from '../assets/icons';
+import { Correction, Download, Passport, QuestionMark, RightArrow, Stars, Time, VideoIcon, Thick, ButtonArrow, Date, Subject, Help, CircleRightArrow  } from '../assets/icons';
 import FAQAccordion from '../components/accordion';
 import { ReviewCard } from '../components/card';
 import Image from 'next/image';
@@ -54,28 +54,28 @@ const page = () => {
        
                
 
-  const responsive = {
-  superLargeDesktop: {
-    breakpoint: { max: 4000, min: 3000 },
-    items: 5,
-    partialVisibilityGutter: 40
-  },
-  desktop: {
-    breakpoint: { max: 3000, min: 1024 },
-    items: 4,
-    partialVisibilityGutter: 30
-  },
-  tablet: {
-    breakpoint: { max: 1024, min: 464 },
-    items: 2,
-    partialVisibilityGutter: 20
-  },
-  mobile: {
-    breakpoint: { max: 464, min: 0 },
-    items: 1,
-    partialVisibilityGutter: 10
-  }
-};
+                  const responsive = {
+                  superLargeDesktop: {
+                    breakpoint: { max: 4000, min: 3000 },
+                    items: 5,
+                    partialVisibilityGutter: 40
+                  },
+                  desktop: {
+                    breakpoint: { max: 3000, min: 1024 },
+                    items: 4,
+                    partialVisibilityGutter: 0
+                  },
+                  tablet: {
+                    breakpoint: { max: 1024, min: 464 },
+                    items: 2,
+                    partialVisibilityGutter: 0
+                  },
+                  mobile: {
+                    breakpoint: { max: 464, min: 0 },
+                    items: 1,
+                    partialVisibilityGutter: 10
+                 }
+                };
 
 
 
@@ -156,9 +156,10 @@ const page = () => {
                                                       </section>
 
                                                       <section className='bg-[#f5f5f5] pb-[6%]'>
-      <p className='pl-[14%] text-[25px] font-bold pt-[5%] pb-[1%] border'> Syllabus for all Jupeb Subjects </p>
+      <p className='pl-[6%] lg:pl-[12%] text-[25px] font-bold pt-[5%] pb-[1%] '> Syllabus for all Jupeb Subjects </p>
       <div className="flex justify-center items-center relative pt-[20px] px-[5%]"> 
-        <div className="w-full relative">
+        <div className="w-[100%] lg:w-[85%]  relative">
+          
           <Carousel
             responsive={responsive}
             infinite={true}
@@ -168,13 +169,12 @@ const page = () => {
             customTransition="transform 500ms ease-in-out"
             transitionDuration={500}
             containerClass="carousel-container"
-            removeArrowOnDeviceType={["tablet", "mobile"]}
-            itemClass="px-2" // Add horizontal padding between cards
+            removeArrowOnDeviceType={[]}
+            itemClass="px-2" 
             partialVisible={true}
-            // customLeftArrow={<CustomLeftArrow />}
-            // customRightArrow={<CustomRightArrow />}
             arrows={true}
             focusOnSelect={true}
+            
           >
             {cards.map((card, idx) => (
               <SyallabusCard 

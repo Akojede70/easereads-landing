@@ -123,13 +123,13 @@ export const ReviewCard = ({ passportImage, courseType,  description, star, name
 
                             export const SyallabusCard = ({ course,  description, download }: SyallabusCardProps ) => {
                               return (
-                              <div className=' w-[100%] sm:w-[80%] pl-[25px] pt-[30px]  pb-[30px] flex flex-col gap-[15px] mb-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
+                              <div className=' w-[102%] sm:w-[97%] pl-[25px] pt-[30px]  pb-[30px] flex flex-col gap-[55px] mb-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
                                   <div className='font-bold text-xl text-primaryBlue'>
-                                        <p className='w-[250px]  text-primaryBlack border'>Syllabus for </p>
-                                    <p className='w-[230px] border'>{course}</p>
+                                        <p className='w-[250px]  text-primaryBlack'>Syllabus for </p>
+                                    <p className='w-[230px] '>{course}</p>
                                   </div>
-                                          <p className='w-[270px] text-gray-700 border'>{description}</p>
-                                          <div className="flex gap-[10px] items-center border">
+                                          <p className='w-[270px] text-gray-700 '>{description}</p>
+                                          <div className="flex gap-[10px] items-center ">
                                       <a 
                                         href={download} 
                                         target="_blank" 
