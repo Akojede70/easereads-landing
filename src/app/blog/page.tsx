@@ -18,14 +18,14 @@ const landing = () => {
 
   return (
     <Layout>
-      <div className='px-10 bg-[#f5f5f5] h-full'>
-        <div className='pt-[10px] '>
+      <div className='px-10 items-center bg-[#f5f5f5] h-full'>
+        <div className='w-[100%] pt-[10px] sm:pl-[8%] lg:pl-[20%]' >
             <p className='text-2xl font-bold mb-[12px]'> Blog and News</p>
             <p> Check out every News and blog related to our programs</p>
         </div>
 
        <div >
-                    <div className='flex md:gap-[45px] gap-5 md:pl-[10px] pt-[40px]'>
+                    <div className='flex  w-[20%] sm:pl-[22%] md:pl-[8%] lg:pl-[20%] md:gap-[45px] gap-5 pt-[40px]'>
                           <div
                           className={`cursor-pointer pb-[10px] ${
                             activeTab === 'all' ? 'border-b-2 border-[#FF9F23] font-semibold' : ''
@@ -72,7 +72,7 @@ const landing = () => {
                         </div> 
 
                     </div>
-                        <div className='border border-[#E5E5E5E5] w-[70%]'></div>
+                        <div className='border border-[#E5E5E5E5] md:ml-[7%] lg:ml-[20%] w-[100%] sm:w-[77%] md:w-[87%] lg:w-[60.3%]'></div>
                    
                 </div>
                      {/* Conditional Rendering of Content Based on Active Tab */}

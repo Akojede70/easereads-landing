@@ -94,7 +94,7 @@ export const BlueButton = () => {
 export const BlueButton4 = () => {
   return (
     <div className='border md:w-[170%] h-[45px] text-white bg-primaryBlue rounded-2xl'>
-      <div className='flex gap-4 py-3 justify-items-center md:px-2.5 sm:px-2'>Checkout (N7,000)  </div>
+      <div className='flex gap-4 py-3 justify-items-center items-center justify-center md:px-2.5 sm:px-2'>Checkout (N7,000)  </div>
     </div>
   )
 }

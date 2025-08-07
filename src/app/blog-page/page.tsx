@@ -10,21 +10,21 @@ const news = () => {
   return (
     <Layout>
     <div className='bg-[#F5F5F5]'>
-        <div className='flex text-deepWhite md:text-[16px]  pl-2 gap-1 md:gap-5 py-5 md:pl-20'>
+        <div className='flex text-deepWhite md:text-[16px]  pl-2 gap-1 md:gap-5 py-5 md:pl-20 lg:pl-[8%]'>
             <p className='flex md:gap-2 gap-0.5'>Blog <span><Greater/></span></p>
             <p className='flex md:gap-2 gap-0.5'>JAMB <span><Greater/></span></p>
             <p>JAMB Question and answer Session...</p>
         </div>
         {/* jamb news */}
-    <div className='md:flex md:flex-row flex flex-col-reverse md:py-2 lg:py-0 lg:pl-20 md:pl-10 lg:w-[100%] bg-[#FFFFFF] justify-between lg:h-[15%] '>
-     <div className='md:w-[400%] px-5 md:pl-20 md:space-y-3 lg:space-y-5 space-y-3 py-3  lg:pt-10  '>
-        <p className='bg-[#FF9F23] rounded-2xl lg:w-[12%] md:w-[18%] w-[20%] px-2  text-white md:px-3  '>JAMB</p>
+    <div className='md:flex md:flex-row flex flex-col-reverse md:py-2 lg:py-0 lg:pl-[4%] md:pl-10 lg:w-[100%] w-full bg-[#FFFFFF] gap-[10%] lg:h-[15%] '>
+     <div className='md:w-[400%] px-5 md:pl-10 lg:pl-10 md:space-y-3 lg:space-y-5 space-y-3 py-3  lg:pt-10  '>
+        <p className='bg-[#FF9F23] rounded-2xl lg:w-[15%] h-[10%] md:w-[18%] w-[20%] px-2 py-1 text-white md:px-3  '>JAMB</p>
         <p className='lg:text-2xl lg:font-bold '>JAMB Question and answer Session: <br /> Issue student face during exams</p>
-        <p className=' lg:pb-8'>Page Last Updated: February 2025</p>
+        <p className=' lg:pb-3'>Page Last Updated: February 2025</p>
         {/* <Button text='Share this Article'  className='md:w-[5%]  '/> */}
         <ShareButton />
      </div>
-     <div  className='md:w-[500%] h-[30%] '>
+     <div  className='md:w-[630%] h-[30%] items-end justify-end '>
          <Image alt='blog' src={Writing}  />
      </div>
     </div>
@@ -41,7 +41,7 @@ As the Udemy team stressed, in order to best take advantage of the opportunities
 {/* recomended articlle */}
      <div className='bg-[#FFC67D] md:w-[100%]  lg:px-20 md:px-12 px-8'> 
         <div><p className='text-[#000000] py-7 font-semibold text-2xl '>Recommended Articles </p></div>
-         <div className=' md:flex md:pl-1 pb-14 flex flex-wrap md:flex-wrap justify-items-center md:justify-items-centers lg:flex-nowrap gap-3 lg:gap-3 md:gap-5 lg:w-[100%] lg:h-[25%] '>
+         <div className=' md:flex md:pl-1 pb-14 flex flex-wrap md:flex-wrap justify-items-center md:justify-items-centers lg:flex-wrap gap-3 lg:gap-3 md:gap-5 lg:w-[100%] lg:h-[25%] '>
               <BlogCard
                 imageSrc={Blog.src}
                 title="How to Answer Objection Rightly"
