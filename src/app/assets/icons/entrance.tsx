@@ -1,7 +1,7 @@
 const entrance = () => {
   return (
     <svg width="599" height="484" viewBox="0 0 599 484" fill="none" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink">
-<g clip-path="url(#clip0_1898_5663)">
+<g clipPath="url(#clip0_1898_5663)">
 <rect width="599" height="484" rx="20" fill="#F7F7F7"/>
 <rect x="-82" y="-13" width="745.409" height="497" fill="url(#pattern0_1898_5663)"/>
 </g>
