@@ -25,44 +25,65 @@ const marketplace = () => {
           < PromoCard text1='JUPEB PROMO OFFER' text2='Get undefined percent Discount offer to Purchase Jupeb ' text3='Textbooks for ' text4='Mathematics, Chemistry, Government' text5='Promo end on the' text6='14th of April, 2025' text7='Get Offer Now' />
         </div>
         <div className='md:px-12 lg:px-10 sm:px-8'>
-      <div className=' pb-10 px-3'>
-        <h1 className='font-semibold text-black text-2xl '>Market</h1>
-        <p className='pb-5 '>Order Study Materials</p>
-         <div className='relative'>
-        <input  
-        className='md:w-[70%]  sm:w-full flex justify-center h-[50px] border pl-10 border-[#E5E5E5E5] rounded-t-2xl py-5 bg-[#FFFFFF] placeholder:pl-0 sm:placeholder:px-5 focus:outline-none focus:ring-0' 
+      <div className='  px-3'>
+        <div className='relative ml-[11%] md:ml-0 lg:ml-[12%]'>
+         <h1 className='font-semibold text-black text-2xl '>Market</h1>
+        <p className='py-5 '>Order Study Materials</p>
+          <input  
+        className='lg:w-[64%] md:w-[70%] w-[86%] flex justify-center h-[50px] border pl-4 md:pl-5 border-[#E5E5E5E5] rounded-t-2xl py-5 bg-[#FFFFFF] placeholder:pl-0 sm:placeholder:px-5 focus:outline-none focus:ring-0' 
         placeholder={'Search for Subjects material'}
         onFocus={() => setIsFocused(true)}
         onBlur={() => setIsFocused(false)}
         />
-       <div className='absolute md:right-[31%] sm:right-[10%] top-[4%] text-[#49454F] opacity-50 '> <Search  /></div>
+       <div className='absolute lg:right-[37%] right-[20%] md:right-[31%] top-[67%] text-[#49454F] opacity-50 '> <Search  /></div>
+        </div>
+        
+         <div className='relative'>
+      
        {/* input big border */}
        {isFocused && (
-           <div className='w-[60%] border border-borderColor rounded-b-[20px] pl-[3.2%] bg-primaryWhite'>
-        <p className='text-[18px] font-bold mt-[20px]'> Subjects </p>
-        <div className=' flex gap-[40px]'>
-        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+           <div className='absolute  z-50 w-[76.4%] sm:w-[70%] lg:w-[56.3%] border border-borderColor rounded-b-[20px] pl-4 md:pl-10 ml-[11%] sm:ml-[0%] lg:ml-[12%] bg-primaryWhite'>
+
+            <p className='text-[18px] font-bold mt-[50px]'> Program </p>
+        <div className=' flex flex-wrap gap-[40px]'>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > ICAN</p>
+        </div>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > JAMB</p>
+        </div>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > IJMB</p>
+        </div>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+          <p > JUPEB</p>
+        </div>
+        </div>
+
+        <p className='text-[18px] font-bold mt-[50px]'> Subjects </p>
+        <div className=' flex flex-wrap gap-[40px]'>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
           <p > Physics</p>
         </div>
-        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+        <div className='w-[40%] sm:w-[30%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
           <p > Chemistry</p>
         </div>
-        <div className='w-[13%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+        <div className='w-[45%] sm:w-[30%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
           <p > Mathematics</p>
         </div>
-        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
           <p > English</p>
         </div>
         </div>
 
-          <p className='text-[18px] font-bold mt-[30px]'> Type of Materials </p>
-        <div className=' flex gap-[40px] mb-[30px]'>
+          <p className='text-[18px] font-bold mt-[50px]'> Type of Materials </p>
+        <div className=' flex flex-wrap gap-[40px] mb-[30px]'>
           
 
-        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
           <p > Videos </p>
         </div>
-        <div className='w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
+        <div className='w-[30%] sm:w-[20%] lg:w-[10%] mt-[20px] cursor-pointer border border-borderColor p-2  text-lightWhite rounded-[18px] flex items-center justify-center hover:bg-primaryYellow hover:text-primaryWhite hover:border-primaryYellow hover:shadow-md transition-all duration-300 ease-in-out'>
           <p > Textbook</p>
         </div>
         </div>
@@ -75,10 +96,9 @@ const marketplace = () => {
       </div>
    {/* picture cards */}
 
-   <div className=' pt-[50px] pb-[130px] lg:w-[100%] justify-items-center sm:items-center sm:justify-center sm:px-5 '>
-   {/* <div className='space-y-[10%] sm:space-y-0 px-[5%]   md:justify-items-center md:pl-[10%] md:flex md:flex-col md:flex-wrap md:space-x-0'>  */}
+   <div className=' md:pt-[50px] pb-[130px] lg:w-[100%] justify-items-center sm:items-center sm:justify-center sm:px-0 '>
    <div className='md:flex lg:flex-wrap md:flex-wrap sm:flex-wrap lg:w-[100%] md:gap-[10%] lg:gap-[3%] items-center lg:justify-items-center justify-center  '>
-      <div className='py-10'>
+      <div className='pb-5'>
          <MarketCard
         imageSrc={PhysicsBook.src}
         name="JUPEB"
@@ -88,7 +108,7 @@ const marketplace = () => {
 
       />
       </div>
-       <div className='py-10'>
+       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook.src}
         name="JUPEB"
@@ -98,7 +118,7 @@ const marketplace = () => {
 
       />
       </div>
-       <div className='py-10'>
+       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook.src}
         name="JUPEB"
@@ -108,7 +128,7 @@ const marketplace = () => {
 
       />
       </div>
-       <div className='py-10'>
+       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook.src}
         name="JUPEB"
