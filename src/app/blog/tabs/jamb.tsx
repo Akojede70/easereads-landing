@@ -96,15 +96,15 @@ const jamb = () => {
  
    
        {/* buttons */}
-         <div className='md:justify-between  md:py-10 py-10 lg:pl-[35%] sm:gap-3  sm:pl-0  flex lg:justify-items-end md:justify-items-center '>
-                            <div className=' flex md:justify-items-center  '>
-                                <div className='flex md:gap-5 gap-1.5'>
-                                <TransparentButton2  />
-                                <BlueButton />
-                                </div>
-                                </div>
-                                <div className='text-[#000000] pt-2 lg:pl-96 '><div className='flex lg:justify-items-end text-[10px] py-2 md:text-[16px] '>Page 1 of 400</div></div>
-                  </div>
+        <div className='flex gap-[20px] md:gap-[20px] lg:gap-[0px] items-center justify-center'>
+                                     <div className=' flex md:justify-items-center  '>
+                                         <div className='flex md:gap-5 gap-1.5'>
+                                         <TransparentButton2  />
+                                         <BlueButton />
+                                         </div>
+                                         </div>
+                                         <div className='text-[#000000] pt-2 lg:pl-96'><div className='flex lg:justify-items-end text-[10px] py-2 md:text-[16px] '>Page 1 of 400</div></div>
+                           </div>
        </div>
   )
 }

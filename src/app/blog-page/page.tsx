@@ -18,13 +18,13 @@ const news = () => {
         {/* jamb news */}
     <div className='md:flex md:flex-row flex flex-col-reverse md:py-2 lg:py-0 lg:pl-[4%] md:pl-10 lg:w-[100%] w-full bg-[#FFFFFF] gap-[10%] lg:h-[15%] '>
      <div className='md:w-[400%] px-5 md:pl-10 lg:pl-10 md:space-y-3 lg:space-y-5 space-y-3 py-3  lg:pt-10  '>
-        <p className='bg-[#FF9F23] rounded-2xl lg:w-[15%] h-[10%] md:w-[18%] w-[20%] px-2 py-1 text-white md:px-3  '>JAMB</p>
+        <p className='bg-[#FF9F23] rounded-2xl h-[10%] md:w-[30%] w-[20%] px-2 py-1 text-white md:px-3  '>JAMB</p>
         <p className='lg:text-2xl lg:font-bold '>JAMB Question and answer Session: <br /> Issue student face during exams</p>
         <p className=' lg:pb-3'>Page Last Updated: February 2025</p>
         {/* <Button text='Share this Article'  className='md:w-[5%]  '/> */}
         <ShareButton />
      </div>
-     <div  className='md:w-[630%] h-[30%] items-end justify-end '>
+     <div  className='mx-auto md:mx-left w-[90%] md:w-[630%] h-[30%] items-end justify-end '>
          <Image alt='blog' src={Writing}  />
      </div>
     </div>
