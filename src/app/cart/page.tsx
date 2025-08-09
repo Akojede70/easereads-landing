@@ -27,22 +27,25 @@ const cart = () => {
     }
 return(
 <Layout>
-<div className='bg-[#E5E5E5E5] '>
+<div className='bg-[#E5E5E5E5]'>
 <div className='py-10 md:px-10 justify-center items-center   '>
 <div className='md:pl-0 pl-5 cursor-pointer' onClick={handleBack}>
   <TransparentLeftArrowButton />
   </div>
 <br />
 
-<div className='bg-white pl-10 rounded-2xl md:w-[100%] w-full '>
+<div className='bg-white pl-4 md:pl-10 rounded-2xl mx-auto w-[95%] md:w-[100%] border '>
     <div className='md:p-10 md:flex md:flex-col lg:flex-row md:gap-20 gap-5 justify-items-center pr-3 '>
-        <div><Image src={Book}  alt='physics' className='md:w-[%] md:h-[%]'/></div>
+        <div className='pt-[30px]'><Image src={Book}  alt='physics' className='md:w-[%] md:h-[%]'/></div>
         <div className='lg:w-[55%] md:w-screen  '>
             <div className='md:flex flex  md:gap-10 gap-3 py-5 '>
             <h1 className='text-primaryBlue md:font-bold font-semibold md:text-2xl text-[20px] '>Physics Textbook</h1> 
-            <h1 className='bg-primaryBlue text-[#F7F7F7] border rounded-2xl md:px-2 md:py-1.5 md:w-[80px] w-[80px] text-center '>JUPEB</h1>
+            <h1 className='bg-primaryBlue text-[#F7F7F7] border rounded-2xl md:px-2 py-1.5 md:w-[80px] w-[80px] text-center '>JUPEB</h1>
            </div>
-           <p className=' text-[14px]'>This course explores the fundamentals of mechanics, including motion, force, <br /> and energy, as well as the physical properties of solids, liquids, and gases. <br /> <p className='py-4'>Next, you’ll dive into the study of thermodynamics, wave phenomena, <br /> and the fundamentals of light and optical instruments.</p></p>
+           <p className=' text-[14px]'>This course explores the fundamentals of 
+            mechanics, including motion, force, and energy, as well as the physical 
+            properties of solids, liquids, and gases. 
+             <p className='py-4'>Next, you’ll dive into the study of thermodynamics, wave phenomena,  and the fundamentals of light and optical instruments.</p></p>
 
         <div className='md:flex flex flex-wrap md:gap-4 gap-5 py-2'> 
             <div className='flex -space-x-2 h-[40px] '>
@@ -53,7 +56,7 @@ return(
                  <p className='px-3 py-2 rounded-full bg-[#F5F5F5] '>+1</p> 
              </div>
 
-             <p className='bg-[#FF9F23] rounded-full border p-[10px] h-[40px] md:w-[120px] w-[140px] '>2300 Enrolled</p>            
+             <p className='bg-[#FF9F23] rounded-full p-[10px] h-[40px] md:w-[120px] w-[140px] '>2300 Enrolled</p>            
             <p className='flex py-2'><List/><span>462 pages</span></p>
             <div className='flex py-1'>
                 <Stars />
@@ -85,10 +88,10 @@ return(
         </div>
         </div>
         {/* tab */}
-         <div className='flex md:gap-[45px] gap-4  md:px-[17px] pr-1 pt-[40px]'>
+         <div className='flex md:gap-[45px] gap-[40px] pr-1 pt-[40px]'>
                           <div
                           className={`cursor-pointer pb-[10px] ${
-                            activeTab === 'book description' ? 'border-b-2 border-[#FF9F23] font-semibold' : ''
+                            activeTab === 'book description' ? 'border-b-2 border-[#FF9F23] font-semibold -mb-[2px]' : ''
                           }`}
                           onClick={() => {
                             setActiveTab('book description');
@@ -100,7 +103,7 @@ return(
 
                         <div
                             className={`cursor-pointer pb-[10px] ${
-                            activeTab === 'book review' ? 'border-b-2 border-[#FF9F23] font-semibold' : ''
+                            activeTab === 'book review' ? 'border-b-2 border-[#FF9F23] font-semibold -mb-[2px]' : ''
                           }`}
                             onClick={() => {
                                 setActiveTab('book review');
@@ -111,7 +114,7 @@ return(
                         </div>
                         <div
                             className={`cursor-pointer pb-[10px] ${
-                            activeTab === 'faq' ? 'border-b-2 border-[#F5F5F5] font-semibold' : ''
+                            activeTab === 'faq' ? 'border-b-2 border-[#FF9F23] font-semibold -mb-[2px]' : ''
                           }`}
                             onClick={() => {
                                 setActiveTab('faq');
@@ -121,7 +124,7 @@ return(
                             <p>FAQ</p>
                         </div>
                           </div>
-                          <div className='border border-[#E5E5E5] w-[70%] sm:px-2'></div>
+                          <div className='border border-[#E5E5E5] w-[92%] sm:w-[93%] lg:w-[70%] sm:px-2'></div>
 
                     {activeTab === 'book description' && <BookDescription   />}
                     {activeTab === 'book review' && <BookReview  />}
@@ -129,11 +132,10 @@ return(
 
 </div>
 <div>
-    <p className='pt-10 text-xl md:px-10 px-14 font-bold'>Related Product</p>
+    <p className='pt-10 text-xl font-bold pl-7'>Related Product</p>
     {/* cards */}
     <div  className=''>
-      {/* <div className='md:flex lg:flex-nowrap md:flex-row md:flex-wrap sm:flex-wrap md:justify-items-center md:pl-10 lg:w-[100%]   '> */}
-      <div className='md:flex lg:flex-wrap md:flex-wrap sm:flex-wrap lg:w-[100%] md:gap-[10%] lg:gap-[3%] sm:px-3 items-center lg:justify-items-center justify-center  '>
+      <div className='md:flex lg:flex-wrap md:flex-wrap sm:flex-wrap lg:w-[100%] md:gap-[10%] lg:gap-[3%] sm:px-3 '>
       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook}

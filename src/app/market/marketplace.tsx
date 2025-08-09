@@ -35,7 +35,7 @@ const marketplace = () => {
         onFocus={() => setIsFocused(true)}
         onBlur={() => setIsFocused(false)}
         />
-       <div className='absolute lg:right-[37%] right-[20%] md:right-[31%] top-[67%] text-[#49454F] opacity-50 '> <Search  /></div>
+       <div className='absolute lg:right-[37%] right-[15%] md:right-[31%] top-[67%] text-[#49454F] opacity-50 '> <Search  /></div>
         </div>
         
          <div className='relative'>
@@ -96,7 +96,7 @@ const marketplace = () => {
       </div>
    {/* picture cards */}
 
-   <div className=' md:pt-[50px] pb-[130px] lg:w-[100%] justify-items-center sm:items-center sm:justify-center sm:px-0 '>
+   <div className='pt-[30px] md:pt-[50px] pb-[130px] lg:w-[100%] justify-items-center sm:items-center sm:justify-center sm:px-0 '>
    <div className='md:flex lg:flex-wrap md:flex-wrap sm:flex-wrap lg:w-[100%] md:gap-[10%] lg:gap-[3%] items-center lg:justify-items-center justify-center  '>
       <div className='pb-5'>
          <MarketCard
@@ -268,9 +268,9 @@ const marketplace = () => {
       />
       </div>
       </div>
-        <div className='md:justify-items-center  md:py-10 pt-10 lg:pl-[380px] md:pl-[100px] sm:pl-[50px] flex lg:gap-[10] lg:justify-items-end md: '>
+        <div className='flex items-center justify-center'>
           <div className=' flex md:justify-items-center  '>
-              <div className='flex md:gap-5 sm:gap-1.5 lg:gap-5'>
+              <div className='flex md:gap-5 gap-1.5 lg:gap-5'>
               <TransparentButton2  />
               <CartButton />
               </div>
