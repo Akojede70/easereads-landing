@@ -19,7 +19,7 @@ const cart = () => {
     router.back();  
   }
 
-      const [activeTab, setActiveTab] = useState('book description');
+      const [activeTab, setActiveTab] = useState('faq');
        const r = {
         switchTab(screen: string) {
             setActiveTab(screen); 
@@ -28,26 +28,26 @@ const cart = () => {
 return(
 <Layout>
 <div className='bg-[#E5E5E5E5]'>
-<div className='py-10 md:px-10 justify-center items-center   '>
+<div className='py-10 md:px-10 justify-center items-center'>
 <div className='md:pl-0 pl-5 cursor-pointer' onClick={handleBack}>
   <TransparentLeftArrowButton />
   </div>
 <br />
 
-<div className='bg-white pl-4 md:pl-10 rounded-2xl mx-auto w-[95%] md:w-[100%] border '>
-    <div className='md:p-10 md:flex md:flex-col lg:flex-row md:gap-20 gap-5 justify-items-center pr-3 '>
+<div className='bg-white pl-4 md:pl-10 rounded-2xl mx-auto w-[90%] md:w-[100%]'>
+    <div className=' lg:flex lg:items-center lg:justify-center md:p-10 md:flex md:flex-col lg:flex-row lg:gap-20 gap-5 justify-items-center pr-3 '>
         <div className='pt-[30px]'><Image src={Book}  alt='physics' className='md:w-[%] md:h-[%]'/></div>
-        <div className='lg:w-[55%] md:w-screen  '>
-            <div className='md:flex flex  md:gap-10 gap-3 py-5 '>
-            <h1 className='text-primaryBlue md:font-bold font-semibold md:text-2xl text-[20px] '>Physics Textbook</h1> 
+        <div className='lg:w-[55%]'>
+            <div className=' md:flex md:w-[70%] lg:w-[70%] flex  md:gap-10 gap-3 py-5  '>
+            <h1 className=' text-primaryBlue md:font-bold font-semibold md:text-2xl text-[20px] '>Physics Textbook</h1> 
             <h1 className='bg-primaryBlue text-[#F7F7F7] border rounded-2xl md:px-2 py-1.5 md:w-[80px] w-[80px] text-center '>JUPEB</h1>
            </div>
-           <p className=' text-[14px]'>This course explores the fundamentals of 
+           <p className=' text-[15px] md:text-[20px] lg:text-[16px] sm:w-[100%] lg:w-[75%]'>This course explores the fundamentals of 
             mechanics, including motion, force, and energy, as well as the physical 
-            properties of solids, liquids, and gases. 
-             <p className='py-4'>Next, you’ll dive into the study of thermodynamics, wave phenomena,  and the fundamentals of light and optical instruments.</p></p>
+            properties of solids, liquids, and gases. </p>
+             <p className='mt-[20px] text-[15px] md:text-[20px] lg:text-[16px] sm:w-[100%] lg:w-[75%]'>Next, you’ll dive into the study of thermodynamics, wave phenomena,  and the fundamentals of light and optical instruments.</p>
 
-        <div className='md:flex flex flex-wrap md:gap-4 gap-5 py-2'> 
+        <div className=' md:w-[75%] lg:w-[75%] md:flex flex flex-wrap md:gap-4 gap-5 py-2'> 
             <div className='flex -space-x-2 h-[40px] '>
                 {/* image */}
                 <Image src={Man} alt='man' className='rounded-full'/>
@@ -78,17 +78,17 @@ return(
       <div className=' md:px-16 md:pr-16 px-2 rounded-2xl bg-[#DEE8F0] w-[90%] md:w-[92%] lg:w-[100%] '> 
             <p className='pt-5 font-bold'>Benefits</p>
             <div className='py-5'>
-                <ul className='md:flex-col flex-col  flex-wrap md:space-y-3 lg:space-y-5'>
-                   <div className='flex flex-wrap md:gap-20 gap-3 '> <li className='flex gap-2'><span><Tick/></span>One Month Access</li>
+                <ul className=' flex-col flex-wrap md:space-y-4 lg:space-y-6'>
+                   <div className='flex flex-wrap gap-3 '> <li className='flex gap-2'><span><Tick/></span>One Month Access</li>
                     <li className='flex gap-2'><span><Tick/></span>Discussion Forums</li>
                      <li className='flex gap-2'><span><Tick/></span>Access To Study Planner</li></div>
-                       <li className='flex gap-2 '><span><Tick/></span>Access to Practice Unlimited Chemistry exam Questions</li>
+                       <li className='flex gap-2 text-[15px]'><span><Tick/></span>Access to Practice Unlimited Chemistry exam Questions</li>
                 </ul>
             </div>
         </div>
         </div>
         {/* tab */}
-         <div className='flex md:gap-[45px] gap-[40px] pr-1 pt-[40px]'>
+         <div className='flex md:gap-[45px] gap-[18px] pr-1 pt-[40px]'>
                           <div
                           className={`cursor-pointer pb-[10px] ${
                             activeTab === 'book description' ? 'border-b-2 border-[#FF9F23] font-semibold -mb-[2px]' : ''
@@ -132,10 +132,12 @@ return(
 
 </div>
 <div>
-    <p className='pt-10 text-xl font-bold pl-7'>Related Product</p>
+  <div className='ml-[7%] sm:ml-[2%] lg:ml-[5%]'>
+    <p className='pt-10 text-xl font-bold'>Related Product</p>
+  </div>
     {/* cards */}
-    <div  className=''>
-      <div className='md:flex lg:flex-wrap md:flex-wrap sm:flex-wrap lg:w-[100%] md:gap-[10%] lg:gap-[3%] sm:px-3 '>
+    <div  className='flex items-center justify-center sm:block sm:items-start sm:justify-start'>
+      <div className=' sm:flex sm:flex-wrap sm:w-[100%] lg:w-[100%] md:gap-[10%] lg:gap-[3%] sm:px-1 '>
       <div className='py-5'>
          <MarketCard
         imageSrc={PhysicsBook}

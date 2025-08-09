@@ -101,7 +101,7 @@ export const BlueButton4 = () => {
 
 export const BlueButton3 = () => {
   return (
-    <div className='border  lg:w-[96%] md:w-[70%]  h-[45px] text-white bg-primaryBlue rounded-2xl'>
+    <div className='border  lg:w-[96%] md:w-[100%]  h-[45px] text-white bg-primaryBlue rounded-2xl'>
       <div className='flex gap-3 py-3 justify-center'>Add Textbooks to Cart <span className=''><Cart2/></span> </div>
     </div>
   )
@@ -116,7 +116,7 @@ export const RemoveButton = () => {
 
 export const TransparentButton4 = () => {
   return (
-    <div className='border lg:w-[96%] md:w-[70%]  h-[45px]  bg-transparent border-primaryBlue text-[#333333] rounded-2xl  '>
+    <div className='border lg:w-[96%] sm:w-[100%]  h-[45px]  bg-transparent border-primaryBlue text-[#333333] rounded-2xl  '>
       <div className='py-3 flex justify-center '>Preview Textbook</div>
     </div>
   )
