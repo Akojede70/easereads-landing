@@ -14,13 +14,13 @@ const Navbar = memo(() => {
   const handleClick = () => setIsOpen((prev) => !prev);
 
   useEffect(() => {
-    router.prefetch('/'); // Prioritize homepage
-    router.prefetch('/market'); // Example: prefetch only critical routes
+    router.prefetch('/'); 
+    router.prefetch('/market'); 
   }, [router]);
 
   return (
     <nav>
-      <div className="w-full h-[70px] px-[6%] bg-primaryWhite flex justify-between shadow-2xl">
+      <div className="w-full fixed top-0 left-0 z-50 h-[70px] px-[3%] sm:px-[6%] bg-primaryWhite flex justify-between shadow-2xl">
         <div className="pt-[15px]">
           <Link href="/">
             <Image src={Logo} alt="logo" height={37}  priority />

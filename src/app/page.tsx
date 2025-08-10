@@ -28,7 +28,7 @@ const page = () => {
                 </div>
   
                 <div className='absolute mt-[8%] ml-[6%] z-10'>
-                     <div className='w-[60%]'>
+                     <div className='w-[60%] pt-[55px] sm:pt-[150px] lg:pt-[10px]'>
                           <h2 className='md:text-5xl text-3xl md:font-bold font-medium text-primaryWhite'>Ace Your Exams with <span className='text-[#FF9F23]'>EaseReads</span></h2>
                      </div>
                           <div> 
@@ -36,7 +36,7 @@ const page = () => {
                           <p className='text-[15px] sm:text-[21px] text-primaryWhite'>Get access to the best study materials, past questions, and exam prep tools for JUPEB, IJMB, ICAN, and more.</p>
                            </div>
                           </div>
-                          <div className='mt-[9%] w-full sm:flex gap-[30px]'>
+                          <div className='mt-[4%] sm:mt-[9%] w-full sm:flex gap-[30px]'>
                           <Button text="Start Reading " className='w-[40%]  sm:w-[20%]' onClick={ () =>  window.location.href = 'https://app.easereads.com?reading'}/>
                           <button className='mt-[30px] sm:mt-0 w-[w-30%] sm:w-[22%] h-[43%] p-[10px] border rounded-[8px] text-primaryWhite'> <span className='flex items-center justify-center gap-[10px] cursor-pointer' onClick={ () =>  window.location.href = 'https://app.easereads.com?exams'}> Practice Exams  <RightArrow/> </span> </button>
                           </div>
@@ -68,7 +68,7 @@ const page = () => {
                             </section>
           
                                 {/* service overview */}
-                            <section>
+                            <section id="service-overview">
                             <div className='mb-[15%] sm:mb-0'>
                               <h2 className='text-[30px] font-bold ml-[7%] pt-[70px]'> Service Overview </h2>
                               <div className='px-[5%] sm:px-0 space-y-[40px] md:space-y-[20px] lg:space-y-0 md:flex flex-wrap items-center justify-center lg:gap-[10px]'>

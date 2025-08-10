@@ -78,10 +78,10 @@ return(
       <div className=' md:px-16 md:pr-16 px-2 rounded-2xl bg-[#DEE8F0] w-[90%] md:w-[92%] lg:w-[100%] '> 
             <p className='pt-5 font-bold'>Benefits</p>
             <div className='py-5'>
-                <ul className=' flex-col flex-wrap md:space-y-4 lg:space-y-6'>
-                   <div className='flex flex-wrap gap-3 '> <li className='flex gap-2'><span><Tick/></span>One Month Access</li>
-                    <li className='flex gap-2'><span><Tick/></span>Discussion Forums</li>
-                     <li className='flex gap-2'><span><Tick/></span>Access To Study Planner</li></div>
+                <ul className=' flex-col flex-wrap space-y-4'>
+                   <div className='flex flex-wrap gap-3'> <li className='flex gap-2'><span><Tick/></span>One Month Access</li>
+                    <li className='flex gap-2 lg:ml-[10px]'><span><Tick/></span>Discussion Forums</li>
+                     <li className='flex gap-2 lg:ml-[10px]'><span><Tick/></span>Access To Study Planner</li></div>
                        <li className='flex gap-2 text-[15px]'><span><Tick/></span>Access to Practice Unlimited Chemistry exam Questions</li>
                 </ul>
             </div>
@@ -132,7 +132,7 @@ return(
 
 </div>
 <div>
-  <div className='ml-[7%] sm:ml-[2%] lg:ml-[5%]'>
+  <div className='ml-[7%] sm:ml-[2%] lg:ml-[1%]'>
     <p className='pt-10 text-xl font-bold'>Related Product</p>
   </div>
     {/* cards */}
