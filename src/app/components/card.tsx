@@ -16,7 +16,7 @@ interface LearningCardProps {
 
 export const LearningCard = ({ bigIcon, title1, title2,  description }: LearningCardProps ) => {
   return (
-    <div className='w-[94%] md:w-[80%] lg:w-[23%] pb-[30px] flex flex-col gap-[15px] md:px-5 items-center md:justify-center mb-[20px] sm:ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
+    <div className='w-[100%] sm:w-[80%] lg:w-[23%] pb-[30px] flex flex-col gap-[15px] md:px-5 items-center md:justify-center mb-[20px] sm:ml-[20px] h-auto border border-gray-200 shadow-lg rounded-[10px]'>
       <Image src={bigIcon} alt='blog-image'className='pt-[30px]' width={50} height={80}  />
       <div className='text-center font-bold text-xl text-primaryBlue'>
             <p className='md:w-[250px]'>{title1}</p>

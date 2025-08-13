@@ -1,7 +1,7 @@
 'use client'
 import React, {useState } from 'react';
 import { Layout } from '../components';
-import { CartButton, TransparentLeftArrowButton, TransparentButton, TransparentButton4, BlueButton3 } from '../components/shared/button';
+import {  TransparentLeftArrowButton, TransparentButton4, BlueButton3 } from '../components/shared/button';
 import { Book,Man, Woman,Anime,PhysicsBook } from '../assets/images';
 import Image from 'next/image';
 import { List, Stars, Tick } from '../assets/icons';
@@ -13,7 +13,8 @@ import { useRouter } from 'next/navigation';
 
 
 
-const cart = () => {
+const Cart = () => {
+
   const router = useRouter();
   const handleBack = () => {
     router.back();  
@@ -187,4 +188,4 @@ return(
 </Layout>
 )
 }
-    export default cart
+    export default Cart

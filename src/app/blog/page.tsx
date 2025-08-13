@@ -1,25 +1,42 @@
 'use client'
-import React, {useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Layout } from '../components'
 import {All , Jamb, Ijmb, Jupeb} from './tabs';
 import { useRouter, useSearchParams } from 'next/navigation';
+import { getAllBlogs } from '../services/api';
 
-const landing = () => {
+const Landing = () => {
       const router = useRouter();
       const searchParams = useSearchParams();
       const tab = searchParams.get('tab');
       const activeTab = tab || "all";
 
-  const switchTab = (screen: any) => {
+  const switchTab = (screen: string) => {
     router.push(`?tab=${screen}`);
   };
    
+  const [allBlog, setAllBlog] = useState()
+  console.log("first", allBlog)
 
+useEffect(() => {
+   
+  const fetchBlogs = async () => {
+    try {
+      const response = await getAllBlogs()
+      setAllBlog(response.blogs)
+    } catch {
+
+    } 
+  };
+
+  fetchBlogs();
+}, []);
+   
 
   return (
     <Layout>
       <div className='px-10 items-center bg-[#f5f5f5] h-full'>
-        <div className='w-[100%] pt-[10px] sm:pl-[8%] lg:pl-[20%]' >
+        <div className='w-[100%] pt-[150px] sm:pl-[8%] lg:pl-[20%]' >
             <p className='text-2xl font-bold mb-[12px]'> Blog and News</p>
             <p> Check out every News and blog related to our programs</p>
         </div>
@@ -86,4 +103,4 @@ const landing = () => {
   )
 }
 
-export default landing
+export default Landing

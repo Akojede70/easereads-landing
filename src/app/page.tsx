@@ -12,7 +12,7 @@ import FAQAccordion from './components/accordion';
 import { useRouter } from 'next/navigation';
 
 const  {Button} = Shared
-const page = () => {
+const Page = () => {
   const router = useRouter()
   return (
     <Layout>
@@ -105,7 +105,7 @@ const page = () => {
                           <div className='lg:flex flex lg:flex-row flex-col-reverse pl-[7%] gap-[20%] '>
 
                           <div className='w-[90%] mt-[20px] lg:mt-0 lg:w-[37%] flex flex-col gap-[35px] text-[17px] md:text-[22px] lg:text-[17px] py-5'>
-                            <p>Welcome to Easereads, where learning meets innovation! At our core, we're driven by a commitment to revolutionize your academic journey. Explore a wealth of resources, from textbooks to engaging videos and Easereads AI for instant clarity </p>
+                            <p>Welcome to Easereads, where learning meets innovation! At our core, we are driven by a commitment to revolutionize your academic journey. Explore a wealth of resources, from textbooks to engaging videos and Easereads AI for instant clarity </p>
                             <p> Our User-friendly study planner and flexible exam options cater to your unique needs, ensuring a personalized approach to your academic goals. we are not just a platform; we are dynamic space designed to empower students.</p>
                             <p>Every feature, from Easereads AI to customizable exams, is crafted to make learning accessible, interactive, and enjoyable. Join us in this transformative experience</p>
                             <p> At Easereads, we believe in a future where education is limitless, and success is with in reach. Welcome to a platform that is redefining the way you learn and prepare for exams</p>
@@ -127,8 +127,8 @@ const page = () => {
   
                              {/*  student excel */}
                           <section className='mt-[80px]'>
-                            <div className='text-center mb-[60px]'>
-                              <p className='text-3xl font-bold py-[20px]'> we help the students excel </p>
+                            <div className='ml-[7%] sm:text-center mb-[60px]'>
+                              <p className='text-[18px] sm:text-3xl font-bold py-[20px]'> we help the students excel </p>
                                 <p className='text-[18px]'> we offer a smart learning platform that bring together. </p>
 
                             </div>
@@ -448,4 +448,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

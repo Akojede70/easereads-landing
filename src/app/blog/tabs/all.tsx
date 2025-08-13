@@ -3,6 +3,8 @@ import { Blog, People, Robot } from '@/app/assets/images';
 import { BlogCard } from '@/app/components';
 import { BlueButton, TransparentButton, TransparentButton2 } from '@/app/components/shared/button';
 const All = () => {
+
+  
   return (
    <div className='justify-items-center items-center sm:px-2 lg:px-8 md:px-0'>
 
@@ -94,7 +96,7 @@ const All = () => {
     </div>
 
     {/* buttons */}
-   <div className='flex gap-[20px] md:gap-[20px] lg:gap-[0px] items-center justify-center'>
+   <div className='flex gap-[20px] md:gap-[20px] lg:gap-[0px] items-center justify-center py-[60px]'>
                               <div className=' flex md:justify-items-center  '>
                                   <div className='flex md:gap-5 gap-1.5'>
                                   <TransparentButton2  />

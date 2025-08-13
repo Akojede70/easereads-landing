@@ -95,7 +95,7 @@ const ijmb = () => {
 
 
     {/* buttons */}
-     <div className='flex gap-[20px] md:gap-[20px] lg:gap-[0px] items-center justify-center'>
+     <div className='flex gap-[20px] md:gap-[20px] lg:gap-[0px] items-center justify-center py-[60px] '>
                                   <div className=' flex md:justify-items-center  '>
                                       <div className='flex md:gap-5 gap-1.5'>
                                       <TransparentButton2  />
