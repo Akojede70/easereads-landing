@@ -8,7 +8,7 @@ import FAQAccordion from '../components/accordion'
 import Button from '../components/shared/button'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation';
-
+ 
 const page = () => {
   const router = useRouter()
   return (
